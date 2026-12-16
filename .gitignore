@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Economic RAG: secretos y configuracion privada
+.env.*
+!.env.example
+/.streamlit/secrets.*
+
+# Fuentes descargadas y artefactos generados (el inventario si se versiona)
+/data/raw/
+/data/processed/
+/data/indexes/
+/data/databases/
+/.chroma*/
+/chroma_db*/
+/models/
+/logs/
+/tmp/
+/.venv*/
+/.vscode/
+/revision_pablo_*.md

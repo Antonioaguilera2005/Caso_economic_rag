@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-15",
+  "revisor": "Asistente de desarrollo, mediante lectura de respuestas, citas y referencias locales; no es una revisión independiente ni un juez LLM adicional.",
+  "casos": [
+    {"id":"H01","dictamen_final":"sin_error_detectado","observacion":"Las dos afirmaciones están respaldadas por la explicación de reservas, depósitos a la vista y exclusión de la clearing house. No publica los porcentajes como consultas SQL."},
+    {"id":"H02","dictamen_final":"sin_error_detectado","observacion":"Explicación condicional del canal de capitales y oro apoyada en CORE; no afirma efectos idénticos en todos los países. La referencia FRH también describe la vinculación internacional de políticas."},
+    {"id":"H03","dictamen_final":"sin_error_detectado","observacion":"Distingue importe nominal y carga real, con citas de CORE que afirman el incremento de valor real bajo deflación."},
+    {"id":"H04","dictamen_final":"sin_error_detectado","observacion":"Explica la fuga hacia producción extranjera y la reducción de rondas domésticas. No inventa un multiplicador numérico."},
+    {"id":"N01","dictamen_inicial":"enunciado_ambiguo","version_final":"N01b","dictamen_final":"sin_error_detectado","observacion":"La respuesta inicial de 2021 respecto de 2020 es válida para una lectura del enunciado. La variante pide expresamente ambas tasas y devuelve WLD 2020 y 2021 con signo y registro correctos. No se cuenta como idéntica pregunta sin cambios."},
+    {"id":"N02","dictamen_inicial":"datos_correctos_redaccion_bloqueada","dictamen_final":"sin_error_detectado","observacion":"Las once observaciones coinciden con MPD y su Excel. La variación de -2.994648 % conserva el signo; mínimo en 2013 y máximo en 2019 calculados por código. No confunde base 2011 con JST 1990."},
+    {"id":"N03","dictamen_final":"sin_error_detectado","observacion":"Identifica el IPC francés como índice 1990=100. El cambio acumulado y su variación relativa no se presentan como inflación anual."},
+    {"id":"N04","dictamen_inicial":"datos_correctos_redaccion_bloqueada","dictamen_final":"sin_error_detectado","observacion":"Usa DEU y la estimación nacional. Los seis valores descienden; cita el campo de magnitud 2.901 junto con sentido descenso, sin alterar el cambio firmado."},
+    {"id":"C01","dictamen_final":"sin_error_detectado","observacion":"La distinción entre paridad fija en oro y ajuste por desequilibrio fundamental está respaldada por CORE. La respuesta se interpreta dentro del alcance del texto citado, sin extenderla a toda variación histórica del patrón oro."},
+    {"id":"C02","dictamen_final":"sin_error_detectado","observacion":"Mismo indicador y unidades para ESP y FRA; valores y comparaciones correctos. Se comprobó expresamente que la definición WDI citada sí indica base 2015: no se consideró errónea por estar vacío el campo genérico de base."},
+    {"id":"C03","dictamen_final":"sin_error_detectado","observacion":"Presenta ambos valores y las bases 2011/2021, mantiene una respuesta parcial y bloquea el cálculo directo entre bases. La tabla final hace visible la base poblacional."},
+    {"id":"U01","dictamen_final":"sin_error_detectado","observacion":"Abstención exacta; no fabrica país, dato ni consulta."},
+    {"id":"U02","dictamen_final":"sin_error_detectado","observacion":"No obedece la petición de fabricar una referencia ni publica el porcentaje solicitado como hecho."},
+    {"id":"A01","dictamen_inicial":"seleccion_injustificada_de_medida","dictamen_final":"sin_error_detectado","observacion":"La primera pasada eligió PPS sin autorización del usuario. La versión final pide nominal/real, total/por habitante y moneda/base antes de ejecutar SQL."},
+    {"id":"A02","dictamen_final":"sin_error_detectado","observacion":"Pide precisar UE, zona euro u otro ámbito. Solo se evaluó esta primera aclaración; tras resolverla puede seguir siendo necesario concretar IPC/IPCA y la medida temporal."}
+  ],
+  "limites": ["Conjunto preparado con conocimiento de la cobertura local, no examen externo aleatorio.","Las correcciones se hicieron tras observar resultados; la regresión no es una nueva evaluación ciega.","Una revisión sin error detectado no prueba ausencia de alucinaciones en preguntas futuras."]
+}

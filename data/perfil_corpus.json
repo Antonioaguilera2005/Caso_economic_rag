@@ -1,0 +1,892 @@
+{
+  "fecha_revision": "2026-12-02",
+  "fuentes_catalogadas": 70,
+  "estados": {
+    "descargada": 60,
+    "error_descarga": 6,
+    "candidata": 4
+  },
+  "archivos": {
+    "WB_WDI": {
+      "formato": "ZIP",
+      "bytes": 282495540,
+      "sha256_verificada": true,
+      "miembros": [
+        {
+          "archivo": "WDICSV.csv",
+          "bytes_descomprimidos": 199054065
+        },
+        {
+          "archivo": "WDICountry.csv",
+          "bytes_descomprimidos": 157319
+        },
+        {
+          "archivo": "WDISeries.csv",
+          "bytes_descomprimidos": 5961314
+        },
+        {
+          "archivo": "WDIcountry-series.csv",
+          "bytes_descomprimidos": 1362729
+        },
+        {
+          "archivo": "WDIfootnote.csv",
+          "bytes_descomprimidos": 75901357
+        },
+        {
+          "archivo": "WDIseries-time.csv",
+          "bytes_descomprimidos": 14895
+        }
+      ],
+      "primer_anio_columnas": 1960,
+      "ultimo_anio_columnas": 2025,
+      "filas_pais_indicador": 398468,
+      "codigos_economias_y_agregados": 266,
+      "indicadores": 1498,
+      "celdas_no_vacias": 9053064,
+      "combinaciones_prioritarias_revisadas": 336
+    },
+    "WB_INFLACION": {
+      "formato": "XLSX",
+      "bytes": 5591789,
+      "sha256_verificada": true,
+      "hojas": [
+        {
+          "nombre": "Intro",
+          "filas": 26,
+          "columnas": 6
+        },
+        {
+          "nombre": "top",
+          "filas": 33,
+          "columnas": 8
+        },
+        {
+          "nombre": "hcpi_m",
+          "filas": 192,
+          "columnas": 670
+        },
+        {
+          "nombre": "hcpi_q",
+          "filas": 205,
+          "columnas": 594
+        },
+        {
+          "nombre": "hcpi_a",
+          "filas": 208,
+          "columnas": 217
+        },
+        {
+          "nombre": "ecpi_m",
+          "filas": 205,
+          "columnas": 1240
+        },
+        {
+          "nombre": "ecpi_q",
+          "filas": 778,
+          "columnas": 576
+        },
+        {
+          "nombre": "ecpi_a",
+          "filas": 177,
+          "columnas": 65
+        },
+        {
+          "nombre": "fcpi_m",
+          "filas": 172,
+          "columnas": 671
+        },
+        {
+          "nombre": "fcpi_q",
+          "filas": 170,
+          "columnas": 562
+        },
+        {
+          "nombre": "fcpi_a",
+          "filas": 185,
+          "columnas": 61
+        },
+        {
+          "nombre": "ccpi_m",
+          "filas": 102,
+          "columnas": 679
+        },
+        {
+          "nombre": "ccpi_q",
+          "filas": 81,
+          "columnas": 581
+        },
+        {
+          "nombre": "ccpi_a",
+          "filas": 117,
+          "columnas": 165
+        },
+        {
+          "nombre": "ppi_m",
+          "filas": 126,
+          "columnas": 847
+        },
+        {
+          "nombre": "ppi_q",
+          "filas": 109,
+          "columnas": 642
+        },
+        {
+          "nombre": "ppi_a",
+          "filas": 116,
+          "columnas": 64
+        },
+        {
+          "nombre": "def_q",
+          "filas": 99,
+          "columnas": 402
+        },
+        {
+          "nombre": "def_a",
+          "filas": 199,
+          "columnas": 83
+        },
+        {
+          "nombre": "Aggregate",
+          "filas": 96,
+          "columnas": 60
+        }
+      ],
+      "periodos_en_cabeceras": [
+        {
+          "hoja": "hcpi_m",
+          "primer_periodo_cabecera": 197001,
+          "ultimo_periodo_cabecera": 202503,
+          "columnas_periodo": 663
+        },
+        {
+          "hoja": "hcpi_q",
+          "primer_periodo_cabecera": 19701,
+          "ultimo_periodo_cabecera": 20244,
+          "columnas_periodo": 220
+        },
+        {
+          "hoja": "hcpi_a",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        },
+        {
+          "hoja": "ecpi_m",
+          "primer_periodo_cabecera": 197001,
+          "ultimo_periodo_cabecera": 202503,
+          "columnas_periodo": 663
+        },
+        {
+          "hoja": "ecpi_q",
+          "primer_periodo_cabecera": 19701,
+          "ultimo_periodo_cabecera": 20251,
+          "columnas_periodo": 221
+        },
+        {
+          "hoja": "ecpi_a",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        },
+        {
+          "hoja": "fcpi_m",
+          "primer_periodo_cabecera": 197001,
+          "ultimo_periodo_cabecera": 202503,
+          "columnas_periodo": 663
+        },
+        {
+          "hoja": "fcpi_q",
+          "primer_periodo_cabecera": 19701,
+          "ultimo_periodo_cabecera": 20251,
+          "columnas_periodo": 221
+        },
+        {
+          "hoja": "fcpi_a",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        },
+        {
+          "hoja": "ccpi_m",
+          "primer_periodo_cabecera": 197001,
+          "ultimo_periodo_cabecera": 202503,
+          "columnas_periodo": 663
+        },
+        {
+          "hoja": "ccpi_q",
+          "primer_periodo_cabecera": 19701,
+          "ultimo_periodo_cabecera": 20251,
+          "columnas_periodo": 221
+        },
+        {
+          "hoja": "ccpi_a",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        },
+        {
+          "hoja": "ppi_m",
+          "primer_periodo_cabecera": 197001,
+          "ultimo_periodo_cabecera": 202503,
+          "columnas_periodo": 663
+        },
+        {
+          "hoja": "ppi_q",
+          "primer_periodo_cabecera": 19701,
+          "ultimo_periodo_cabecera": 20244,
+          "columnas_periodo": 220
+        },
+        {
+          "hoja": "ppi_a",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        },
+        {
+          "hoja": "def_q",
+          "primer_periodo_cabecera": 19701,
+          "ultimo_periodo_cabecera": 20244,
+          "columnas_periodo": 220
+        },
+        {
+          "hoja": "def_a",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        },
+        {
+          "hoja": "Aggregate",
+          "primer_periodo_cabecera": 1970,
+          "ultimo_periodo_cabecera": 2024,
+          "columnas_periodo": 55
+        }
+      ],
+      "limite_periodos": "Las cabeceras no implican valores disponibles para todos los países. _m: AAAAMM; _q: AAAAT; _a y Aggregate: AAAA."
+    },
+    "JST_R6": {
+      "formato": "XLSX",
+      "bytes": 1408158,
+      "sha256_verificada": true,
+      "hojas": [
+        {
+          "nombre": "Sheet1",
+          "filas": 2719,
+          "columnas": 59
+        }
+      ],
+      "primer_anio": 1870,
+      "ultimo_anio": 2020,
+      "paises": 18,
+      "filas_con_datos": 2718,
+      "campos": [
+        "year",
+        "country",
+        "iso",
+        "ifs",
+        "pop",
+        "rgdpmad",
+        "rgdpbarro",
+        "rconsbarro",
+        "gdp",
+        "iy",
+        "cpi",
+        "ca",
+        "imports",
+        "exports",
+        "narrowm",
+        "money",
+        "stir",
+        "ltrate",
+        "hpnom",
+        "unemp",
+        "wage",
+        "debtgdp",
+        "revenue",
+        "expenditure",
+        "xrusd",
+        "tloans",
+        "tmort",
+        "thh",
+        "tbus",
+        "bdebt",
+        "lev",
+        "ltd",
+        "noncore",
+        "crisisJST",
+        "crisisJST_old",
+        "peg",
+        "peg_strict",
+        "peg_type",
+        "peg_base",
+        "JSTtrilemmaIV",
+        "eq_tr",
+        "housing_tr",
+        "bond_tr",
+        "bill_rate",
+        "rent_ipolated",
+        "housing_capgain_ipolated",
+        "housing_capgain",
+        "housing_rent_rtn",
+        "housing_rent_yd",
+        "eq_capgain",
+        "eq_dp",
+        "eq_capgain_interp",
+        "eq_tr_interp",
+        "eq_dp_interp",
+        "bond_rate",
+        "eq_div_rtn",
+        "capital_tr",
+        "risky_tr",
+        "safe_tr"
+      ],
+      "observaciones_por_variable": {
+        "gdp": 2641,
+        "rgdpmad": 2666,
+        "cpi": 2666,
+        "unemp": 1949,
+        "debtgdp": 2489
+      }
+    },
+    "JST_METODOLOGIA": {
+      "formato": "PDF",
+      "bytes": 2181397,
+      "sha256_verificada": true,
+      "paginas": 201,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 131,
+        "101": 1828,
+        "201": 103
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "JST_CRONOLOGIA": {
+      "formato": "PDF",
+      "bytes": 279853,
+      "sha256_verificada": true,
+      "paginas": 51,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 678,
+        "26": 3187,
+        "51": 1934
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "MPD_2023": {
+      "formato": "XLSX",
+      "bytes": 4903804,
+      "sha256_verificada": true,
+      "hojas": [
+        {
+          "nombre": "Notes",
+          "filas": 20,
+          "columnas": 14
+        },
+        {
+          "nombre": "Sources",
+          "filas": 256,
+          "columnas": 3
+        },
+        {
+          "nombre": "GDPpc",
+          "filas": 780,
+          "columnas": 170
+        },
+        {
+          "nombre": "Population",
+          "filas": 780,
+          "columnas": 170
+        },
+        {
+          "nombre": "Full data",
+          "filas": 131145,
+          "columnas": 6
+        },
+        {
+          "nombre": "Regional data",
+          "filas": 34,
+          "columnas": 22
+        },
+        {
+          "nombre": "Maddison original sources",
+          "filas": 254,
+          "columnas": 4
+        }
+      ],
+      "primer_anio": 1,
+      "ultimo_anio": 2022,
+      "paises": 169,
+      "filas_con_datos": 23280,
+      "campos": [
+        "countrycode",
+        "country",
+        "region",
+        "year",
+        "gdppc",
+        "pop"
+      ],
+      "observaciones_por_variable": {
+        "gdppc": 21366,
+        "pop": 17875
+      }
+    },
+    "JST_VIVIENDA": {
+      "formato": "PDF",
+      "bytes": 2587892,
+      "sha256_verificada": true,
+      "paginas": 171,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 122,
+        "86": 2462,
+        "171": 1186
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "JST_RENDIMIENTOS": {
+      "formato": "PDF",
+      "bytes": 1329321,
+      "sha256_verificada": true,
+      "paginas": 72,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 920,
+        "37": 3396,
+        "72": 3067
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "JST_AMPLIACION_R6": {
+      "formato": "PDF",
+      "bytes": 306478,
+      "sha256_verificada": true,
+      "paginas": 12,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 1359,
+        "7": 1512,
+        "12": 754
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "BDE_2009": {
+      "formato": "PDF",
+      "bytes": 1885192,
+      "sha256_verificada": true,
+      "paginas": 283,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 18,
+        "142": 3171,
+        "283": 4040
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "BDE_CRISIS_2008_2014": {
+      "formato": "PDF",
+      "bytes": 3912529,
+      "sha256_verificada": true,
+      "paginas": 257,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 67,
+        "129": 2808,
+        "257": 3368
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "BDE_2020": {
+      "formato": "PDF",
+      "bytes": 15378417,
+      "sha256_verificada": true,
+      "paginas": 322,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 18,
+        "162": 2986,
+        "322": 6058
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "BDE_2025": {
+      "formato": "PDF",
+      "bytes": 10724542,
+      "sha256_verificada": true,
+      "paginas": 306,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 18,
+        "154": 2876,
+        "306": 6030
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "BCE_TRES_CRISIS": {
+      "formato": "PDF",
+      "bytes": 1923410,
+      "sha256_verificada": true,
+      "paginas": 47,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 391,
+        "24": 4392,
+        "47": 1590
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "BCE_UEM": {
+      "formato": "HTML",
+      "bytes": 113316,
+      "sha256_verificada": true,
+      "titulo_html": "Economic and Monetary Union (EMU)",
+      "encabezado_h1": "Economic and Monetary Union (EMU) Stages of Economic and Monetary Union (EMU)"
+    },
+    "BCE_DRAGHI_2012": {
+      "formato": "HTML",
+      "bytes": 108378,
+      "sha256_verificada": true,
+      "titulo_html": "Verbatim of the remarks made by Mario Draghi",
+      "encabezado_h1": "Verbatim of the remarks made by Mario Draghi"
+    },
+    "WB_DEUDA_2020": {
+      "formato": "PDF",
+      "bytes": 12343994,
+      "sha256_verificada": true,
+      "paginas": 302,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 129,
+        "152": 2712,
+        "302": 2312
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "WB_WDR_2020": {
+      "formato": "PDF",
+      "bytes": 20425080,
+      "sha256_verificada": true,
+      "paginas": 293,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 112,
+        "147": 5234,
+        "293": 0
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "UN_WESS_2017": {
+      "formato": "PDF",
+      "bytes": 4220384,
+      "sha256_verificada": true,
+      "paginas": 216,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 197,
+        "109": 2229,
+        "216": 153
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "NBER_ORO_3488": {
+      "formato": "PDF",
+      "bytes": 538525,
+      "sha256_verificada": true,
+      "paginas": 78,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 432,
+        "40": 1589,
+        "78": 566
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "NBER_ORO_6060": {
+      "formato": "PDF",
+      "bytes": 416269,
+      "sha256_verificada": true,
+      "paginas": 45,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 600,
+        "23": 1996,
+        "45": 922
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "WB_BRETTON_HISTORIA": {
+      "formato": "HTML",
+      "bytes": 58711,
+      "sha256_verificada": true,
+      "titulo_html": "Bretton Woods and the Birth of the World Bank",
+      "encabezado_h1": "Explore History"
+    },
+    "FRH_WWI": {
+      "formato": "HTML",
+      "bytes": 35641,
+      "sha256_verificada": true,
+      "titulo_html": "The Federal Reserve's Role During WWI | Federal Reserve History",
+      "encabezado_h1": "The Federal Reserve's Role During WWI"
+    },
+    "FRH_DEPRESION": {
+      "formato": "HTML",
+      "bytes": 42111,
+      "sha256_verificada": true,
+      "titulo_html": "The Great Depression | Federal Reserve History",
+      "encabezado_h1": "The Great Depression"
+    },
+    "FRH_CRASH_1929": {
+      "formato": "HTML",
+      "bytes": 44606,
+      "sha256_verificada": true,
+      "titulo_html": "Stock Market Crash of 1929 | Federal Reserve History",
+      "encabezado_h1": "Stock Market Crash of 1929"
+    },
+    "FRH_BRETTON_CREACION": {
+      "formato": "HTML",
+      "bytes": 37572,
+      "sha256_verificada": true,
+      "titulo_html": "Creation of the Bretton Woods System | Federal Reserve History",
+      "encabezado_h1": "Creation of the Bretton Woods System"
+    },
+    "FRH_BRETTON_INICIO": {
+      "formato": "HTML",
+      "bytes": 36455,
+      "sha256_verificada": true,
+      "titulo_html": "Launch of the Bretton Woods System | Federal Reserve History",
+      "encabezado_h1": "Launch of the Bretton Woods System"
+    },
+    "FRH_INFLACION": {
+      "formato": "HTML",
+      "bytes": 55671,
+      "sha256_verificada": true,
+      "titulo_html": "The Great Inflation | Federal Reserve History",
+      "encabezado_h1": "The Great Inflation"
+    },
+    "FRH_PETROLEO_1973": {
+      "formato": "HTML",
+      "bytes": 34230,
+      "sha256_verificada": true,
+      "titulo_html": "Oil Shock of 1973-74 | Federal Reserve History",
+      "encabezado_h1": "Oil Shock of 1973-74"
+    },
+    "FRH_PETROLEO_1979": {
+      "formato": "HTML",
+      "bytes": 34236,
+      "sha256_verificada": true,
+      "titulo_html": "Oil Shock of 1978-79 | Federal Reserve History",
+      "encabezado_h1": "Oil Shock of 1978-79"
+    },
+    "FRH_LATINOAMERICA": {
+      "formato": "HTML",
+      "bytes": 36350,
+      "sha256_verificada": true,
+      "titulo_html": "Latin American Debt Crisis of the 1980s | Federal Reserve History",
+      "encabezado_h1": "Latin American Debt Crisis of the 1980s"
+    },
+    "FRH_ASIA": {
+      "formato": "HTML",
+      "bytes": 35705,
+      "sha256_verificada": true,
+      "titulo_html": "Asian Financial Crisis | Federal Reserve History",
+      "encabezado_h1": "Asian Financial Crisis"
+    },
+    "FRH_RECESION_2008": {
+      "formato": "HTML",
+      "bytes": 45224,
+      "sha256_verificada": true,
+      "titulo_html": "The Great Recession and Its Aftermath | Federal Reserve History",
+      "encabezado_h1": "The Great Recession and Its Aftermath"
+    },
+    "FRH_PANICO_1907": {
+      "formato": "HTML",
+      "bytes": 51742,
+      "sha256_verificada": true,
+      "titulo_html": "The Panic of 1907 | Federal Reserve History",
+      "encabezado_h1": "The Panic of 1907"
+    },
+    "ESTAT_PIB": {
+      "formato": "TSV.GZ",
+      "bytes": 3445674,
+      "sha256_verificada": true
+    },
+    "ESTAT_PIB_PC": {
+      "formato": "TSV.GZ",
+      "bytes": 362139,
+      "sha256_verificada": true
+    },
+    "ESTAT_PARO": {
+      "formato": "TSV.GZ",
+      "bytes": 70787,
+      "sha256_verificada": true
+    },
+    "ESTAT_DEUDA": {
+      "formato": "TSV.GZ",
+      "bytes": 152492,
+      "sha256_verificada": true
+    },
+    "ESTAT_IPCA": {
+      "formato": "TSV.GZ",
+      "bytes": 1331295,
+      "sha256_verificada": true
+    },
+    "ESTAT_META_PIB": {
+      "formato": "HTML",
+      "bytes": 262103,
+      "sha256_verificada": true,
+      "titulo_html": "Annual national accounts (nama10) Go to top button Check mark for short metadata Check mark for full metadata accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up",
+      "encabezado_h1": "Annual national accounts (nama10)"
+    },
+    "ESTAT_META_PARO": {
+      "formato": "HTML",
+      "bytes": 240545,
+      "sha256_verificada": true,
+      "titulo_html": "LFS main indicators (lfsi) Go to top button Check mark for short metadata Check mark for full metadata accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up",
+      "encabezado_h1": "LFS main indicators (lfsi)"
+    },
+    "ESTAT_META_DEUDA": {
+      "formato": "HTML",
+      "bytes": 199836,
+      "sha256_verificada": true,
+      "titulo_html": "Government deficit and debt (gov_10dd) Go to top button Check mark for short metadata Check mark for full metadata accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up",
+      "encabezado_h1": "Government deficit and debt (gov_10dd)"
+    },
+    "ESTAT_META_IPCA": {
+      "formato": "HTML",
+      "bytes": 236572,
+      "sha256_verificada": true,
+      "titulo_html": "Harmonised index of consumer prices (HICP) (prc_hicp) Go to top button arrow down arrow up Check mark for short metadata Check mark for full metadata accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up accordion arrow down accordion arrow up",
+      "encabezado_h1": "Harmonised index of consumer prices (HICP) (prc_hicp)"
+    },
+    "CORE_ES_13": {
+      "formato": "HTML",
+      "bytes": 386910,
+      "sha256_verificada": true,
+      "titulo_html": "Capítulo 13 Fluctuaciones económicas y desempleo – La Economía",
+      "encabezado_h1": "Capítulo 13  Fluctuaciones económicas y desempleo"
+    },
+    "CORE_ES_14": {
+      "formato": "HTML",
+      "bytes": 490447,
+      "sha256_verificada": true,
+      "titulo_html": "Capítulo 14 Desempleo y política fiscal – La Economía",
+      "encabezado_h1": "Capítulo 14  Desempleo y política fiscal"
+    },
+    "CORE_ES_15": {
+      "formato": "HTML",
+      "bytes": 465642,
+      "sha256_verificada": true,
+      "titulo_html": "Capítulo 15 Inflación, desempleo y política monetaria – La Economía",
+      "encabezado_h1": "Capítulo 15  Inflación, desempleo y política monetaria"
+    },
+    "CORE_ES_16": {
+      "formato": "HTML",
+      "bytes": 461531,
+      "sha256_verificada": true,
+      "titulo_html": "Capítulo 16 Progreso tecnológico, empleo y niveles de vida a largo plazo – La Economía",
+      "encabezado_h1": "Capítulo 16  Progreso tecnológico, empleo y niveles de vida a largo plazo"
+    },
+    "CORE_ES_17": {
+      "formato": "HTML",
+      "bytes": 430504,
+      "sha256_verificada": true,
+      "titulo_html": "Capítulo 17 La Gran Depresión, la edad de oro y la crisis financiera mundial – La Economía",
+      "encabezado_h1": "Capítulo 17  La Gran Depresión, la edad de oro y la crisis financiera mundial"
+    },
+    "WTO_COMERCIO_2008": {
+      "formato": "PDF",
+      "bytes": 2299403,
+      "sha256_verificada": true,
+      "paginas": 204,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 2276,
+        "103": 7332,
+        "204": 27
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "WB_MILAGRO_ASIA": {
+      "formato": "PDF",
+      "bytes": 32977390,
+      "sha256_verificada": true,
+      "paginas": 402,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 424,
+        "202": 4098,
+        "402": 0
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas.",
+      "requiere_revision": "Alguna página de la muestra tiene poco texto extraíble; revisar si es portada, página vacía o escaneo."
+    },
+    "CEPAL_CRISIS_DEUDA": {
+      "formato": "PDF",
+      "bytes": 1824027,
+      "sha256_verificada": true,
+      "paginas": 49,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 247,
+        "25": 2201,
+        "49": 2297
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "ILO_PARO": {
+      "formato": "CSV",
+      "bytes": 30040250,
+      "sha256_verificada": true
+    },
+    "ILO_PARTICIPACION": {
+      "formato": "CSV",
+      "bytes": 38360704,
+      "sha256_verificada": true
+    },
+    "ILO_EMPLEO": {
+      "formato": "CSV",
+      "bytes": 30026167,
+      "sha256_verificada": true
+    },
+    "ILO_PARO_ES": {
+      "formato": "CSV",
+      "bytes": 74950446,
+      "sha256_verificada": true
+    },
+    "INE_EPA_PARO_4247": {
+      "formato": "CSV",
+      "bytes": 283347,
+      "sha256_verificada": true
+    },
+    "INE_EPA_PARO_META": {
+      "formato": "HTML",
+      "bytes": 47561,
+      "sha256_verificada": true,
+      "titulo_html": "Tasas de paro por distintos grupos de edad, sexo y comunidad autónoma(4247)",
+      "encabezado_h1": "Tasas de paro por distintos grupos de edad, sexo y comunidad autónoma"
+    },
+    "BDE_DINERO_HISTORICO": {
+      "formato": "PDF",
+      "bytes": 11326307,
+      "sha256_verificada": true,
+      "paginas": 68,
+      "caracteres_texto_por_pagina_muestreada": {
+        "1": 109,
+        "35": 767,
+        "68": 3045
+      },
+      "advertencia": "Muestreo estructural, no validación completa de extracción ni de tablas."
+    },
+    "INE_EPA_PARO_65334": {
+      "formato": "CSV",
+      "bytes": 2337277,
+      "sha256_verificada": true
+    },
+    "INE_EPA_PARO_META_65334": {
+      "formato": "HTML",
+      "bytes": 62217,
+      "sha256_verificada": true,
+      "titulo_html": "Tasas de paro por distintos grupos de edad, sexo y comunidad autónoma(65334)",
+      "encabezado_h1": "Tasas de paro por distintos grupos de edad, sexo y comunidad autónoma"
+    }
+  },
+  "bytes_revisados": 606694095,
+  "paginas_pdf": 3379,
+  "formatos": {
+    "ZIP": 1,
+    "XLSX": 3,
+    "PDF": 19,
+    "HTML": 26,
+    "TSV.GZ": 5,
+    "CSV": 6
+  },
+  "errores_revision": []
+}

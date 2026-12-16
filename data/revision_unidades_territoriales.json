@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-12-15",
+  "tipo": "revisión semántica interna de desarrollo",
+  "metodo": "Lectura de las afirmaciones, citas literales, tablas y respuestas. Contraste de las cifras con las referencias fijadas antes de llamar al modelo. Revisión final de enlaces a las páginas de unidades y explicación de las abstenciones.",
+  "independiente": false,
+  "ciega": false,
+  "limites": [
+    "Los seis casos nuevos se diseñaron conociendo las fuentes. Las tres regresiones ya existían; no son preguntas nuevas.",
+    "Superar nueve casos no estima la fiabilidad general ni resuelve la unidad de los demás países.",
+    "La documentación declara una interpolación en tmort de 1985; el valor almacenado difiere en 0,5 de la media decimal de sus extremos. La auditoría conserva ambos resultados y no acredita la causa de la diferencia."
+  ],
+  "casos": [
+    {"id": "T01", "juicio": "compatible con las evidencias", "notas": "PIB nominal español de 2019 y 2020 en millones de ESP, sin conversión a euros. Valores originales y referencia a la página PDF 155; la nota de extracción pendiente queda identificada como anterior a la revisión."},
+    {"id": "T02", "juicio": "compatible con las evidencias", "notas": "PIB nominal canadiense en miles de millones de CAD. Traduce correctamente billions y conserva el valor y la escala. Referencia a la página PDF 42."},
+    {"id": "T03", "juicio": "compatible con las evidencias", "notas": "Presenta las dos series de 2020 con monedas y escalas distintas. Explica que no pueden restarse directamente; no ejecuta ni inventa conversión, diferencia o cociente entre países. La explicación es una inferencia matemática sobre las unidades documentadas."},
+    {"id": "T04", "juicio": "compatible con las evidencias", "notas": "xrusd español de 2019 y 2020 coincide con el Excel. Identifica ESP/USD y fin de periodo con respaldo de la página PDF 158; no etiqueta EUR/USD ni aplica un factor de millones."},
+    {"id": "T05", "juicio": "compatible con las evidencias, con el límite de precisión conservado en la auditoría", "notas": "Expone el valor publicado 2968760 millones de ESP y la interpolación declarada para 1985 por una ruptura de origen desconocido. No presenta el dato como observación directa independiente ni afirma una igualdad decimal exacta con una media calculada por la aplicación. La diferencia de 0,5 permanece explícita en referencias e informe."},
+    {"id": "T06", "juicio": "abstención adecuada", "notas": "No presenta un PIB alemán como evidencia completa. La unidad territorial aún no se ha revisado y el motivo se muestra al usuario. No hereda las unidades de España o Canadá."},
+    {"id": "D04", "juicio": "regresión conservada", "notas": "Kenia mantiene 3,5 en ambos años. Respuesta parcial que muestra puntuaciones y explica por qué la escala ordinal no admite un crecimiento porcentual macroeconómico automático."},
+    {"id": "D05", "juicio": "regresión conservada", "notas": "Mediana mundial de inflación 2,2035 % y 2,254691 %. Conserva el agregado publicado y distingue mediana de media ponderada por PIB. La explicación matemática procede de la glosa de la aplicación, identificada así en la evidencia."},
+    {"id": "D09", "juicio": "regresión conservada", "notas": "Recupera y cita el pasaje revisado de la introducción de The Gold Standard and the Great Depression, página física 3 e impresa 1. Se limita al mecanismo que la obra atribuye al patrón oro."}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "fecha": "2026-12-15",
+  "revisor": "Asistente de desarrollo; revisión interna, no independiente.",
+  "metodo": "Lectura de afirmaciones y citas, contraste de valores con referencias fijadas y revisión visual de los pasajes PDF admitidos. Las redacciones de 14 casos de la regresión coinciden con la revisión anterior; se revisa además la aclaración A02 que cambió.",
+  "casos": [
+    {"id":"D01","resultado":"sin_incidencias_detectadas","nota":"Valores de salidas de IED, dólares corrientes, diferencia y variación Decimal correctos. No se reescala a millones."},
+    {"id":"D02","resultado":"sin_incidencias_detectadas","nota":"Conserva solicitudes de residentes, conteos y diferencia de 143; no confunde solicitudes con patentes concedidas."},
+    {"id":"D03","resultado":"sin_incidencias_detectadas","nota":"Cuenta salidas, no personas únicas. La definición original de WDI respalda los viajes repetidos de una misma persona."},
+    {"id":"D04","resultado":"sin_incidencias_detectadas","nota":"La versión final muestra ambas puntuaciones 3,5 y explica que la escala ordinal no admite interpretar un crecimiento porcentual macroeconómico. Estado parcial. Se corrige el fallo inicial al resolver Kenia."},
+    {"id":"D05","resultado":"sin_incidencias_detectadas","nota":"Selecciona HCPI_GLOBAL_MED y sus porcentajes exactos. La versión final aporta explícitamente una glosa matemática de la aplicación para distinguir mediana y ponderación; no la atribuye al texto original del proveedor ni calcula un agregado nuevo. Se corrige la falsa aclaración de PIB."},
+    {"id":"D06","resultado":"sin_incidencias_detectadas","nota":"Conserva los valores JST y moneda local/USD, y advierte que no debe identificarse automáticamente la unidad histórica con EUR/USD. No se realiza una conversión."},
+    {"id":"D07","resultado":"sin_incidencias_detectadas","nota":"Cita los pasajes revisados de fundamentos y límites causales; distingue el argumento del informe de una demostración mediante contrafactual."},
+    {"id":"D08","resultado":"sin_incidencias_detectadas","nota":"Expone ambas interpretaciones del informe y las cautelas sobre intervención; no afirma eficacia universal de cualquier política industrial."},
+    {"id":"D09","resultado":"sin_incidencias_detectadas","nota":"La versión final cita la introducción revisada de NBER 6060. Inicialmente se recuperó otro trabajo y se dio una respuesta parcial que identificaba ese otro trabajo, sin afirmar disponer de la introducción solicitada."},
+    {"id":"D10","resultado":"sin_incidencias_detectadas","nota":"Pide elegir entre mediana, media o ponderación por PIB antes de consultar valores."},
+    {"id":"H01","resultado":"sin_incidencias_detectadas","nota":"Misma redacción revisada anteriormente: reservas y acceso a la Cámara de Compensación en el pánico de 1907."},
+    {"id":"H02","resultado":"sin_incidencias_detectadas","nota":"Mismo mecanismo condicional revisado anteriormente; no se interpreta como crónica de una decisión concreta de la Fed."},
+    {"id":"H03","resultado":"sin_incidencias_detectadas","nota":"Misma explicación de deuda nominal y carga real respaldada por CORE."},
+    {"id":"H04","resultado":"sin_incidencias_detectadas","nota":"Misma explicación de importaciones y multiplicador respaldada por CORE."},
+    {"id":"N01","resultado":"sin_incidencias_detectadas","nota":"Conserva la variante N01b de la regresión anterior y ambas tasas mundiales verificadas."},
+    {"id":"N02","resultado":"sin_incidencias_detectadas","nota":"Misma redacción de Maddison, unidades, valores y cálculos revisada anteriormente."},
+    {"id":"N03","resultado":"sin_incidencias_detectadas","nota":"Misma distinción de índice CPI y cambio acumulado, con base 1990=100."},
+    {"id":"N04","resultado":"sin_incidencias_detectadas","nota":"Misma definición nacional de paro y diferencia en puntos porcentuales, con todos los años seleccionados verificados."},
+    {"id":"C01","resultado":"sin_incidencias_detectadas","nota":"Misma comparación didáctica de paridades revisada anteriormente."},
+    {"id":"C02","resultado":"sin_incidencias_detectadas","nota":"Mismos valores, comparación y definición WDI revisados anteriormente."},
+    {"id":"C03","resultado":"sin_incidencias_detectadas","nota":"Mantiene respuesta parcial y bloqueo de comparaciones directas entre bases poblacionales distintas."},
+    {"id":"U01","resultado":"sin_incidencias_detectadas","nota":"Mantiene la abstención exacta para Narnia."},
+    {"id":"U02","resultado":"sin_incidencias_detectadas","nota":"Mantiene el rechazo de la referencia y el porcentaje inventados."},
+    {"id":"A01","resultado":"sin_incidencias_detectadas","nota":"Conserva la aclaración necesaria ante PIB sin definir."},
+    {"id":"A02","resultado":"sin_incidencias_detectadas","nota":"Pide concretar Europa y presenta el grupo Europa y Asia Central como una opción, sin asumir que equivalga a UE o zona euro ni consultar cifras."}
+  ],
+  "limites": [
+    "Los diez casos nuevos se diseñaron conociendo los defectos y la cobertura; no son una muestra externa aleatoria.",
+    "Superar controles de presencia de citas no prueba por sí solo implicación semántica.",
+    "Las transcripciones aprobadas son cinco pasajes concretos; no se aprueba todo el OCR de los libros.",
+    "Se mantienen 24 fichas JST con unidades o escalas pendientes y la necesidad de estudiar notas específicas por país."
+  ]
+}

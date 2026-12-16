@@ -1,0 +1,4 @@
+# Las curaciones, prompts y controles registran SHA-256 de los bytes exactos.
+# No convertir finales de línea al añadir o descargar: preservar la instantánea.
+# -text desactiva esa conversión; los archivos siguen teniendo diff y texto UTF-8.
+* -text

@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-15",
+  "alcance": "Exclusi?n de fragmentos concretos con OCR ilegible; el resto del estudio no se descarta.",
+  "excluir": [
+    {
+      "fragmento_id": "f:5834ab36b5b3f3fb5331270c0422fd2728bf7a852624144842288fe75b3c7a90",
+      "sha256_texto": "1cb868938c0d7bcc4b8b0afa056b107ff264fdbf89dbe1e883ce75ea16cc8f6d",
+      "fuente_id": "NBER_ORO_3488",
+      "motivo": "OCR deteriorado comprobado en las dos primeras p?ginas; hay resumen HTML original legible."
+    },
+    {
+      "fragmento_id": "f:80f13346e7f4a7cbd0ecb312a3aa0c8a673f610c3c20b0b797a35e09199a560e",
+      "sha256_texto": "3b4792b9c4c98ea4623666e05e18a350da1fcc1b04e18f3ebdc706cf2423fc3d",
+      "fuente_id": "NBER_ORO_3488",
+      "motivo": "OCR deteriorado comprobado en las dos primeras p?ginas; hay resumen HTML original legible."
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "limites": [
+    "Las páginas 6 y 7 se revisaron; no se aprueba el resto del PDF por extensión.",
+    "rgdbarro en la documentación no coincide exactamente con rgdpbarro en los datos; correspondencia pendiente.",
+    "Escalas monetarias y razones sin escala explícita siguen sin unidad resuelta.",
+    "Los indicadores binarios describen codificación o calidad; no se interpretan como tasas macroeconómicas."
+  ],
+  "variables": {
+    "pop": {
+      "nombre_original": "Population",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "rgdpmad": {
+      "nombre_original": "Real GDP per capita (PPP, 1990 Int$, Maddison)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "dólares internacionales de 1990 por habitante (PPA)",
+      "anio_base": "1990"
+    },
+    "rconsbarro": {
+      "nombre_original": "Real consumption per capita (index, 2006=100)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "índice (2006=100)",
+      "anio_base": "2006"
+    },
+    "gdp": {
+      "nombre_original": "GDP (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "iy": {
+      "nombre_original": "Investment-to-GDP ratio",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "cpi": {
+      "nombre_original": "Consumer prices (index, 1990=100)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "índice (1990=100)",
+      "anio_base": "1990"
+    },
+    "ca": {
+      "nombre_original": "Current account (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "imports": {
+      "nombre_original": "Imports (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "exports": {
+      "nombre_original": "Exports (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "narrowm": {
+      "nombre_original": "Narrow money (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "money": {
+      "nombre_original": "Broad money (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "stir": {
+      "nombre_original": "Short-term interest rate (nominal, percent per year)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "% anual nominal",
+      "anio_base": ""
+    },
+    "ltrate": {
+      "nombre_original": "Long-term interest rate (nominal, percent per year)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "% anual nominal",
+      "anio_base": ""
+    },
+    "hpnom": {
+      "nombre_original": "House prices (nominal index, 1990=100)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "índice nominal (1990=100)",
+      "anio_base": "1990"
+    },
+    "unemp": {
+      "nombre_original": "Unemployment rate (percent)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "%",
+      "anio_base": ""
+    },
+    "wage": {
+      "nombre_original": "Wages (index, 1990= 100)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "índice (1990=100)",
+      "anio_base": "1990"
+    },
+    "debtgdp": {
+      "nombre_original": "Public debt-to-GDP ratio",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "revenue": {
+      "nombre_original": "Government revenues (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "expenditure": {
+      "nombre_original": "Government expenditure (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "xrusd": {
+      "nombre_original": "USD exchange rate (local currency/USD)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-15",
+      "metodo_revision": "Etiqueta de xrusd en la tabla de la página 6, renderizada y contrastada visualmente; no se convierten monedas ni escalas.",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "moneda local / USD",
+      "advertencia_interpretacion": "La moneda local es la unidad de cuenta de la serie histórica del proveedor. No suponer que coincide con la moneda en circulación en cada fecha ni interpretar automáticamente la serie como EUR/USD. Cualquier identificación o conversión adicional requiere las notas del país."
+    },
+    "peg": {
+      "nombre_original": "Peg dummy",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "peg_strict": {
+      "nombre_original": "Strict peg dummy",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "crisisJST": {
+      "nombre_original": "Systemic financial crises (0-1 dummy); included since R5",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "crisisJST_old": {
+      "nombre_original": "Systemic financial crises (0-1 dummy); as coded in all prior releases (R1 – R4)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "JSTtrilemmaIV": {
+      "nombre_original": "JST trilemma instrument (raw base rate changes)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "tloans": {
+      "nombre_original": "Total loans to non-financial private sector (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "tmort": {
+      "nombre_original": "Mortgage loans to non-financial private sector (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "thh": {
+      "nombre_original": "Total loans to households (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "tbus": {
+      "nombre_original": "Total loans to business (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "bdebt": {
+      "nombre_original": "Corporate debt (nominal, local currency)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "peg_type": {
+      "nombre_original": "Peg type (BASE, PEG, FLOAT)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "peg_base": {
+      "nombre_original": "Peg base (GBR, USA, DEU, HYBRID, NA)",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784"
+    },
+    "eq_tr": {
+      "nombre_original": "Equity total return, nominal. r[t] = [[p[t] + d[t]] / p[t-1] ] - 1",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "housing_tr": {
+      "nombre_original": "Housing total return, nominal. r[t] = [[p[t] + d[t]] / p[t-1] ] - 1",
+      "registro_id": "JST_METODOLOGIA:6",
+      "pagina": 6,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "08d3ddcc3b56c691f7850c27795022187f4229f6070d2962124b2e249a2e5784",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "bond_tr": {
+      "nombre_original": "Government bond total return, nominal. r[t] = [[p[t] + coupon[t]] / p[t-1] ] - 1",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "bill_rate": {
+      "nombre_original": "Bill rate, nominal. r[t] = coupon[t] / p[t-1]",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "rent_ipolated": {
+      "nombre_original": "1 if housing rental yields interpolated e.g. wartime",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "housing_capgain_ipolated": {
+      "nombre_original": "1 if housing capital gains and total returns interpolated e.g. wartime",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "housing_capgain": {
+      "nombre_original": "Housing capital gain, nominal. cg[t] = [ p[t] / p[t-1] ] - 1",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "housing_rent_rtn": {
+      "nombre_original": "Housing rental return. dp_rtn[t] = rent[t]/p[t-1]",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "housing_rent_yd": {
+      "nombre_original": "Housing rental yield. dp[t] = rent[t]/p[t]",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "eq_capgain": {
+      "nombre_original": "Equity capital gain, nominal. cg[t] = [ p[t] / p[t-1] ] - 1",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "eq_dp": {
+      "nombre_original": "Equity dividend yield. dp[t] = dividend[t]/p[t]",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "eq_capgain_interp": {
+      "nombre_original": "1 if equity cap. gain interpolated to cover exchange closure",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "eq_tr_interp": {
+      "nombre_original": "1 if equity total return interpolated to cover exchange closure",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "eq_dp_interp": {
+      "nombre_original": "1 if equity dividend interpolated or assumed zero to cover exchange closure",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "indicador binario (0/1)",
+      "anio_base": ""
+    },
+    "bond_rate": {
+      "nombre_original": "Gov. bond rate, rate[t] = coupon[t] / p[t-1], or yield to maturity at t",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea"
+    },
+    "eq_div_rtn": {
+      "nombre_original": "Equity dividend return. dp_rtn[t] = dividend[t]/p[t-1]",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "razón decimal según fórmula documental; no porcentaje",
+      "anio_base": ""
+    },
+    "capital_tr": {
+      "nombre_original": "Tot. rtn. on wealth, nominal. Wtd. avg. of housing, equity, bonds and bills",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea"
+    },
+    "risky_tr": {
+      "nombre_original": "Tot. rtn. on risky assets, nominal. Wtd. avg. of housing and equity",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea"
+    },
+    "safe_tr": {
+      "nombre_original": "Tot. rtn. on safe assets, nominal. Equally wtd. avg. of bonds and bills",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea"
+    },
+    "lev": {
+      "nombre_original": "Banks, capital ratio (in %)",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "%",
+      "anio_base": ""
+    },
+    "ltd": {
+      "nombre_original": "Banks, loans-to-deposits ratio (in %)",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "%",
+      "anio_base": ""
+    },
+    "noncore": {
+      "nombre_original": "Banks, noncore funding ratio (in %)",
+      "registro_id": "JST_METODOLOGIA:7",
+      "pagina": 7,
+      "fecha_revision": "2026-12-14",
+      "metodo_revision": "tabla PDF renderizada y contrastada visualmente",
+      "sha256_texto_pagina": "9bcfb7f054c10fd7fb28996ac209affdcf9eaabe6c26eb02fc2b036ac82c7dea",
+      "unidad": "%",
+      "anio_base": ""
+    }
+  }
+}

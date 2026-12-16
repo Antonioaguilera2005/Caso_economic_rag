@@ -1,0 +1,275 @@
+{
+  "uso": "Expansión léxica para localizar candidatos; no contiene evidencia ni traducciones de documentos.",
+  "grupos": [
+    [
+      "paro",
+      "desempleo",
+      "unemployment"
+    ],
+    [
+      "empleo",
+      "employment"
+    ],
+    [
+      "inflacion",
+      "inflation"
+    ],
+    [
+      "precios",
+      "prices",
+      "price"
+    ],
+    [
+      "pib",
+      "gdp"
+    ],
+    [
+      "crecimiento",
+      "growth"
+    ],
+    [
+      "deuda",
+      "debt"
+    ],
+    [
+      "depresion",
+      "depression"
+    ],
+    [
+      "recesion",
+      "recession"
+    ],
+    [
+      "petroleo",
+      "petrolero",
+      "petrolera",
+      "oil"
+    ],
+    [
+      "bancario",
+      "bancarios",
+      "bancaria",
+      "bancarias",
+      "bank",
+      "banks",
+      "banking"
+    ],
+    [
+      "panico",
+      "panicos",
+      "panic",
+      "panics"
+    ],
+    [
+      "prestamista",
+      "lender"
+    ],
+    [
+      "reserva",
+      "reserve"
+    ],
+    [
+      "estabilizadores",
+      "stabilizers",
+      "stabilisers"
+    ],
+    [
+      "automaticos",
+      "automatic"
+    ],
+    [
+      "fiscal",
+      "presupuestario",
+      "budget"
+    ],
+    [
+      "turismo",
+      "tourism"
+    ],
+    [
+      "pandemia",
+      "pandemic"
+    ],
+    [
+      "economia",
+      "economy"
+    ],
+    [
+      "monetaria",
+      "monetario",
+      "monetary"
+    ],
+    [
+      "revolucion",
+      "revolution"
+    ],
+    [
+      "iran",
+      "iranian"
+    ],
+    [
+      "espana",
+      "spain",
+      "spanish"
+    ],
+    [
+      "mundial",
+      "world",
+      "global"
+    ],
+    [
+      "habitante",
+      "capita"
+    ],
+    [
+      "comercio",
+      "trade"
+    ],
+    [
+      "produccion",
+      "output",
+      "production"
+    ],
+    [
+      "interes",
+      "interest"
+    ],
+    [
+      "bce",
+      "ecb"
+    ],
+    [
+      "fmi",
+      "imf"
+    ],
+    [
+      "oro",
+      "gold"
+    ],
+    [
+      "deflacion",
+      "deflation"
+    ],
+    [
+      "estanflacion",
+      "stagflation"
+    ],
+    [
+      "devaluacion",
+      "devaluation"
+    ],
+    [
+      "convertibilidad",
+      "convertibility"
+    ],
+    [
+      "arancel",
+      "aranceles",
+      "tariff",
+      "tariffs"
+    ],
+    [
+      "contagio",
+      "contagion"
+    ],
+    [
+      "oferta",
+      "supply"
+    ],
+    [
+      "demanda",
+      "demand"
+    ],
+    [
+      "liberalizacion",
+      "liberalization",
+      "liberalisation"
+    ],
+    [
+      "reconstruccion",
+      "reconstruction"
+    ],
+    [
+      "francia",
+      "france",
+      "french"
+    ],
+    [
+      "alemania",
+      "germany",
+      "german"
+    ],
+    [
+      "italia",
+      "italy",
+      "italian"
+    ],
+    [
+      "japon",
+      "japan",
+      "japanese"
+    ],
+    [
+      "brasil",
+      "brazil",
+      "brazilian"
+    ],
+    [
+      "portugal",
+      "portuguese"
+    ],
+    [
+      "grecia",
+      "greece",
+      "greek"
+    ],
+    [
+      "rusia",
+      "russia",
+      "russian"
+    ],
+    [
+      "patron oro",
+      "gold standard"
+    ],
+    [
+      "balanza de pagos",
+      "balance of payments"
+    ],
+    [
+      "tipo de cambio",
+      "tipos de cambio",
+      "exchange rate",
+      "exchange rates"
+    ],
+    [
+      "deuda soberana",
+      "sovereign debt"
+    ],
+    [
+      "prestamista de ultima instancia",
+      "lender of last resort"
+    ],
+    [
+      "plan marshall",
+      "marshall plan"
+    ],
+    [
+      "banco mundial",
+      "world bank"
+    ],
+    [
+      "zona euro",
+      "zona del euro",
+      "euro area"
+    ],
+    [
+      "reino unido",
+      "united kingdom"
+    ],
+    [
+      "estados unidos",
+      "united states"
+    ]
+  ]
+}

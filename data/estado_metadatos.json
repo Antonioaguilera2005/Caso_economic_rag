@@ -1,0 +1,66 @@
+{
+  "age": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/AGE?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/age.tsv",
+    "sha256": "cf2ac671eeb04ea4f6687a68bed3cc8b6f25b2e5b7eab1d6a735f8eb9a467ab5",
+    "bytes": 15340,
+    "idioma": "en"
+  },
+  "coicop": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/COICOP?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/coicop.tsv",
+    "sha256": "c31400ed534474490a88a156cc0b86e5997d9734982a1fe9186616c4e0d17815",
+    "bytes": 32803,
+    "idioma": "en"
+  },
+  "freq": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/FREQ?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/freq.tsv",
+    "sha256": "d1b9d0e9b6a81e99337e3393e59b085ed9adbbf60d1c6dbb290f08ce31de402a",
+    "bytes": 191,
+    "idioma": "en"
+  },
+  "geo": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/GEO?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/geo.tsv",
+    "sha256": "ce564e71882e45d18a617111ebb87685720d958a4b21fab12bcb8473246291bd",
+    "bytes": 120267,
+    "idioma": "en"
+  },
+  "na_item": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/NA_ITEM?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/na_item.tsv",
+    "sha256": "37e0e0ea4d9ce56bc754d3b361af2f3449c453536bbec5ac31fc4dc539e534aa",
+    "bytes": 38449,
+    "idioma": "en"
+  },
+  "sector": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/SECTOR?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/sector.tsv",
+    "sha256": "70e1f003daeda27a017aee9d15d0dff53816157a950ce86780ca470943aa458a",
+    "bytes": 3797,
+    "idioma": "en"
+  },
+  "sex": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/SEX?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/sex.tsv",
+    "sha256": "6e60d9ba540577a591be6df958e966d70c747fea4cb8e8e5832a64c7919ddc0f",
+    "bytes": 142,
+    "idioma": "en"
+  },
+  "unit": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/UNIT?format=TSV&lang=en",
+    "fecha_descarga": "2026-12-14",
+    "ruta": "data/raw/metadatos/eurostat/unit.tsv",
+    "sha256": "39c6389ef59e0e21ca3f14d736c9d9df4a71d57376cae8c607778b900bd300cd",
+    "bytes": 42168,
+    "idioma": "en"
+  }
+}

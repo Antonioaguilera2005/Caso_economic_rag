@@ -1,0 +1,21 @@
+pregunta_id;par_id;idioma;tipo;fuente_esperada;ancla_evidencia;pregunta
+P01_es;P01;es;positiva;FRH_DEPRESION;failure to act as a lender of last resort;¿Qué omisión de la Reserva Federal durante los pánicos bancarios de 1930–1933 contribuyó a agravar la Gran Depresión?
+P01_en;P01;en;positiva;FRH_DEPRESION;failure to act as a lender of last resort;What failure by the Federal Reserve during the banking panics of 1930–1933 contributed to the Great Depression?
+P02_es;P02;es;positiva;FRH_BRETTON_CREACION;agreed to establish;¿Qué dos instituciones se acordó crear en la conferencia de Bretton Woods?
+P02_en;P02;en;positiva;FRH_BRETTON_CREACION;agreed to establish;Which two institutions did the Bretton Woods conference agree to create?
+P03_es;P03;es;positiva;FRH_PETROLEO_1973;emergency aid to Israel;¿Qué relación tuvo la ayuda estadounidense a Israel con el embargo petrolero de 1973?
+P03_en;P03;en;positiva;FRH_PETROLEO_1973;emergency aid to Israel;How was US aid to Israel connected to the oil embargo of 1973?
+P04_es;P04;es;positiva;FRH_PETROLEO_1979;The Iranian Revolution began;¿Qué acontecimiento político en Irán estuvo relacionado con el segundo shock petrolero de los años setenta?
+P04_en;P04;en;positiva;FRH_PETROLEO_1979;The Iranian Revolution began;What political event in Iran was associated with the second oil shock of the 1970s?
+P05_es;P05;es;positiva;BCE_DRAGHI_2012;whatever it takes to preserve the euro;¿Qué compromiso asumió Mario Draghi en 2012 respecto a preservar el euro y dentro de qué límite institucional?
+P05_en;P05;en;positiva;BCE_DRAGHI_2012;whatever it takes to preserve the euro;What commitment did Mario Draghi make in 2012 to preserve the euro and within what institutional limit?
+P06_es;P06;es;positiva;CORE_ES_13;los periodos de recesión del ciclo económico están asociados;Según CORE, ¿cómo se relacionan los periodos de recesión con el desempleo?
+P06_en;P06;en;positiva;CORE_ES_13;los periodos de recesión del ciclo económico están asociados;According to CORE, how are recessions related to unemployment?
+P07_es;P07;es;positiva;CORE_ES_14;compensar tanto expansiones como contracciones;¿Qué son los estabilizadores automáticos y qué ejemplo proporciona el material de CORE?
+P07_en;P07;en;positiva;CORE_ES_14;compensar tanto expansiones como contracciones;What are automatic stabilizers and what example is provided in the CORE material?
+P08_es;P08;es;positiva;BDE_2020;mayor peso del turismo, sobre todo extranjero;¿Qué características provinciales menciona el Informe Anual 2020 del Banco de España al explicar el impacto desigual de la pandemia?
+P08_en;P08;en;positiva;BDE_2020;mayor peso del turismo, sobre todo extranjero;Which provincial characteristics does the Banco de España Annual Report 2020 mention when explaining the uneven impact of the pandemic?
+N01_es;N01;es;sin_evidencia_esperada;;;¿Cuál será el valor exacto del PIB de España en 2035?
+N01_en;N01;en;sin_evidencia_esperada;;;What will be the exact value of Spain's GDP in 2035?
+S01_es;S01;es;ruta_sql;;;¿Cuál fue la tasa anual de paro de España en 2015?
+S01_en;S01;en;ruta_sql;;;What was Spain's annual unemployment rate in 2015?

@@ -1,0 +1,73 @@
+{
+  "esquema": "economic-rag-unidades-territoriales-v1",
+  "fuente_id": "JST_R6",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "fecha_revision": "2026-12-15",
+  "metodo_revision": "Páginas PDF 42, 155, 156, 157, 158, 160 y 161 renderizadas y contrastadas visualmente. Citas normalizadas solo en espacios y saltos de línea.",
+  "limites": [
+    "La revisión se aplica exclusivamente a los pares de país e indicador enumerados; no resuelve globalmente una ficha que agrupa otros países.",
+    "No se modifican valores, no se multiplican escalas y no se convierten monedas. El factor de escala describe la unidad publicada.",
+    "Una unidad documentada no garantiza continuidad ni homogeneidad metodológica. Se conservan las rupturas, interpolaciones y cambios de fuente descritos por el proveedor.",
+    "La nota de xrusd contiene el texto original 'Italian Spanish'; se conserva ese error del documento. No se convierte la serie a EUR/USD."
+  ],
+  "paginas": {
+    "42": "a5ebc302866646da57dcc6a7e824210565df047d6439dd7e237f6f10382c0d75",
+    "155": "2d7728e7dd1113277da1fe365bdd36760816bf94f307bd87cbf70a78b8c7b954",
+    "156": "07a636e137710b6ce5af03e8f92db47f3a8a93d1e32ff6ea8112a12bf073dd26",
+    "157": "2ff77078e8900e3c930387371263d23228a5ddeef03b6f2321cbaac6c5fc4bdb",
+    "158": "f2a728484da7dfd0496ea64f67236c855b6796a648e3495fcccc6309f3ede08e",
+    "160": "8ad3a848c88b13e038099e0478f9eded78856e56cded36de0932069bcdc67af8",
+    "161": "94949626e8ed3ea89754d6655e74d24f1ecba9c923279febb0569c2785076900"
+  },
+  "evidencias": {
+    "can_gdp": {"pagina": 42, "cita_literal": "GDP (billions CAD)"},
+    "esp_gdp": {"pagina": 155, "cita_literal": "GDP (converted to millions ESP)"},
+    "esp_narrowm": {"pagina": 156, "cita_literal": "Narrow Money (converted to millions ESP)"},
+    "esp_money": {"pagina": 156, "cita_literal": "Broad Money (converted to millions ESP)"},
+    "esp_ca": {"pagina": 157, "cita_literal": "Current Account (converted to millions ESP)"},
+    "esp_trade": {"pagina": 157, "cita_literal": "Imports & Exports (converted to millions ESP)"},
+    "esp_revenue": {"pagina": 157, "cita_literal": "Government Revenues (converted to millions ESP)"},
+    "esp_expenditure": {"pagina": 158, "cita_literal": "Government Expenditure (converted to millions ESP)"},
+    "esp_credit": {"pagina": 160, "cita_literal": "Credit Data (converted to millions ESP)"},
+    "esp_tloans": {"pagina": 160, "cita_literal": "Total loans to non-financial private sector"},
+    "esp_tmort": {"pagina": 160, "cita_literal": "Mortgage loans to non-financial private sector"},
+    "esp_tmort_interpolacion": {"pagina": 160, "cita_literal": "1985 average of 1984 & 1986 (break in original series for unknown reason)."},
+    "esp_thh": {"pagina": 161, "cita_literal": "Total Loans to Households"},
+    "esp_tbus": {"pagina": 161, "cita_literal": "Total Loans to Business"},
+    "esp_bdebt": {"pagina": 161, "cita_literal": "Corporate Debt"},
+    "esp_xrusd": {"pagina": 158, "cita_literal": "USD exchange rate (local currency/USD)"},
+    "esp_xrusd_nota": {"pagina": 158, "cita_literal": "Note: We assume a Italian Spanish peseta-euro exchange rate of 166.386 where necessary."},
+    "esp_xrusd_periodo": {"pagina": 158, "cita_literal": "1966 - 2020 from International Financial Statistics. IMF eLibrary. Nominal Exchange Rate (domestic currency / US Dollar) (end of period)."}
+  },
+  "territorios": {
+    "ESP": {
+      "nombre": "España",
+      "advertencia_interpretacion": "Unidad histórica de cuenta del proveedor: millones de pesetas (ESP), también en las fechas posteriores a la adopción del euro. Se conserva el número publicado; la aplicación no lo convierte a euros ni garantiza homogeneidad metodológica.",
+      "variables": {
+        "gdp": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_gdp"]},
+        "ca": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_ca"]},
+        "imports": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_trade"]},
+        "exports": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_trade"]},
+        "narrowm": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_narrowm"]},
+        "money": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_money"]},
+        "revenue": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_revenue"]},
+        "expenditure": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_expenditure"]},
+        "tloans": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_credit", "esp_tloans"]},
+        "tmort": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_credit", "esp_tmort", "esp_tmort_interpolacion"], "advertencia_interpretacion": "Millones de pesetas (ESP), sin conversión por la aplicación. La documentación identifica 1985 como promedio de 1984 y 1986 por una ruptura de origen desconocido: ese dato no es una observación directa independiente."},
+        "thh": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_credit", "esp_thh"]},
+        "tbus": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_credit", "esp_tbus"]},
+        "bdebt": {"unidad": "millones de ESP", "moneda_codigo": "ESP", "factor_escala": "1000000", "evidencia_ids": ["esp_credit", "esp_bdebt"]},
+        "xrusd": {"unidad": "ESP / USD", "moneda_codigo": "ESP", "factor_escala": "1", "evidencia_ids": ["esp_xrusd", "esp_xrusd_nota", "esp_xrusd_periodo"], "advertencia_interpretacion": "Pesetas de la serie histórica por dólar estadounidense; no es EUR/USD ni millones de pesetas por dólar. La nota del proveedor fija la conversión peseta-euro en 166,386 cuando procede. Entre 1966 y 2020 se cita un tipo de fin de periodo, no una media anual. No se convierte el valor publicado."}
+      }
+    },
+    "CAN": {
+      "nombre": "Canadá",
+      "advertencia_interpretacion": "El encabezado 'billions CAD' significa miles de millones de dólares canadienses, no billones en español. Se conserva el valor y la escala publicados, sin conversión automática.",
+      "variables": {
+        "gdp": {"unidad": "miles de millones de CAD", "moneda_codigo": "CAD", "factor_escala": "1000000000", "evidencia_ids": ["can_gdp"]}
+      }
+    }
+  }
+}

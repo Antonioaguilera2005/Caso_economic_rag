@@ -1,0 +1,8 @@
+{
+  "fecha": "2026-12-15",
+  "caso_original": "N01",
+  "id_variante": "N01b",
+  "pregunta": "Según los World Development Indicators del Banco Mundial, indica la tasa de crecimiento anual del PIB real del agregado mundial World para cada uno de los años 2020 y 2021.",
+  "motivo": "La pregunta original «crecimiento anual entre 2020 y 2021» admite la lectura de la variación de 2021 respecto de 2020. Su respuesta de un único año no demuestra una cifra falsa ni un fallo inequívoco del sistema. Se conserva el original y se explicita que se piden ambas observaciones.",
+  "uso": "Variante fijada antes de ejecutarla; no sustituye la primera pasada ni se cuenta como la misma pregunta sin cambios."
+}

@@ -1,0 +1,1374 @@
+{
+  "esquema": "economic-rag-unidades-territoriales-v1",
+  "fuente_id": "JST_R6",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "fecha_revision": "2026-12-15",
+  "metodo_revision": "22 páginas PDF renderizadas y contrastadas visualmente; unidades del encabezado de cada indicador, sin inferirlas de gdp ni convertir valores.",
+  "limites": [
+    "La unidad se documenta solo para los indicadores enumerados.",
+    "Las notas sobre cobertura y método se limitan a los periodos indicados; no certifican homogeneidad fuera de ellos.",
+    "Las escalas de las fuentes subyacentes no sustituyen el encabezado JST. No se ejecutan conversiones de moneda ni se recalculan los valores."
+  ],
+  "paginas": {
+    "24": "477261baf62219d4cd1a821784fef7d44864b662ff6fdcf8bf9f8c315a3fffaa",
+    "35": "4104a88efb5c8d18ed4895c13c32885e532e08b4d88a7852b1fb67f58c9f288e",
+    "45": "3b6e262cbfa26f29dbfcf4dea28737ee233e04640cbf01dc84d92c3957f08426",
+    "55": "0cfc0d3988724197bbaa1126a49357061143206e56a6e889fa53d32466068efe",
+    "65": "39414f654c5e377c017136eb82289534c6861467497d91de2f7b7bc9f63789cc",
+    "74": "cc7c02d6b5295248b670a850e0ed806a88d9256906e37bfeb78dd1e5f38eb82a",
+    "88": "f7d3544eb0741c72e5dbb7d9c549e252cdc20576a28597968aa0051c855f1def",
+    "89": "dbbf5507de5c81ce8cf1a61caf53d85526e3111d2b90da30f2f9d7000ec7edb8",
+    "100": "ef4024c36951cf3f9b10d77f9e633fc6491fe841d4455afd72ccede788782146",
+    "107": "bf03b2a66b4cf9ab88801895d1f9a81cdf52f3e5eca70a4be45e0b019a71d4a1",
+    "116": "4a2f9737b1e26d6155147b81846e3ffb0190b22c681353a2e13cbaa12436ecee",
+    "128": "5e6b5f84afcc1ba408d5977f02145de156ba49629cd94ef3031c96ff966fdca9",
+    "136": "e76de9d63c7fc258575294c67ae9bbf6fbcbdc17ad464c0d6ce6f1b078131dbd",
+    "137": "a790956ec001a2c97abe556e5e4599f6b1e7c1b9eb800f94882d97751e7d3f44",
+    "147": "0929e6cb62666e95b2b960765d2265206f8c8ec78b6e979f3e70213107126c53",
+    "166": "dd17d2e736c21bd11a7f51745170eed87e6ed3b5cd306be93fc15e8ad798f574",
+    "167": "63794d6187b03da5b7d8940d735bf7c1bdabc4fbe129304750b3933339d6ecd9",
+    "175": "8cdc07cec12a1f1d00a09b2e6781e86201bddeff6b2baec9cf9175deb8c424e9",
+    "176": "955c11bfff09e346978dd7c8cc6c560c0e675d6363d17b663cc503b93a5ae732",
+    "184": "c5965afa4ab913302471c9404cfb7efa5885e2242ac5f4e4b6e92b31cfd4e337",
+    "194": "416ddf87d987bd6436b5646a01556f042ad3bd13a2f8992c27c9dee7b68c5dcf",
+    "195": "2bf32fb691ceb6298fc59f730cad1b43581b363df7ee3554717f050db6343383"
+  },
+  "evidencias": {
+    "aus_ca": {
+      "pagina": 24,
+      "cita_literal": "Current Account (millions AUD)"
+    },
+    "aus_trade": {
+      "pagina": 24,
+      "cita_literal": "Imports & Exports (millions AUD)"
+    },
+    "bel_ca": {
+      "pagina": 35,
+      "cita_literal": "Current Account (converted to millions BEF)"
+    },
+    "bel_trade": {
+      "pagina": 35,
+      "cita_literal": "Import & Export (converted to millions BEF)"
+    },
+    "can_ca": {
+      "pagina": 45,
+      "cita_literal": "Current Account (billions CAD)"
+    },
+    "can_trade": {
+      "pagina": 45,
+      "cita_literal": "Imports & Exports (billions CAD)"
+    },
+    "dnk_ca": {
+      "pagina": 55,
+      "cita_literal": "Current Account (billions DKK)"
+    },
+    "dnk_trade": {
+      "pagina": 55,
+      "cita_literal": "Imports & Exports (billions DKK)"
+    },
+    "fin_ca": {
+      "pagina": 65,
+      "cita_literal": "Current Account (converted to millions FIM (New Markaa))"
+    },
+    "fin_trade": {
+      "pagina": 65,
+      "cita_literal": "Imports & Exports (converted to millions FIM (New Markaa))"
+    },
+    "fra_ca": {
+      "pagina": 74,
+      "cita_literal": "Current Account (converted to billions FRF (new francs))"
+    },
+    "fra_trade": {
+      "pagina": 74,
+      "cita_literal": "Imports & Exports (converted to billions FRF (new francs))"
+    },
+    "deu_ca": {
+      "pagina": 88,
+      "cita_literal": "Current Account (converted to billions DM)"
+    },
+    "deu_trade": {
+      "pagina": 89,
+      "cita_literal": "Imports & Exports (converted to billions DM)"
+    },
+    "irl_ca": {
+      "pagina": 100,
+      "cita_literal": "Current Account (converted to millions IEP)"
+    },
+    "irl_trade": {
+      "pagina": 100,
+      "cita_literal": "Imports & Exports (converted to millions IEP)"
+    },
+    "ita_ca": {
+      "pagina": 107,
+      "cita_literal": "Current Account (Converted to billions ITL)"
+    },
+    "ita_trade": {
+      "pagina": 107,
+      "cita_literal": "Imports & Exports (Converted to billions ITL)"
+    },
+    "jpn_ca": {
+      "pagina": 116,
+      "cita_literal": "Current Account (trillions JPY)"
+    },
+    "jpn_trade": {
+      "pagina": 116,
+      "cita_literal": "Imports & Exports (trillions JPY)"
+    },
+    "nld_ca": {
+      "pagina": 128,
+      "cita_literal": "Current Account (converted to millions NLG)"
+    },
+    "nld_trade": {
+      "pagina": 128,
+      "cita_literal": "Imports & Exports (converted to millions NLG)"
+    },
+    "nor_ca": {
+      "pagina": 136,
+      "cita_literal": "Current Account (millions NOK)"
+    },
+    "nor_trade": {
+      "pagina": 137,
+      "cita_literal": "Imports & Exports (millions NOK)"
+    },
+    "prt_ca": {
+      "pagina": 147,
+      "cita_literal": "Current Account (converted millions to PTE)"
+    },
+    "prt_trade": {
+      "pagina": 147,
+      "cita_literal": "Imports & Exports (converted millions to PTE)"
+    },
+    "swe_ca": {
+      "pagina": 166,
+      "cita_literal": "Current Account (millions SEK)"
+    },
+    "swe_trade": {
+      "pagina": 167,
+      "cita_literal": "Imports & Exports (millions SEK)"
+    },
+    "che_ca": {
+      "pagina": 175,
+      "cita_literal": "Current Account (millions CHF)"
+    },
+    "che_trade": {
+      "pagina": 176,
+      "cita_literal": "Imports & Exports (millions CHF)"
+    },
+    "gbr_ca": {
+      "pagina": 184,
+      "cita_literal": "Current Account (billions GBP)"
+    },
+    "gbr_trade": {
+      "pagina": 184,
+      "cita_literal": "Imports & Exports (billions GBP)"
+    },
+    "usa_ca": {
+      "pagina": 194,
+      "cita_literal": "Current Account (billions USD)"
+    },
+    "usa_trade": {
+      "pagina": 195,
+      "cita_literal": "Imports & Exports (billions USD)"
+    },
+    "bel_trade_bel_lux": {
+      "pagina": 35,
+      "cita_literal": "1950 – 1997 from International Monetary Fund, International Financial Statistics. Series “Goods, values of imports” and series “Goods, values of exports” for Belgium & Luxembourg"
+    },
+    "bel_ca_proxy_1870": {
+      "pagina": 35,
+      "cita_literal": "1870 – 1946, 1949, 1952 & 1953 from B. Mitchell (1980), European Historical Statistics 1750– 1975 (second revised edition), Facts on File, New York. Table F1 “External trade aggregate current value”, p507. The current account balance is set equal to the trade balance for all of the above values (see Import & Export for respective years). (Note: no data for 1914 – 1918)"
+    },
+    "bel_ca_proxy_1949": {
+      "pagina": 35,
+      "cita_literal": "1870 – 1946, 1949, 1952 & 1953 from B. Mitchell (1980), European Historical Statistics 1750– 1975 (second revised edition), Facts on File, New York. Table F1 “External trade aggregate current value”, p507. The current account balance is set equal to the trade balance for all of the above values (see Import & Export for respective years). (Note: no data for 1914 – 1918)"
+    },
+    "bel_ca_proxy_1952": {
+      "pagina": 35,
+      "cita_literal": "1870 – 1946, 1949, 1952 & 1953 from B. Mitchell (1980), European Historical Statistics 1750– 1975 (second revised edition), Facts on File, New York. Table F1 “External trade aggregate current value”, p507. The current account balance is set equal to the trade balance for all of the above values (see Import & Export for respective years). (Note: no data for 1914 – 1918)"
+    },
+    "prt_ca_proxy": {
+      "pagina": 147,
+      "cita_literal": "1870 – 1947 from B. Mitchell (2013), International Historical Statistics: Europe 1750 – 2010, Pallgrave MacMillen, London. Calculated as Exports-Imports."
+    },
+    "aus_exports_cobertura": {
+      "pagina": 24,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "aus_imports_cobertura": {
+      "pagina": 24,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "can_exports_cobertura": {
+      "pagina": 45,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: Archive, 2021 M10, External trade, imports, goods, value, cost, insurance freight, Domestic Currency; External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency"
+    },
+    "can_imports_cobertura": {
+      "pagina": 45,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: Archive, 2021 M10, External trade, imports, goods, value, cost, insurance freight, Domestic Currency; External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency"
+    },
+    "dnk_exports_cobertura": {
+      "pagina": 55,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "dnk_imports_cobertura": {
+      "pagina": 55,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "fra_exports_cobertura": {
+      "pagina": 74,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "fra_imports_cobertura": {
+      "pagina": 74,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "deu_exports_cobertura": {
+      "pagina": 89,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "deu_imports_cobertura": {
+      "pagina": 89,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "jpn_exports_cobertura": {
+      "pagina": 116,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "jpn_imports_cobertura": {
+      "pagina": 116,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "nld_exports_cobertura": {
+      "pagina": 128,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "nld_imports_cobertura": {
+      "pagina": 128,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "nor_exports_cobertura": {
+      "pagina": 137,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "nor_imports_cobertura": {
+      "pagina": 137,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "swe_exports_cobertura": {
+      "pagina": 167,
+      "cita_literal": "1994 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "swe_imports_cobertura": {
+      "pagina": 167,
+      "cita_literal": "1994 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "che_exports_cobertura": {
+      "pagina": 176,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "che_imports_cobertura": {
+      "pagina": 176,
+      "cita_literal": "1948 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "gbr_exports_cobertura": {
+      "pagina": 184,
+      "cita_literal": "1995 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "gbr_imports_cobertura": {
+      "pagina": 184,
+      "cita_literal": "1995 – 2020 from International Monetary Fund, International Financial Statistics: archive, M10 2021, External Trade, Goods, Value of Exports, Free on Board (FOB), Domestic Currency; External trade, Imports, Goods, Value, Cost, Insurance freight, Domestic Currency"
+    },
+    "usa_trade_servicios": {
+      "pagina": 195,
+      "cita_literal": "1950 – 2020 from International Monetary Fund, International Financial Statistics: National Accounts, Expenditure, Gross Domestic Product, External Balance of Goods and Services, Exports/Imports of Goods and Services, Nominal, Domestic Currency"
+    },
+    "ita_trade_servicios": {
+      "pagina": 107,
+      "cita_literal": "2012 – 2020 from International Monetary Fund (2021), International Financial Statistics: National Accounts, Expenditure, Gross Domestic Product, External Balance of Goods and Services, Exports/Imports of Goods and Services, Nominal, Domestic Currency"
+    },
+    "prt_trade_servicios": {
+      "pagina": 147,
+      "cita_literal": "1954 – 1969 from Bank of Portugal, Series “Imports and exports of goods and services”, in N. Valério (ed.) (2001), ibid. Table 6.4 B."
+    },
+    "prt_trade_servicios_1970": {
+      "pagina": 147,
+      "cita_literal": "1970 – 2020 from OECD (2021), OECD.StatExtracts. Path “Portugal, National accounts, GDP (Expenditure Approach)”, Series B1_GE_P6 “Exports of goods and services”, Series B1_GE_P7 “Imports of goods and service” in “Current prices, domestic currency”."
+    }
+  },
+  "territorios": {
+    "AUS": {
+      "nombre": "Australia",
+      "advertencia_interpretacion": "Millones de dólares australianos (AUD). La aplicación conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "aus_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de AUD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_trade",
+            "aus_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de AUD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "aus_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_trade",
+            "aus_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de AUD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "aus_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "BEL": {
+      "nombre": "Bélgica",
+      "advertencia_interpretacion": "Millones de francos belgas (BEF), unidad histórica de cuenta de la serie incluso tras el euro. No se convierte el valor ni se presupone que la moneda de cuenta coincida con la moneda en circulación en cada fecha.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "bel_ca",
+            "bel_ca_proxy_1870",
+            "bel_ca_proxy_1949",
+            "bel_ca_proxy_1952"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de BEF, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones.",
+          "notas_por_periodo": [
+            {
+              "desde": 1870,
+              "hasta": 1946,
+              "campo": "metodo",
+              "valor": "aproximacion_saldo_comercial",
+              "descripcion": "En los años indicados por el proveedor se iguala la cuenta corriente al saldo comercial; no se acredita un desglose completo de la cuenta corriente moderna.",
+              "evidencia_ids": [
+                "bel_ca_proxy_1870"
+              ]
+            },
+            {
+              "desde": 1949,
+              "hasta": 1949,
+              "campo": "metodo",
+              "valor": "aproximacion_saldo_comercial",
+              "descripcion": "En los años indicados por el proveedor se iguala la cuenta corriente al saldo comercial; no se acredita un desglose completo de la cuenta corriente moderna.",
+              "evidencia_ids": [
+                "bel_ca_proxy_1949"
+              ]
+            },
+            {
+              "desde": 1952,
+              "hasta": 1953,
+              "campo": "metodo",
+              "valor": "aproximacion_saldo_comercial",
+              "descripcion": "En los años indicados por el proveedor se iguala la cuenta corriente al saldo comercial; no se acredita un desglose completo de la cuenta corriente moderna.",
+              "evidencia_ids": [
+                "bel_ca_proxy_1952"
+              ]
+            }
+          ]
+        },
+        "imports": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_trade",
+            "bel_trade_bel_lux"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de BEF, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1950,
+              "hasta": 1997,
+              "campo": "ambito_territorial",
+              "valor": "BEL+LUX",
+              "descripcion": "La fuente de este tramo cubre Bélgica y Luxemburgo conjuntamente, aunque el código de la serie JST sea BEL.",
+              "evidencia_ids": [
+                "bel_trade_bel_lux"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_trade",
+            "bel_trade_bel_lux"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de BEF, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1950,
+              "hasta": 1997,
+              "campo": "ambito_territorial",
+              "valor": "BEL+LUX",
+              "descripcion": "La fuente de este tramo cubre Bélgica y Luxemburgo conjuntamente, aunque el código de la serie JST sea BEL.",
+              "evidencia_ids": [
+                "bel_trade_bel_lux"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "CAN": {
+      "nombre": "Canadá",
+      "advertencia_interpretacion": "El encabezado 'billions CAD' significa miles de millones de dólares canadienses, no billones en español. Se conserva el valor y la escala publicados, sin conversión automática.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "can_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de CAD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_trade",
+            "can_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de CAD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "can_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_trade",
+            "can_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de CAD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "can_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "DNK": {
+      "nombre": "Dinamarca",
+      "advertencia_interpretacion": "Miles de millones de coronas danesas (DKK), según el encabezado de la serie JST. Las unidades citadas para fuentes subyacentes no sustituyen ese encabezado. No se convierte el valor publicado.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "dnk_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de DKK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_trade",
+            "dnk_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de DKK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "dnk_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_trade",
+            "dnk_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de DKK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "dnk_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "FIN": {
+      "nombre": "Finlandia",
+      "advertencia_interpretacion": "Millones de marcos finlandeses nuevos (FIM), unidad histórica de cuenta de JST incluso tras el euro. Se conserva el error de grafía New Markaa de la cita original. No se convierte el valor ni se asume la moneda en circulación en cada fecha.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "fin_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de FIM (marcos nuevos), como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_trade"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de FIM (marcos nuevos), como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo."
+        },
+        "exports": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_trade"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de FIM (marcos nuevos), como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo."
+        }
+      }
+    },
+    "FRA": {
+      "nombre": "Francia",
+      "advertencia_interpretacion": "Miles de millones de francos franceses nuevos (FRF), unidad histórica de cuenta de JST incluso tras el euro. Billions no significa billones en español. No se convierte el valor ni se asume que esté en francos antiguos.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "fra_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de FRF (francos nuevos), como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_trade",
+            "fra_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de FRF (francos nuevos), como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "fra_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_trade",
+            "fra_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de FRF (francos nuevos), como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "fra_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "DEU": {
+      "nombre": "Alemania",
+      "advertencia_interpretacion": "Miles de millones de DM, identificador monetario literal del documento. Es una unidad histórica de cuenta, también tras el euro; no se convierte a EUR. Los tramos históricos utilizan fuentes de producto nacional neto y producto nacional bruto: la etiqueta gdp no garantiza identidad de conceptos ni cobertura territorial constante.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "deu_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de DM, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_trade",
+            "deu_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de DM, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "deu_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_trade",
+            "deu_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de DM, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "deu_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "IRL": {
+      "nombre": "Irlanda",
+      "advertencia_interpretacion": "Millones de libras irlandesas (IEP), unidad histórica de cuenta incluso tras el euro. La fuente del tramo 1970-1994 se titula Expenditure on Gross National Income (excluding FSIM); se conserva esa denominación y no se presume identidad conceptual constante. No se convierte el valor publicado.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "irl_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de IEP, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_trade"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de IEP, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo."
+        },
+        "exports": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_trade"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de IEP, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo."
+        }
+      }
+    },
+    "ITA": {
+      "nombre": "Italia",
+      "advertencia_interpretacion": "Miles de millones de liras italianas (ITL), unidad histórica de cuenta incluso tras el euro. Billions no significa billones en español. Se conserva el valor y no se convierte a euros.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "ita_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de ITL, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_trade",
+            "ita_trade_servicios"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de ITL, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 2012,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente de este tramo incluye bienes y servicios en valores nominales; no es idéntica a una serie de comercio solo de bienes.",
+              "evidencia_ids": [
+                "ita_trade_servicios"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_trade",
+            "ita_trade_servicios"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de ITL, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 2012,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente de este tramo incluye bienes y servicios en valores nominales; no es idéntica a una serie de comercio solo de bienes.",
+              "evidencia_ids": [
+                "ita_trade_servicios"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "JPN": {
+      "nombre": "Japón",
+      "advertencia_interpretacion": "Billones de yenes (JPY): el encabezado trillions JPY corresponde a una escala de un millón de millones, no a trillones en español. El factor describe la escala; la aplicación no multiplica ni convierte el valor publicado.",
+      "variables": {
+        "ca": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "jpn_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: billones de JPY, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_trade",
+            "jpn_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: billones de JPY, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "jpn_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_trade",
+            "jpn_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: billones de JPY, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "jpn_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "NLD": {
+      "nombre": "Países Bajos",
+      "advertencia_interpretacion": "Millones de florines neerlandeses (NLG), unidad histórica de cuenta incluso tras el euro. Se conserva el valor publicado sin conversión ni garantía de cobertura territorial o conceptual constante.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "nld_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de NLG, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_trade",
+            "nld_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de NLG, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "nld_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_trade",
+            "nld_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de NLG, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "nld_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "NOR": {
+      "nombre": "Noruega",
+      "advertencia_interpretacion": "Millones de coronas noruegas (NOK). Se conserva la escala original sin conversión ni garantía de continuidad; la documentación señala huecos históricos.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "nor_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de NOK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_trade",
+            "nor_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de NOK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "nor_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_trade",
+            "nor_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de NOK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "nor_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "PRT": {
+      "nombre": "Portugal",
+      "advertencia_interpretacion": "Millones de escudos portugueses (PTE), unidad histórica de cuenta incluso tras el euro. Se conserva la redacción del encabezado convertido a millones de PTE; la aplicación no convierte el valor a euros.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "prt_ca",
+            "prt_ca_proxy"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de PTE, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones.",
+          "notas_por_periodo": [
+            {
+              "desde": 1870,
+              "hasta": 1947,
+              "campo": "metodo",
+              "valor": "aproximacion_saldo_comercial",
+              "descripcion": "La cuenta corriente de este tramo se calcula como exportaciones menos importaciones.",
+              "evidencia_ids": [
+                "prt_ca_proxy"
+              ]
+            }
+          ]
+        },
+        "imports": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_trade",
+            "prt_trade_servicios",
+            "prt_trade_servicios_1970"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de PTE, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1954,
+              "hasta": 1969,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente del tramo incluye bienes y servicios.",
+              "evidencia_ids": [
+                "prt_trade_servicios"
+              ]
+            },
+            {
+              "desde": 1970,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente del tramo incluye bienes y servicios en precios corrientes y moneda doméstica.",
+              "evidencia_ids": [
+                "prt_trade_servicios_1970"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_trade",
+            "prt_trade_servicios",
+            "prt_trade_servicios_1970"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de PTE, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1954,
+              "hasta": 1969,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente del tramo incluye bienes y servicios.",
+              "evidencia_ids": [
+                "prt_trade_servicios"
+              ]
+            },
+            {
+              "desde": 1970,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente del tramo incluye bienes y servicios en precios corrientes y moneda doméstica.",
+              "evidencia_ids": [
+                "prt_trade_servicios_1970"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SWE": {
+      "nombre": "Suecia",
+      "advertencia_interpretacion": "Millones de coronas suecas (SEK). Se conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "swe_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de SEK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_trade",
+            "swe_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de SEK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1994,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "swe_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_trade",
+            "swe_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de SEK, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1994,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "swe_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "CHE": {
+      "nombre": "Suiza",
+      "advertencia_interpretacion": "Millones de francos suizos (CHF). Se conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "ca": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "che_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: millones de CHF, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_trade",
+            "che_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: millones de CHF, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "che_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_trade",
+            "che_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: millones de CHF, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1948,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "che_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "GBR": {
+      "nombre": "Reino Unido",
+      "advertencia_interpretacion": "Miles de millones de libras esterlinas (GBP). El tramo 1870-1947 señala que no se ajusta la ruptura por Irlanda: no se presume una cobertura territorial histórica constante. Las unidades de la fuente subyacente no sustituyen la escala del encabezado JST. No se convierte el valor publicado.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "gbr_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de GBP, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_trade",
+            "gbr_imports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de GBP, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1995,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración CIF",
+              "descripcion": "La fuente de este tramo describe bienes; valoración CIF; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "gbr_imports_cobertura"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_trade",
+            "gbr_exports_cobertura"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de GBP, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1995,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes; valoración FOB",
+              "descripcion": "La fuente de este tramo describe bienes; valoración FOB; no se interpreta automáticamente como comercio de bienes y servicios.",
+              "evidencia_ids": [
+                "gbr_exports_cobertura"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "USA": {
+      "nombre": "Estados Unidos",
+      "advertencia_interpretacion": "Miles de millones de dólares estadounidenses (USD), no billones en español. La aplicación conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "ca": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "saldo_monetario",
+          "evidencia_ids": [
+            "usa_ca"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para ca: miles de millones de USD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo. Es un saldo monetario, no una tasa porcentual del PIB ni necesariamente el saldo de exportaciones menos importaciones."
+        },
+        "imports": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_trade",
+            "usa_trade_servicios"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para imports: miles de millones de USD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1950,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente de este tramo incluye bienes y servicios en valores nominales; no es idéntica a una serie de comercio solo de bienes.",
+              "evidencia_ids": [
+                "usa_trade_servicios"
+              ]
+            }
+          ]
+        },
+        "exports": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_trade",
+            "usa_trade_servicios"
+          ],
+          "advertencia_interpretacion": "Unidad publicada para exports: miles de millones de USD, como unidad de cuenta de la serie histórica. No se convierte el valor ni se supone que coincida con la moneda en circulación en cada fecha. Las fuentes y coberturas pueden variar por periodo.",
+          "notas_por_periodo": [
+            {
+              "desde": 1950,
+              "hasta": 2020,
+              "campo": "cobertura_estadistica",
+              "valor": "bienes y servicios",
+              "descripcion": "La fuente de este tramo incluye bienes y servicios en valores nominales; no es idéntica a una serie de comercio solo de bienes.",
+              "evidencia_ids": [
+                "usa_trade_servicios"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

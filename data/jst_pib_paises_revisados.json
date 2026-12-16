@@ -1,0 +1,340 @@
+{
+  "esquema": "economic-rag-unidades-territoriales-v1",
+  "fuente_id": "JST_R6",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "fecha_revision": "2026-12-15",
+  "metodo_revision": "Dieciséis páginas PDF renderizadas y revisadas visualmente. Complemento de la revisión inicial de España y Canadá, sin sustituir sus entradas.",
+  "limites": [
+    "Las unidades se aplican solo a gdp de los países enumerados, no a todas sus variables monetarias.",
+    "Se conserva el encabezado de la serie armonizada JST. Las fuentes subyacentes pueden tener otras unidades antes de su tratamiento por el proveedor.",
+    "Una unidad histórica documentada no acredita cobertura territorial constante, identidad de conceptos ni continuidad de datos.",
+    "No se convierten monedas ni escalas; billions corresponde a miles de millones y trillions a billones en español."
+  ],
+  "paginas": {
+    "21": "f23888e6a1f6ea80f256d754ba2a074a706703be61b257c0dbe1572441e52304",
+    "32": "f7d6d87027454e4e58fef6d9c6d944302e82d5616ae7cc30211d2d54f519e1e6",
+    "53": "5f1df7168f0bcbc520aeb0461eb77bb49595cc70d8c2f3122ff7c656009e50d7",
+    "62": "c9a0f15671c2c0ab78d3366dfa05cb9afcac7868278212509f2af44ae1382d4f",
+    "71": "ce6a3f4cfe7aa921738b7150a03ea00811b305e8fbe06c22efee3e22e88dd52b",
+    "85": "5a1c468179c7220af7189adf39ac968bc819def8a250b42def3c6ffc106aebc5",
+    "98": "ff62f85cd5d65be4deadbaf16bb7e8e5c79da7ccda07b3ce473a44eedcc89bff",
+    "104": "9ef351c1c29f761a90954c79987c3ba3340e4655704dbd7c5e7a430865edadb7",
+    "113": "dba0112b86f05a11fcc58131235e169802254124b602f5769b0bdec79102d243",
+    "125": "df2d98768167a13f04a9e5ef4712db39de7a5015fc710d4e76c19b7a6368b0cc",
+    "135": "e4000b68410772315d7981b97e2553d814655f040614899bb6c209157a2e2842",
+    "144": "741a112df45378c8c6a8727158f2c564dc8124319d8551dc37852eb0c2cc46c9",
+    "164": "ff733dcbf23c7d757517c6fab5cfef385855b6dc597fcd5dc825ce3dbde5f77f",
+    "173": "0e447b0a56f25a106c8078b065470e42bf854f48f046b23d769b0ef79bc38e00",
+    "182": "39360970255e126faf053243a4e52312c1e9676eae4bfe6d3a2d69bc156e5fb8",
+    "192": "01654d69753650dfb62ecc721c2ba85eea2f0913b62b7c797da7cf8916c72ab0"
+  },
+  "evidencias": {
+    "aus_gdp": {
+      "pagina": 21,
+      "cita_literal": "GDP (millions AUD)"
+    },
+    "bel_gdp": {
+      "pagina": 32,
+      "cita_literal": "GDP (converted to millions BEF)"
+    },
+    "dnk_gdp": {
+      "pagina": 53,
+      "cita_literal": "GDP (billions DKK)"
+    },
+    "fin_gdp": {
+      "pagina": 62,
+      "cita_literal": "GDP (converted to millions FIM (New Markaa))"
+    },
+    "fra_gdp": {
+      "pagina": 71,
+      "cita_literal": "GDP (converted to billions FRF (new francs))"
+    },
+    "deu_gdp": {
+      "pagina": 85,
+      "cita_literal": "GDP (converted to billions DM)"
+    },
+    "deu_gdp_concepto": {
+      "pagina": 85,
+      "cita_literal": "A Compromise Estimate of German Net National Product, 1851-1913"
+    },
+    "irl_gdp": {
+      "pagina": 98,
+      "cita_literal": "GDP (converted to millions IEP)"
+    },
+    "irl_gdp_concepto": {
+      "pagina": 98,
+      "cita_literal": "Expenditure on Gross National Income (excluding FSIM) at Current Market Prices. Chainlinked"
+    },
+    "ita_gdp": {
+      "pagina": 104,
+      "cita_literal": "GDP (Converted to billions ITL)"
+    },
+    "jpn_gdp": {
+      "pagina": 113,
+      "cita_literal": "GDP (trillions JPY)"
+    },
+    "nld_gdp": {
+      "pagina": 125,
+      "cita_literal": "GDP (converted to millions NLG)"
+    },
+    "nor_gdp": {
+      "pagina": 135,
+      "cita_literal": "GDP (millions NOK)"
+    },
+    "prt_gdp": {
+      "pagina": 144,
+      "cita_literal": "GDP (converted millions to PTE)"
+    },
+    "swe_gdp": {
+      "pagina": 164,
+      "cita_literal": "GDP (millions SEK)"
+    },
+    "che_gdp": {
+      "pagina": 173,
+      "cita_literal": "GDP (millions CHF)"
+    },
+    "gbr_gdp": {
+      "pagina": 182,
+      "cita_literal": "GDP (billions GBP)"
+    },
+    "gbr_gdp_territorio": {
+      "pagina": 182,
+      "cita_literal": "no break adjustment for Ireland"
+    },
+    "usa_gdp": {
+      "pagina": 192,
+      "cita_literal": "GDP (billions USD)"
+    }
+  },
+  "territorios": {
+    "AUS": {
+      "nombre": "Australia",
+      "advertencia_interpretacion": "Millones de dólares australianos (AUD). La aplicación conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "aus_gdp"
+          ]
+        }
+      }
+    },
+    "BEL": {
+      "nombre": "Bélgica",
+      "advertencia_interpretacion": "Millones de francos belgas (BEF), unidad histórica de cuenta de la serie incluso tras el euro. No se convierte el valor ni se presupone que la moneda de cuenta coincida con la moneda en circulación en cada fecha.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "bel_gdp"
+          ]
+        }
+      }
+    },
+    "DNK": {
+      "nombre": "Dinamarca",
+      "advertencia_interpretacion": "Miles de millones de coronas danesas (DKK), según el encabezado de la serie JST. Las unidades citadas para fuentes subyacentes no sustituyen ese encabezado. No se convierte el valor publicado.",
+      "variables": {
+        "gdp": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "evidencia_ids": [
+            "dnk_gdp"
+          ]
+        }
+      }
+    },
+    "FIN": {
+      "nombre": "Finlandia",
+      "advertencia_interpretacion": "Millones de marcos finlandeses nuevos (FIM), unidad histórica de cuenta de JST incluso tras el euro. Se conserva el error de grafía New Markaa de la cita original. No se convierte el valor ni se asume la moneda en circulación en cada fecha.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "fin_gdp"
+          ]
+        }
+      }
+    },
+    "FRA": {
+      "nombre": "Francia",
+      "advertencia_interpretacion": "Miles de millones de francos franceses nuevos (FRF), unidad histórica de cuenta de JST incluso tras el euro. Billions no significa billones en español. No se convierte el valor ni se asume que esté en francos antiguos.",
+      "variables": {
+        "gdp": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "evidencia_ids": [
+            "fra_gdp"
+          ]
+        }
+      }
+    },
+    "DEU": {
+      "nombre": "Alemania",
+      "advertencia_interpretacion": "Miles de millones de DM, identificador monetario literal del documento. Es una unidad histórica de cuenta, también tras el euro; no se convierte a EUR. Los tramos históricos utilizan fuentes de producto nacional neto y producto nacional bruto: la etiqueta gdp no garantiza identidad de conceptos ni cobertura territorial constante.",
+      "variables": {
+        "gdp": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "evidencia_ids": [
+            "deu_gdp",
+            "deu_gdp_concepto"
+          ]
+        }
+      }
+    },
+    "IRL": {
+      "nombre": "Irlanda",
+      "advertencia_interpretacion": "Millones de libras irlandesas (IEP), unidad histórica de cuenta incluso tras el euro. La fuente del tramo 1970-1994 se titula Expenditure on Gross National Income (excluding FSIM); se conserva esa denominación y no se presume identidad conceptual constante. No se convierte el valor publicado.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "irl_gdp",
+            "irl_gdp_concepto"
+          ]
+        }
+      }
+    },
+    "ITA": {
+      "nombre": "Italia",
+      "advertencia_interpretacion": "Miles de millones de liras italianas (ITL), unidad histórica de cuenta incluso tras el euro. Billions no significa billones en español. Se conserva el valor y no se convierte a euros.",
+      "variables": {
+        "gdp": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "evidencia_ids": [
+            "ita_gdp"
+          ]
+        }
+      }
+    },
+    "JPN": {
+      "nombre": "Japón",
+      "advertencia_interpretacion": "Billones de yenes (JPY): el encabezado trillions JPY corresponde a una escala de un millón de millones, no a trillones en español. El factor describe la escala; la aplicación no multiplica ni convierte el valor publicado.",
+      "variables": {
+        "gdp": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "evidencia_ids": [
+            "jpn_gdp"
+          ]
+        }
+      }
+    },
+    "NLD": {
+      "nombre": "Países Bajos",
+      "advertencia_interpretacion": "Millones de florines neerlandeses (NLG), unidad histórica de cuenta incluso tras el euro. Se conserva el valor publicado sin conversión ni garantía de cobertura territorial o conceptual constante.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "nld_gdp"
+          ]
+        }
+      }
+    },
+    "NOR": {
+      "nombre": "Noruega",
+      "advertencia_interpretacion": "Millones de coronas noruegas (NOK). Se conserva la escala original sin conversión ni garantía de continuidad; la documentación señala huecos históricos.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "nor_gdp"
+          ]
+        }
+      }
+    },
+    "PRT": {
+      "nombre": "Portugal",
+      "advertencia_interpretacion": "Millones de escudos portugueses (PTE), unidad histórica de cuenta incluso tras el euro. Se conserva la redacción del encabezado convertido a millones de PTE; la aplicación no convierte el valor a euros.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "prt_gdp"
+          ]
+        }
+      }
+    },
+    "SWE": {
+      "nombre": "Suecia",
+      "advertencia_interpretacion": "Millones de coronas suecas (SEK). Se conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "swe_gdp"
+          ]
+        }
+      }
+    },
+    "CHE": {
+      "nombre": "Suiza",
+      "advertencia_interpretacion": "Millones de francos suizos (CHF). Se conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "gdp": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "evidencia_ids": [
+            "che_gdp"
+          ]
+        }
+      }
+    },
+    "GBR": {
+      "nombre": "Reino Unido",
+      "advertencia_interpretacion": "Miles de millones de libras esterlinas (GBP). El tramo 1870-1947 señala que no se ajusta la ruptura por Irlanda: no se presume una cobertura territorial histórica constante. Las unidades de la fuente subyacente no sustituyen la escala del encabezado JST. No se convierte el valor publicado.",
+      "variables": {
+        "gdp": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "evidencia_ids": [
+            "gbr_gdp",
+            "gbr_gdp_territorio"
+          ]
+        }
+      }
+    },
+    "USA": {
+      "nombre": "Estados Unidos",
+      "advertencia_interpretacion": "Miles de millones de dólares estadounidenses (USD), no billones en español. La aplicación conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "gdp": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "evidencia_ids": [
+            "usa_gdp"
+          ]
+        }
+      }
+    }
+  }
+}

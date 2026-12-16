@@ -1,0 +1,21 @@
+{
+  "esquema": "economic-rag-codificaciones-jst-v1",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "fecha_revision": "2026-12-15",
+  "fuente": {
+    "ruta": "data/raw/metadatos/jst/variables_web.html",
+    "url": "https://www.macrohistory.net/database/",
+    "sha256": "e4973d4af7ce8f4bd19b79b948e978a22d9669ac9b826712f1a978945f2281a2",
+    "ubicacion": "VARIABLES OVERVIEW > Peg Data",
+    "texto_seccion": "Peg (0-1 dummy), Strict Peg (0-1 dummy), Peg Type (Base, Peg, Float), Peg Base"
+  },
+  "variables": {
+    "peg": {"cita_literal": "Peg (0-1 dummy)", "registro_id": "JST_WEB_VARIABLES:peg"},
+    "peg_strict": {"cita_literal": "Strict Peg (0-1 dummy)", "registro_id": "JST_WEB_VARIABLES:peg_strict"}
+  },
+  "limites": [
+    "La página oficial documenta la escala 0/1 de ambos campos. Los significados detallados y periodos requieren las notas del país.",
+    "Cero es un estado disponible, no una ausencia. Los códigos no son porcentajes ni probabilidades.",
+    "La consulta exploratoria del Stata oficial R6 no proporcionó etiquetas de unidad adicionales; no se deducen las restantes escalas a partir de sus valores."
+  ]
+}

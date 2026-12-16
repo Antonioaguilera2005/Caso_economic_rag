@@ -1,0 +1,2058 @@
+{
+  "esquema": "economic-rag-unidades-territoriales-v1",
+  "fuente_id": "JST_R6",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "fecha_revision": "2026-12-16",
+  "metodo_revision": "85 encabezados y sus escalas revisados mediante renderizado PDF; crédito bajo su encabezado común. La unidad general irlandesa complementa el título de gasto que omite la escala.",
+  "limites": [
+    "Solo se documentan los indicadores enumerados; no se convierten monedas ni se multiplican de nuevo los valores.",
+    "Las definiciones de agregados monetarios y crédito, cobertura fiscal y cambios metodológicos requieren las notas del periodo. No se certifica homogeneidad.",
+    "bdebt es deuda empresarial; no se interpreta como deuda pública ni como préstamos bancarios exclusivamente."
+  ],
+  "paginas": {
+    "22": "0bed9c2e2321a0d0c2a54dc0b2e7870475d20479661c5b38b54978433932fd99",
+    "24": "477261baf62219d4cd1a821784fef7d44864b662ff6fdcf8bf9f8c315a3fffaa",
+    "26": "fd71692eccf0159f92c712ddc36d1d484629284b2d85f5810012c454b3ac3587",
+    "33": "cc602383b93a8634bba2345ff28e0fe992908db7b212db672cc63abe3d1da2cc",
+    "34": "44505c16597c36d2dc470d7c234a356eaeb726c92781b5a87b3b515238c97d3d",
+    "35": "4104a88efb5c8d18ed4895c13c32885e532e08b4d88a7852b1fb67f58c9f288e",
+    "36": "9ce009ea7c3541a34fbc25c853b4fcc6c34a01719c9197b3eb62cf42681fd91c",
+    "38": "2cbad7209bc30bfc836e6e6e868f8979643aaf544249d59c65b00fcb01c372eb",
+    "44": "97a29c135ea1626a712342134d2c4215e3465d018c29c026c08ab112a4754e79",
+    "45": "3b6e262cbfa26f29dbfcf4dea28737ee233e04640cbf01dc84d92c3957f08426",
+    "48": "4fd3b38c3fd2c40fe2e49232c901820f0e2154e13b888456c6ea3c2221b67a7a",
+    "54": "1090da3cce09f41f8fc71e917bc45915f3e36b36931d73cc7be7786570fb74bf",
+    "56": "15e71cac337ce63d708a7a15f23baf0fb01d6e8130cadaefc1ff79a282c41609",
+    "58": "990fcabecb25b65d16a2ac454f59521540b121a4743c279fc50d875df3c572e2",
+    "63": "2e0265d1572ed6f9ddb7129de0b0083e04d9e823da864b7c90d8b712d41d7dca",
+    "64": "2ee4dddab3dedf38aca1a37ecf577af26307e37a4dd120324fbe940d9f80fbf2",
+    "65": "39414f654c5e377c017136eb82289534c6861467497d91de2f7b7bc9f63789cc",
+    "66": "8c74b665914c61410a8aff4a15954bebb9ac4bce29daf6fb9f35ef0960fe60f8",
+    "67": "28bfc1ce57fdc56d76c016ddbbdb751d6e9778da488f20b8bbd322726584ccb5",
+    "72": "44922984f6b7d2bb2fb2069183b0f9c646de32bdc09192c2b6bdfe2505c2acd2",
+    "73": "c9e7d8c933bd6e199dfcc0bafadfb1b2cc89cc600afd9258b0822d9a854857b7",
+    "74": "cc7c02d6b5295248b670a850e0ed806a88d9256906e37bfeb78dd1e5f38eb82a",
+    "77": "fd15bf6a9226bc43f68b4ad642f93de04ae623785cdfaa0d969145413314e8e5",
+    "87": "d696fd964ae2d79be86034f88af956bc7346b1187c00b3ebbe0e57cb6a6efe49",
+    "89": "dbbf5507de5c81ce8cf1a61caf53d85526e3111d2b90da30f2f9d7000ec7edb8",
+    "92": "8f31478e4a316951a8b31b84d10e1006e8d165c6665450d1930b5c5e62bfec7a",
+    "99": "5bb58c1006202dafbac387cb6edf6bb6964fd6ed64ed11dd9edca6c205bf48e6",
+    "100": "ef4024c36951cf3f9b10d77f9e633fc6491fe841d4455afd72ccede788782146",
+    "101": "fa4f866a655527ddf23f0a113a793e06861e7d38d70ef12679d06167133fafab",
+    "97": "daec411ea6dd1e262d23c8307328aa5b46c9fb78e32be32a42b92cbf42fd9e4f",
+    "102": "cf1dacca5e271c7ea194d8cc30a3bf730bced1f10b1ce71e24aa3d28a61f5a95",
+    "105": "d98ace1207355cde83ceca4b07d9916c26e92614d02bd78dd7ba91214b29b58d",
+    "107": "bf03b2a66b4cf9ab88801895d1f9a81cdf52f3e5eca70a4be45e0b019a71d4a1",
+    "109": "8991eec28fd7f5dec25f92fa6c661ec5fc68d9f58bb39e1750950c849930e8fa",
+    "115": "195f6fc4197f4e27460e3d1b580b23ea54bdb795f3dac2e031989eb0b90971db",
+    "116": "4a2f9737b1e26d6155147b81846e3ffb0190b22c681353a2e13cbaa12436ecee",
+    "117": "c66bc9f803b5c2ef687900611db828e6713af89196d7a743eb4952c21cdac6da",
+    "119": "fcf4c022f3fac982d7f0cf6124126f3493485e4688ca66ccf01455bf461676d3",
+    "126": "95973035a1b960a33d8043d00487446a4fdd6e08e48ad0b7bcfd3379f7449ceb",
+    "129": "376f88814c6238c0fd1cb9510205ff2d3fe11c2e7df2903d83f0718ebde24e53",
+    "131": "23c6e34d97fe16f7894e24be5a17c82a172947ded1f1575d2dd4db8960221cdd",
+    "136": "e76de9d63c7fc258575294c67ae9bbf6fbcbdc17ad464c0d6ce6f1b078131dbd",
+    "137": "a790956ec001a2c97abe556e5e4599f6b1e7c1b9eb800f94882d97751e7d3f44",
+    "140": "6ef56730f6ccc5fd71c847a73d10f8ff902d46a134c2ce9f61b2050079302c4b",
+    "145": "af354017c8176a531136e01cd862fd128e982bbf65bb4a8d15c91a158e938fe0",
+    "147": "0929e6cb62666e95b2b960765d2265206f8c8ec78b6e979f3e70213107126c53",
+    "150": "3404545232fb9bc380240708936bbc2cdddf1724f92eaeb03f3b5d7f80558f8e",
+    "165": "490d34df564f6ca073e75aea46ebe321711f81f6aa78e86a7aa2d152ec26fcd8",
+    "166": "dd17d2e736c21bd11a7f51745170eed87e6ed3b5cd306be93fc15e8ad798f574",
+    "167": "63794d6187b03da5b7d8940d735bf7c1bdabc4fbe129304750b3933339d6ecd9",
+    "169": "e2ce3025d01a821d07f61f79dc5c0c4a1d687e7ec7722499647a8cbf5bbd5ee2",
+    "174": "75dbb6364affc6d1ab33564d437a88a4d949988ffe62c7c8bfe15e3a9c271470",
+    "176": "955c11bfff09e346978dd7c8cc6c560c0e675d6363d17b663cc503b93a5ae732",
+    "178": "f396f5d56e2c96c875f69cc46defa99c43a95b0981d0222a11c2e4da30bb629b",
+    "183": "ca05a4e45af13773cb697be3b6ab70c6d6248bcfcc59434afbd4f91123c8bde7",
+    "184": "c5965afa4ab913302471c9404cfb7efa5885e2242ac5f4e4b6e92b31cfd4e337",
+    "186": "75a41d18a85103a60afa917f644184a655b89a770e52b153c5a783f3fc0aece7",
+    "193": "f6883638816e34f8e21c8a7fe5d563d4b306c220c9991d7fe2d7a599a6b9acb9",
+    "194": "416ddf87d987bd6436b5646a01556f042ad3bd13a2f8992c27c9dee7b68c5dcf",
+    "195": "2bf32fb691ceb6298fc59f730cad1b43581b363df7ee3554717f050db6343383",
+    "197": "7f4a831a01da7f2d961905bdd80d1397d0e872400aaead999bbdd14d75374c64"
+  },
+  "evidencias": {
+    "aus_narrowm_escala": {
+      "pagina": 22,
+      "cita_literal": "Narrow Money (millions AUD)"
+    },
+    "aus_money_escala": {
+      "pagina": 22,
+      "cita_literal": "Broad Money (millions AUD)"
+    },
+    "aus_revenue_escala": {
+      "pagina": 24,
+      "cita_literal": "Government Revenues (millions AUD)"
+    },
+    "aus_expenditure_escala": {
+      "pagina": 24,
+      "cita_literal": "Government Expenditure (millions AUD)"
+    },
+    "aus_credito_escala": {
+      "pagina": 26,
+      "cita_literal": "Credit Data (millions AUD)"
+    },
+    "bel_narrowm_escala": {
+      "pagina": 33,
+      "cita_literal": "Narrow Money (converted to millions BEF)"
+    },
+    "bel_money_escala": {
+      "pagina": 34,
+      "cita_literal": "Broad Money (converted to millions BEF)"
+    },
+    "bel_revenue_escala": {
+      "pagina": 35,
+      "cita_literal": "Government Revenues (converted to millions BEF)"
+    },
+    "bel_expenditure_escala": {
+      "pagina": 36,
+      "cita_literal": "Government Expenditure (converted to millions BEF)"
+    },
+    "bel_credito_escala": {
+      "pagina": 38,
+      "cita_literal": "Credit Data (converted to millions BEF)"
+    },
+    "can_narrowm_escala": {
+      "pagina": 44,
+      "cita_literal": "Narrow Money (billions CAD)"
+    },
+    "can_money_escala": {
+      "pagina": 44,
+      "cita_literal": "Broad Money (billions CAD)"
+    },
+    "can_revenue_escala": {
+      "pagina": 45,
+      "cita_literal": "Government Revenues (billions CAD)"
+    },
+    "can_expenditure_escala": {
+      "pagina": 45,
+      "cita_literal": "Government Expenditure (billions CAD)"
+    },
+    "can_credito_escala": {
+      "pagina": 48,
+      "cita_literal": "Credit Data (billions CAD)"
+    },
+    "dnk_narrowm_escala": {
+      "pagina": 54,
+      "cita_literal": "Narrow Money (billions DKK)"
+    },
+    "dnk_money_escala": {
+      "pagina": 54,
+      "cita_literal": "Broad Money (billions DKK)"
+    },
+    "dnk_revenue_escala": {
+      "pagina": 56,
+      "cita_literal": "Government Revenues (billions DKK)"
+    },
+    "dnk_expenditure_escala": {
+      "pagina": 56,
+      "cita_literal": "Government Expenditure (billions DKK)"
+    },
+    "dnk_credito_escala": {
+      "pagina": 58,
+      "cita_literal": "Credit Data (billions DKK)"
+    },
+    "fin_narrowm_escala": {
+      "pagina": 63,
+      "cita_literal": "Narrow Money (converted to millions FIM (New Markaa))"
+    },
+    "fin_money_escala": {
+      "pagina": 64,
+      "cita_literal": "Broad Money (converted to millions FIM (New Markaa))"
+    },
+    "fin_revenue_escala": {
+      "pagina": 65,
+      "cita_literal": "Government Revenues (converted to millions FIM (New Markaa))"
+    },
+    "fin_expenditure_escala": {
+      "pagina": 66,
+      "cita_literal": "Government Expenditure (converted to millions FIM (New Markaa))"
+    },
+    "fin_credito_escala": {
+      "pagina": 67,
+      "cita_literal": "Credit Data (converted to millions FIM (New Markaa))"
+    },
+    "fra_narrowm_escala": {
+      "pagina": 72,
+      "cita_literal": "Narrow Money (converted to billions FRF (new francs))"
+    },
+    "fra_money_escala": {
+      "pagina": 73,
+      "cita_literal": "Broad Money (converted to billions FRF (new francs))"
+    },
+    "fra_revenue_escala": {
+      "pagina": 74,
+      "cita_literal": "Government Revenues (converted to billions FRF (new francs))"
+    },
+    "fra_expenditure_escala": {
+      "pagina": 74,
+      "cita_literal": "Government Expenditure (converted to billions FRF (new francs))"
+    },
+    "fra_credito_escala": {
+      "pagina": 77,
+      "cita_literal": "Credit Data (converted to billions FRF (new francs))"
+    },
+    "deu_narrowm_escala": {
+      "pagina": 87,
+      "cita_literal": "Narrow Money (converted to billions DM)"
+    },
+    "deu_money_escala": {
+      "pagina": 87,
+      "cita_literal": "Broad Money (converted to billions DM)"
+    },
+    "deu_revenue_escala": {
+      "pagina": 89,
+      "cita_literal": "Government Revenues (converted to billions DM)"
+    },
+    "deu_expenditure_escala": {
+      "pagina": 89,
+      "cita_literal": "Government Expenditure (converted to billions DM)"
+    },
+    "deu_credito_escala": {
+      "pagina": 92,
+      "cita_literal": "Credit Data (converted to billions DM)"
+    },
+    "irl_narrowm_escala": {
+      "pagina": 99,
+      "cita_literal": "Narrow Money (converted to millions IEP)"
+    },
+    "irl_money_escala": {
+      "pagina": 99,
+      "cita_literal": "Broad Money (converted to millions IEP)"
+    },
+    "irl_revenue_escala": {
+      "pagina": 100,
+      "cita_literal": "Government Revenues (converted to millions IEP)"
+    },
+    "irl_expenditure_escala": {
+      "pagina": 101,
+      "cita_literal": "Government Expenditure"
+    },
+    "irl_unidad_general": {
+      "pagina": 97,
+      "cita_literal": "IRELAND \n(Data in millions IEP)"
+    },
+    "irl_credito_escala": {
+      "pagina": 102,
+      "cita_literal": "Credit data (converted to millions IEP)"
+    },
+    "ita_narrowm_escala": {
+      "pagina": 105,
+      "cita_literal": "Narrow Money (Converted to billions ITL)"
+    },
+    "ita_money_escala": {
+      "pagina": 105,
+      "cita_literal": "Broad Money (Converted to billions ITL)"
+    },
+    "ita_revenue_escala": {
+      "pagina": 107,
+      "cita_literal": "Government Revenues (Converted to billions ITL)"
+    },
+    "ita_expenditure_escala": {
+      "pagina": 107,
+      "cita_literal": "Government Expenditure (Converted to billions ITL)"
+    },
+    "ita_credito_escala": {
+      "pagina": 109,
+      "cita_literal": "Credit Data (Converted to billions ITL)"
+    },
+    "jpn_narrowm_escala": {
+      "pagina": 115,
+      "cita_literal": "Narrow Money (trillions JPY)"
+    },
+    "jpn_money_escala": {
+      "pagina": 115,
+      "cita_literal": "Broad Money (trillions JPY)"
+    },
+    "jpn_revenue_escala": {
+      "pagina": 116,
+      "cita_literal": "Government Revenues (trillions JPY)"
+    },
+    "jpn_expenditure_escala": {
+      "pagina": 117,
+      "cita_literal": "Government Expenditure (trillions JPY)"
+    },
+    "jpn_credito_escala": {
+      "pagina": 119,
+      "cita_literal": "Credit Data (trillions JPY)"
+    },
+    "nld_narrowm_escala": {
+      "pagina": 126,
+      "cita_literal": "Narrow Money (converted to millions NLG)"
+    },
+    "nld_money_escala": {
+      "pagina": 126,
+      "cita_literal": "Broad Money (converted to millions NLG)"
+    },
+    "nld_revenue_escala": {
+      "pagina": 129,
+      "cita_literal": "Government Revenues (converted to millions NLG)"
+    },
+    "nld_expenditure_escala": {
+      "pagina": 129,
+      "cita_literal": "Government Expenditure (converted to millions NLG)"
+    },
+    "nld_credito_escala": {
+      "pagina": 131,
+      "cita_literal": "Credit Data (converted to millions NLG)"
+    },
+    "nor_narrowm_escala": {
+      "pagina": 136,
+      "cita_literal": "Narrow Money (millions NOK)"
+    },
+    "nor_money_escala": {
+      "pagina": 136,
+      "cita_literal": "Broad Money (millions NOK)"
+    },
+    "nor_revenue_escala": {
+      "pagina": 137,
+      "cita_literal": "Government Revenues (millions NOK)"
+    },
+    "nor_expenditure_escala": {
+      "pagina": 137,
+      "cita_literal": "Government Expenditure (millions NOK)"
+    },
+    "nor_credito_escala": {
+      "pagina": 140,
+      "cita_literal": "Credit Data (millions NOK)"
+    },
+    "prt_narrowm_escala": {
+      "pagina": 145,
+      "cita_literal": "Narrow Money (converted millions to PTE)"
+    },
+    "prt_money_escala": {
+      "pagina": 145,
+      "cita_literal": "Broad Money (converted millions to PTE)"
+    },
+    "prt_revenue_escala": {
+      "pagina": 147,
+      "cita_literal": "Government Revenues (converted millions to PTE)"
+    },
+    "prt_expenditure_escala": {
+      "pagina": 147,
+      "cita_literal": "Government Expenditure (converted millions to PTE)"
+    },
+    "prt_credito_escala": {
+      "pagina": 150,
+      "cita_literal": "Credit Data (converted millions to PTE)"
+    },
+    "swe_narrowm_escala": {
+      "pagina": 165,
+      "cita_literal": "Narrow Money (millions SEK)"
+    },
+    "swe_money_escala": {
+      "pagina": 166,
+      "cita_literal": "Broad Money (millions SEK)"
+    },
+    "swe_revenue_escala": {
+      "pagina": 167,
+      "cita_literal": "Government Revenues (millions SEK)"
+    },
+    "swe_expenditure_escala": {
+      "pagina": 167,
+      "cita_literal": "Government Expenditure (millions SEK)"
+    },
+    "swe_credito_escala": {
+      "pagina": 169,
+      "cita_literal": "Credit Data (millions SEK)"
+    },
+    "che_narrowm_escala": {
+      "pagina": 174,
+      "cita_literal": "Narrow Money (millions CHF)"
+    },
+    "che_money_escala": {
+      "pagina": 174,
+      "cita_literal": "Broad Money (millions CHF)"
+    },
+    "che_revenue_escala": {
+      "pagina": 176,
+      "cita_literal": "Government Revenues (millions CHF)"
+    },
+    "che_expenditure_escala": {
+      "pagina": 176,
+      "cita_literal": "Government Expenditure (millions CHF)"
+    },
+    "che_credito_escala": {
+      "pagina": 178,
+      "cita_literal": "Credit Data (millions CHF)"
+    },
+    "gbr_narrowm_escala": {
+      "pagina": 183,
+      "cita_literal": "Narrow Money (billions GBP)"
+    },
+    "gbr_money_escala": {
+      "pagina": 183,
+      "cita_literal": "Broad Money (billions GBP)"
+    },
+    "gbr_revenue_escala": {
+      "pagina": 184,
+      "cita_literal": "Government Revenues (billions GBP)"
+    },
+    "gbr_expenditure_escala": {
+      "pagina": 184,
+      "cita_literal": "Government Expenditure (billions GBP)"
+    },
+    "gbr_credito_escala": {
+      "pagina": 186,
+      "cita_literal": "Credit Data (billions GBP)"
+    },
+    "usa_narrowm_escala": {
+      "pagina": 193,
+      "cita_literal": "Narrow Money (billions USD)"
+    },
+    "usa_money_escala": {
+      "pagina": 194,
+      "cita_literal": "Broad Money (billions USD)"
+    },
+    "usa_revenue_escala": {
+      "pagina": 195,
+      "cita_literal": "Government Revenues (billions USD)"
+    },
+    "usa_expenditure_escala": {
+      "pagina": 195,
+      "cita_literal": "Government Expenditure (billions USD)"
+    },
+    "usa_credito_escala": {
+      "pagina": 197,
+      "cita_literal": "Credit Data (billions USD)"
+    }
+  },
+  "territorios": {
+    "AUS": {
+      "nombre": "Australia",
+      "advertencia_interpretacion": "Millones de dólares australianos (AUD). La aplicación conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de AUD",
+          "moneda_codigo": "AUD",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "aus_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "BEL": {
+      "nombre": "Bélgica",
+      "advertencia_interpretacion": "Millones de francos belgas (BEF), unidad histórica de cuenta de la serie incluso tras el euro. No se convierte el valor ni se presupone que la moneda de cuenta coincida con la moneda en circulación en cada fecha.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de BEF",
+          "moneda_codigo": "BEF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "bel_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "CAN": {
+      "nombre": "Canadá",
+      "advertencia_interpretacion": "El encabezado 'billions CAD' significa miles de millones de dólares canadienses, no billones en español. Se conserva el valor y la escala publicados, sin conversión automática.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de CAD",
+          "moneda_codigo": "CAD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "can_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "DNK": {
+      "nombre": "Dinamarca",
+      "advertencia_interpretacion": "Miles de millones de coronas danesas (DKK), según el encabezado de la serie JST. Las unidades citadas para fuentes subyacentes no sustituyen ese encabezado. No se convierte el valor publicado.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de DKK",
+          "moneda_codigo": "DKK",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "dnk_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "FIN": {
+      "nombre": "Finlandia",
+      "advertencia_interpretacion": "Millones de marcos finlandeses nuevos (FIM), unidad histórica de cuenta de JST incluso tras el euro. Se conserva el error de grafía New Markaa de la cita original. No se convierte el valor ni se asume la moneda en circulación en cada fecha.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de FIM (marcos nuevos)",
+          "moneda_codigo": "FIM",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fin_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "FRA": {
+      "nombre": "Francia",
+      "advertencia_interpretacion": "Miles de millones de francos franceses nuevos (FRF), unidad histórica de cuenta de JST incluso tras el euro. Billions no significa billones en español. No se convierte el valor ni se asume que esté en francos antiguos.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de FRF (francos nuevos)",
+          "moneda_codigo": "FRF",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "fra_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "DEU": {
+      "nombre": "Alemania",
+      "advertencia_interpretacion": "Miles de millones de DM, identificador monetario literal del documento. Es una unidad histórica de cuenta, también tras el euro; no se convierte a EUR. Los tramos históricos utilizan fuentes de producto nacional neto y producto nacional bruto: la etiqueta gdp no garantiza identidad de conceptos ni cobertura territorial constante.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de DM",
+          "moneda_codigo": "DM",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "deu_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "IRL": {
+      "nombre": "Irlanda",
+      "advertencia_interpretacion": "Millones de libras irlandesas (IEP), unidad histórica de cuenta incluso tras el euro. La fuente del tramo 1970-1994 se titula Expenditure on Gross National Income (excluding FSIM); se conserva esa denominación y no se presume identidad conceptual constante. No se convierte el valor publicado.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_expenditure_escala",
+            "irl_unidad_general"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. El título de gasto omite la unidad; se vincula explícitamente con la declaración general de unidades del capítulo irlandés, no con la unidad de otra variable."
+        },
+        "tloans": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de IEP",
+          "moneda_codigo": "IEP",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "irl_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "ITA": {
+      "nombre": "Italia",
+      "advertencia_interpretacion": "Miles de millones de liras italianas (ITL), unidad histórica de cuenta incluso tras el euro. Billions no significa billones en español. Se conserva el valor y no se convierte a euros.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de ITL",
+          "moneda_codigo": "ITL",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "ita_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "JPN": {
+      "nombre": "Japón",
+      "advertencia_interpretacion": "Billones de yenes (JPY): el encabezado trillions JPY corresponde a una escala de un millón de millones, no a trillones en español. El factor describe la escala; la aplicación no multiplica ni convierte el valor publicado.",
+      "variables": {
+        "narrowm": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "billones de JPY",
+          "moneda_codigo": "JPY",
+          "factor_escala": "1000000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "jpn_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "NLD": {
+      "nombre": "Países Bajos",
+      "advertencia_interpretacion": "Millones de florines neerlandeses (NLG), unidad histórica de cuenta incluso tras el euro. Se conserva el valor publicado sin conversión ni garantía de cobertura territorial o conceptual constante.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de NLG",
+          "moneda_codigo": "NLG",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nld_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "NOR": {
+      "nombre": "Noruega",
+      "advertencia_interpretacion": "Millones de coronas noruegas (NOK). Se conserva la escala original sin conversión ni garantía de continuidad; la documentación señala huecos históricos.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de NOK",
+          "moneda_codigo": "NOK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "nor_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "PRT": {
+      "nombre": "Portugal",
+      "advertencia_interpretacion": "Millones de escudos portugueses (PTE), unidad histórica de cuenta incluso tras el euro. Se conserva la redacción del encabezado convertido a millones de PTE; la aplicación no convierte el valor a euros.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de PTE",
+          "moneda_codigo": "PTE",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "prt_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "SWE": {
+      "nombre": "Suecia",
+      "advertencia_interpretacion": "Millones de coronas suecas (SEK). Se conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de SEK",
+          "moneda_codigo": "SEK",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "swe_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "CHE": {
+      "nombre": "Suiza",
+      "advertencia_interpretacion": "Millones de francos suizos (CHF). Se conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "narrowm": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "millones de CHF",
+          "moneda_codigo": "CHF",
+          "factor_escala": "1000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "che_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "GBR": {
+      "nombre": "Reino Unido",
+      "advertencia_interpretacion": "Miles de millones de libras esterlinas (GBP). El tramo 1870-1947 señala que no se ajusta la ruptura por Irlanda: no se presume una cobertura territorial histórica constante. Las unidades de la fuente subyacente no sustituyen la escala del encabezado JST. No se convierte el valor publicado.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de GBP",
+          "moneda_codigo": "GBP",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "gbr_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    },
+    "USA": {
+      "nombre": "Estados Unidos",
+      "advertencia_interpretacion": "Miles de millones de dólares estadounidenses (USD), no billones en español. La aplicación conserva el valor y la escala publicados, sin conversión ni garantía de homogeneidad metodológica.",
+      "variables": {
+        "narrowm": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_narrowm_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "money": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_money_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "revenue": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_revenue_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "expenditure": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_expenditure_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tloans": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tmort": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "thh": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "tbus": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos."
+        },
+        "bdebt": {
+          "unidad": "miles de millones de USD",
+          "moneda_codigo": "USD",
+          "factor_escala": "1000000000",
+          "tipo_medida": "valor_monetario",
+          "evidencia_ids": [
+            "usa_credito_escala"
+          ],
+          "advertencia_interpretacion": "Unidad de cuenta publicada para este indicador y país. El factor de escala es descriptivo; se conserva el valor y no se convierte a la moneda actual. No acredita comparabilidad de fuentes, sectores o periodos. Deuda empresarial, que puede incluir instrumentos del mercado y financiación no bancaria; no es deuda pública ni equivale automáticamente a tbus."
+        }
+      }
+    }
+  }
+}

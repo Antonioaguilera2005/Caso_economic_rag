@@ -1,0 +1,45 @@
+"""Contratos de interpretación y redacción; no se acepta SQL ni una herramienta del LLM."""
+
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field
+
+
+class Contrato(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+
+class Seleccion(Contrato):
+    ficha_id: str
+    territorio: str
+    desde: str
+    hasta: str
+    sexo: str | None
+    edad: str | None
+    fuente_estadistica: str | None
+    serie_id: str | None
+    calcular_cambio: bool
+
+
+class Interpretacion(Contrato):
+    ruta: Literal["documental", "numerica", "mixta", "aclaracion", "sin_evidencia"]
+    consultas: list[Seleccion] = Field(max_length=4)
+    aclaracion: str
+    motivo: str
+
+
+class Cita(Contrato):
+    evidencia_id: str
+    cita_literal: str = Field(min_length=12, max_length=900)
+
+
+class Afirmacion(Contrato):
+    texto: str = Field(min_length=1, max_length=1600)
+    citas: list[Cita] = Field(min_length=1, max_length=4)
+
+
+class Redaccion(Contrato):
+    estado: Literal["respondida", "parcial", "sin_evidencia", "aclaracion"]
+    afirmaciones: list[Afirmacion] = Field(max_length=8)
+    faltante: str
+    pregunta_aclaracion: str

@@ -1,0 +1,1314 @@
+{
+  "fecha_adquisicion": "2026-12-15",
+  "url_origen": "https://api.worldbank.org/v2/es/country?per_page=400&format=json",
+  "sha256_original": "dbd55a6dff676301f1c20db6a9c912c02d7a7df20fc037e293b5d400bfd4e39a",
+  "uso": "Etiquetas para resolver países y territorios, no evidencia económica ni composición de agregados.",
+  "nomenclatura": "Códigos publicados por el Banco Mundial: ISO cuando están disponibles y códigos propios para algunas entradas.",
+  "nota_alias": "Kenia es un alias de la aplicación para la etiqueta original Kenya; no se atribuye esa grafía al proveedor.",
+  "paises": [
+    {
+      "codigo_3": "ABW",
+      "codigo_2": "AW",
+      "nombre_es": "Aruba",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "AFG",
+      "codigo_2": "AF",
+      "nombre_es": "Afganistán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "AGO",
+      "codigo_2": "AO",
+      "nombre_es": "Angola",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ALB",
+      "codigo_2": "AL",
+      "nombre_es": "Albania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "AND",
+      "codigo_2": "AD",
+      "nombre_es": "Andorra",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ARE",
+      "codigo_2": "AE",
+      "nombre_es": "Emiratos Árabes Unidos",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ARG",
+      "codigo_2": "AR",
+      "nombre_es": "Argentina",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ARM",
+      "codigo_2": "AM",
+      "nombre_es": "Armenia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ASM",
+      "codigo_2": "AS",
+      "nombre_es": "Samoa Americana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ATG",
+      "codigo_2": "AG",
+      "nombre_es": "Antigua y Barbuda",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "AUS",
+      "codigo_2": "AU",
+      "nombre_es": "Australia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "AUT",
+      "codigo_2": "AT",
+      "nombre_es": "Austria",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "AZE",
+      "codigo_2": "AZ",
+      "nombre_es": "Azerbaiyán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BDI",
+      "codigo_2": "BI",
+      "nombre_es": "Burundi",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BEL",
+      "codigo_2": "BE",
+      "nombre_es": "Bélgica",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BEN",
+      "codigo_2": "BJ",
+      "nombre_es": "Benin",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BFA",
+      "codigo_2": "BF",
+      "nombre_es": "Burkina Faso",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BGD",
+      "codigo_2": "BD",
+      "nombre_es": "Bangladesh",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BGR",
+      "codigo_2": "BG",
+      "nombre_es": "Bulgaria",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BHR",
+      "codigo_2": "BH",
+      "nombre_es": "Bahrein",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BHS",
+      "codigo_2": "BS",
+      "nombre_es": "Bahamas",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BIH",
+      "codigo_2": "BA",
+      "nombre_es": "Bosnia y Herzegovina",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BLR",
+      "codigo_2": "BY",
+      "nombre_es": "Belarús",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BLZ",
+      "codigo_2": "BZ",
+      "nombre_es": "Belice",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BMU",
+      "codigo_2": "BM",
+      "nombre_es": "Bermudas",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BOL",
+      "codigo_2": "BO",
+      "nombre_es": "Bolivia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BRA",
+      "codigo_2": "BR",
+      "nombre_es": "Brasil",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BRB",
+      "codigo_2": "BB",
+      "nombre_es": "Barbados",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BRN",
+      "codigo_2": "BN",
+      "nombre_es": "Brunei Darussalam",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BTN",
+      "codigo_2": "BT",
+      "nombre_es": "Bhután",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "BWA",
+      "codigo_2": "BW",
+      "nombre_es": "Botswana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CAF",
+      "codigo_2": "CF",
+      "nombre_es": "República Centroafricana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CAN",
+      "codigo_2": "CA",
+      "nombre_es": "Canadá",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CHE",
+      "codigo_2": "CH",
+      "nombre_es": "Suiza",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CHI",
+      "codigo_2": "JG",
+      "nombre_es": "Islas del Canal",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CHL",
+      "codigo_2": "CL",
+      "nombre_es": "Chile",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CHN",
+      "codigo_2": "CN",
+      "nombre_es": "China",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CIV",
+      "codigo_2": "CI",
+      "nombre_es": "Côte d'Ivoire",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CMR",
+      "codigo_2": "CM",
+      "nombre_es": "Camerún",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "COD",
+      "codigo_2": "CD",
+      "nombre_es": "Congo, República Democrática del",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "COG",
+      "codigo_2": "CG",
+      "nombre_es": "Congo, República del",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "COL",
+      "codigo_2": "CO",
+      "nombre_es": "Colombia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "COM",
+      "codigo_2": "KM",
+      "nombre_es": "Comoras",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CPV",
+      "codigo_2": "CV",
+      "nombre_es": "Cabo Verde",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CRI",
+      "codigo_2": "CR",
+      "nombre_es": "Costa Rica",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CUB",
+      "codigo_2": "CU",
+      "nombre_es": "Cuba",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CUW",
+      "codigo_2": "CW",
+      "nombre_es": "Curacao",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CYM",
+      "codigo_2": "KY",
+      "nombre_es": "Islas Caimán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CYP",
+      "codigo_2": "CY",
+      "nombre_es": "Chipre",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "CZE",
+      "codigo_2": "CZ",
+      "nombre_es": "República Checa",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "DEU",
+      "codigo_2": "DE",
+      "nombre_es": "Alemania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "DJI",
+      "codigo_2": "DJ",
+      "nombre_es": "Djibouti",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "DMA",
+      "codigo_2": "DM",
+      "nombre_es": "Dominica",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "DNK",
+      "codigo_2": "DK",
+      "nombre_es": "Dinamarca",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "DOM",
+      "codigo_2": "DO",
+      "nombre_es": "República Dominicana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "DZA",
+      "codigo_2": "DZ",
+      "nombre_es": "Argelia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ECU",
+      "codigo_2": "EC",
+      "nombre_es": "Ecuador",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "EGY",
+      "codigo_2": "EG",
+      "nombre_es": "Egipto, República Árabe de",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ERI",
+      "codigo_2": "ER",
+      "nombre_es": "Eritrea",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ESP",
+      "codigo_2": "ES",
+      "nombre_es": "España",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "EST",
+      "codigo_2": "EE",
+      "nombre_es": "Estonia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ETH",
+      "codigo_2": "ET",
+      "nombre_es": "Etiopía",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "FIN",
+      "codigo_2": "FI",
+      "nombre_es": "Finlandia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "FJI",
+      "codigo_2": "FJ",
+      "nombre_es": "Fiji",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "FRA",
+      "codigo_2": "FR",
+      "nombre_es": "Francia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "FRO",
+      "codigo_2": "FO",
+      "nombre_es": "Islas Feroe",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "FSM",
+      "codigo_2": "FM",
+      "nombre_es": "Micronesia (Estados Federados de)",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GAB",
+      "codigo_2": "GA",
+      "nombre_es": "Gabón",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GBR",
+      "codigo_2": "GB",
+      "nombre_es": "Reino Unido",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GEO",
+      "codigo_2": "GE",
+      "nombre_es": "Georgia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GHA",
+      "codigo_2": "GH",
+      "nombre_es": "Ghana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GIB",
+      "codigo_2": "GI",
+      "nombre_es": "Gibraltar",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GIN",
+      "codigo_2": "GN",
+      "nombre_es": "Guinea",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GMB",
+      "codigo_2": "GM",
+      "nombre_es": "Gambia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GNB",
+      "codigo_2": "GW",
+      "nombre_es": "Guinea-Bissau",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GNQ",
+      "codigo_2": "GQ",
+      "nombre_es": "Guinea Ecuatorial",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GRC",
+      "codigo_2": "GR",
+      "nombre_es": "Grecia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GRD",
+      "codigo_2": "GD",
+      "nombre_es": "Granada",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GRL",
+      "codigo_2": "GL",
+      "nombre_es": "Groenlandia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GTM",
+      "codigo_2": "GT",
+      "nombre_es": "Guatemala",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GUM",
+      "codigo_2": "GU",
+      "nombre_es": "Guam",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "GUY",
+      "codigo_2": "GY",
+      "nombre_es": "Guyana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "HKG",
+      "codigo_2": "HK",
+      "nombre_es": "Hong Kong, Región Administrativa Especial",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "HND",
+      "codigo_2": "HN",
+      "nombre_es": "Honduras",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "HRV",
+      "codigo_2": "HR",
+      "nombre_es": "Croacia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "HTI",
+      "codigo_2": "HT",
+      "nombre_es": "Haití",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "HUN",
+      "codigo_2": "HU",
+      "nombre_es": "Hungría",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "IDN",
+      "codigo_2": "ID",
+      "nombre_es": "Indonesia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "IMN",
+      "codigo_2": "IM",
+      "nombre_es": "Isla de Man",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "IND",
+      "codigo_2": "IN",
+      "nombre_es": "India",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "IRL",
+      "codigo_2": "IE",
+      "nombre_es": "Irlanda",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "IRN",
+      "codigo_2": "IR",
+      "nombre_es": "Irán, República Islámica del",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "IRQ",
+      "codigo_2": "IQ",
+      "nombre_es": "Iraq",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ISL",
+      "codigo_2": "IS",
+      "nombre_es": "Islandia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ISR",
+      "codigo_2": "IL",
+      "nombre_es": "Israel",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ITA",
+      "codigo_2": "IT",
+      "nombre_es": "Italia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "JAM",
+      "codigo_2": "JM",
+      "nombre_es": "Jamaica",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "JOR",
+      "codigo_2": "JO",
+      "nombre_es": "Jordania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "JPN",
+      "codigo_2": "JP",
+      "nombre_es": "Japón",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KAZ",
+      "codigo_2": "KZ",
+      "nombre_es": "Kazajstán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KEN",
+      "codigo_2": "KE",
+      "nombre_es": "Kenya",
+      "alias_aplicacion": [
+        "Kenia"
+      ]
+    },
+    {
+      "codigo_3": "KGZ",
+      "codigo_2": "KG",
+      "nombre_es": "Kirguistán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KHM",
+      "codigo_2": "KH",
+      "nombre_es": "Camboya",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KIR",
+      "codigo_2": "KI",
+      "nombre_es": "Kiribati",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KNA",
+      "codigo_2": "KN",
+      "nombre_es": "Saint Kitts y Nevis",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KOR",
+      "codigo_2": "KR",
+      "nombre_es": "Corea, República de",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "KWT",
+      "codigo_2": "KW",
+      "nombre_es": "Kuwait",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LAO",
+      "codigo_2": "LA",
+      "nombre_es": "República Democrática Popular Lao",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LBN",
+      "codigo_2": "LB",
+      "nombre_es": "Líbano",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LBR",
+      "codigo_2": "LR",
+      "nombre_es": "Liberia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LBY",
+      "codigo_2": "LY",
+      "nombre_es": "Libia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LCA",
+      "codigo_2": "LC",
+      "nombre_es": "Santa Lucía",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LIE",
+      "codigo_2": "LI",
+      "nombre_es": "Liechtenstein",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LKA",
+      "codigo_2": "LK",
+      "nombre_es": "Sri Lanka",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LSO",
+      "codigo_2": "LS",
+      "nombre_es": "Lesotho",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LTU",
+      "codigo_2": "LT",
+      "nombre_es": "Lituania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LUX",
+      "codigo_2": "LU",
+      "nombre_es": "Luxemburgo",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "LVA",
+      "codigo_2": "LV",
+      "nombre_es": "Letonia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MAC",
+      "codigo_2": "MO",
+      "nombre_es": "Región Administrativa Especial de Macao, China",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MAF",
+      "codigo_2": "MF",
+      "nombre_es": "Isla de San Martín (parte francesa)",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MAR",
+      "codigo_2": "MA",
+      "nombre_es": "Marruecos",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MCO",
+      "codigo_2": "MC",
+      "nombre_es": "Mónaco",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MDA",
+      "codigo_2": "MD",
+      "nombre_es": "República de Moldova",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MDG",
+      "codigo_2": "MG",
+      "nombre_es": "Madagascar",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MDV",
+      "codigo_2": "MV",
+      "nombre_es": "Maldivas",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MEX",
+      "codigo_2": "MX",
+      "nombre_es": "México",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MHL",
+      "codigo_2": "MH",
+      "nombre_es": "Islas Marshall",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MKD",
+      "codigo_2": "MK",
+      "nombre_es": "Macedonia del Norte",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MLI",
+      "codigo_2": "ML",
+      "nombre_es": "Malí",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MLT",
+      "codigo_2": "MT",
+      "nombre_es": "Malta",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MMR",
+      "codigo_2": "MM",
+      "nombre_es": "Myanmar",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MNE",
+      "codigo_2": "ME",
+      "nombre_es": "Montenegro",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MNG",
+      "codigo_2": "MN",
+      "nombre_es": "Mongolia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MNP",
+      "codigo_2": "MP",
+      "nombre_es": "Mariana",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MOZ",
+      "codigo_2": "MZ",
+      "nombre_es": "Mozambique",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MRT",
+      "codigo_2": "MR",
+      "nombre_es": "Mauritania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MUS",
+      "codigo_2": "MU",
+      "nombre_es": "Mauricio",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MWI",
+      "codigo_2": "MW",
+      "nombre_es": "Malawi",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "MYS",
+      "codigo_2": "MY",
+      "nombre_es": "Malasia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NAM",
+      "codigo_2": "NA",
+      "nombre_es": "Namibia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NCL",
+      "codigo_2": "NC",
+      "nombre_es": "Nueva Caledonia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NER",
+      "codigo_2": "NE",
+      "nombre_es": "Níger",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NGA",
+      "codigo_2": "NG",
+      "nombre_es": "Nigeria",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NIC",
+      "codigo_2": "NI",
+      "nombre_es": "Nicaragua",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NLD",
+      "codigo_2": "NL",
+      "nombre_es": "Países Bajos",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NOR",
+      "codigo_2": "NO",
+      "nombre_es": "Noruega",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NPL",
+      "codigo_2": "NP",
+      "nombre_es": "Nepal",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NRU",
+      "codigo_2": "NR",
+      "nombre_es": "Naoero",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "NZL",
+      "codigo_2": "NZ",
+      "nombre_es": "Nueva Zelandia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "OMN",
+      "codigo_2": "OM",
+      "nombre_es": "Omán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PAK",
+      "codigo_2": "PK",
+      "nombre_es": "Pakistán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PAN",
+      "codigo_2": "PA",
+      "nombre_es": "Panamá",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PER",
+      "codigo_2": "PE",
+      "nombre_es": "Perú",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PHL",
+      "codigo_2": "PH",
+      "nombre_es": "Filipinas",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PLW",
+      "codigo_2": "PW",
+      "nombre_es": "Palau",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PNG",
+      "codigo_2": "PG",
+      "nombre_es": "Papua Nueva Guinea",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "POL",
+      "codigo_2": "PL",
+      "nombre_es": "Polonia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PRI",
+      "codigo_2": "PR",
+      "nombre_es": "Puerto Rico (US)",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PRK",
+      "codigo_2": "KP",
+      "nombre_es": "Corea, República Popular Democrática de",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PRT",
+      "codigo_2": "PT",
+      "nombre_es": "Portugal",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PRY",
+      "codigo_2": "PY",
+      "nombre_es": "Paraguay",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PSE",
+      "codigo_2": "PS",
+      "nombre_es": "Ribera Occidental y Gaza",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "PYF",
+      "codigo_2": "PF",
+      "nombre_es": "Polinesia Francesa",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "QAT",
+      "codigo_2": "QA",
+      "nombre_es": "Qatar",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ROU",
+      "codigo_2": "RO",
+      "nombre_es": "Rumania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "RUS",
+      "codigo_2": "RU",
+      "nombre_es": "Federación de Rusia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "RWA",
+      "codigo_2": "RW",
+      "nombre_es": "Rwanda",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SAU",
+      "codigo_2": "SA",
+      "nombre_es": "Arabia Saudita",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SDN",
+      "codigo_2": "SD",
+      "nombre_es": "Sudán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SEN",
+      "codigo_2": "SN",
+      "nombre_es": "Senegal",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SGP",
+      "codigo_2": "SG",
+      "nombre_es": "Singapur",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SLB",
+      "codigo_2": "SB",
+      "nombre_es": "Islas Salomón",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SLE",
+      "codigo_2": "SL",
+      "nombre_es": "Sierra Leona",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SLV",
+      "codigo_2": "SV",
+      "nombre_es": "El Salvador",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SMR",
+      "codigo_2": "SM",
+      "nombre_es": "San Marino",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SOM",
+      "codigo_2": "SO",
+      "nombre_es": "República Federal de Somalia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SRB",
+      "codigo_2": "RS",
+      "nombre_es": "Serbia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SSD",
+      "codigo_2": "SS",
+      "nombre_es": "Sudán del Sur",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "STP",
+      "codigo_2": "ST",
+      "nombre_es": "Santo Tomé y Príncipe",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SUR",
+      "codigo_2": "SR",
+      "nombre_es": "Suriname",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SVK",
+      "codigo_2": "SK",
+      "nombre_es": "República Eslovaca",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SVN",
+      "codigo_2": "SI",
+      "nombre_es": "Eslovenia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SWE",
+      "codigo_2": "SE",
+      "nombre_es": "Suecia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SWZ",
+      "codigo_2": "SZ",
+      "nombre_es": "Eswatini",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SXM",
+      "codigo_2": "SX",
+      "nombre_es": "Sint Maarten (Dutch part)",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SYC",
+      "codigo_2": "SC",
+      "nombre_es": "Seychelles",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "SYR",
+      "codigo_2": "SY",
+      "nombre_es": "República Árabe Siria",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TCA",
+      "codigo_2": "TC",
+      "nombre_es": "Islas Turcas y Caicos",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TCD",
+      "codigo_2": "TD",
+      "nombre_es": "Chad",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TGO",
+      "codigo_2": "TG",
+      "nombre_es": "Togo",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "THA",
+      "codigo_2": "TH",
+      "nombre_es": "Tailandia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TJK",
+      "codigo_2": "TJ",
+      "nombre_es": "Tayikistán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TKM",
+      "codigo_2": "TM",
+      "nombre_es": "Turkmenistán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TLS",
+      "codigo_2": "TL",
+      "nombre_es": "Timor-Leste",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TON",
+      "codigo_2": "TO",
+      "nombre_es": "Tonga",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TTO",
+      "codigo_2": "TT",
+      "nombre_es": "Trinidad y Tobago",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TUN",
+      "codigo_2": "TN",
+      "nombre_es": "Túnez",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TUR",
+      "codigo_2": "TR",
+      "nombre_es": "Turquía",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TUV",
+      "codigo_2": "TV",
+      "nombre_es": "Tuvalu",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "TZA",
+      "codigo_2": "TZ",
+      "nombre_es": "Tanzanía",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "UGA",
+      "codigo_2": "UG",
+      "nombre_es": "Uganda",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "UKR",
+      "codigo_2": "UA",
+      "nombre_es": "Ucrania",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "URY",
+      "codigo_2": "UY",
+      "nombre_es": "Uruguay",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "USA",
+      "codigo_2": "US",
+      "nombre_es": "Estados Unidos",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "UZB",
+      "codigo_2": "UZ",
+      "nombre_es": "Uzbekistán",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "VCT",
+      "codigo_2": "VC",
+      "nombre_es": "San Vicente y las Granadinas",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "VEN",
+      "codigo_2": "VE",
+      "nombre_es": "Venezuela",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "VGB",
+      "codigo_2": "VG",
+      "nombre_es": "Islas Vírgenes Británicas",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "VIR",
+      "codigo_2": "VI",
+      "nombre_es": "Islas Vírgenes (EE.UU.)",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "VNM",
+      "codigo_2": "VN",
+      "nombre_es": "Viet Nam",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "VUT",
+      "codigo_2": "VU",
+      "nombre_es": "Vanuatu",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "WSM",
+      "codigo_2": "WS",
+      "nombre_es": "Samoa",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "XKX",
+      "codigo_2": "XK",
+      "nombre_es": "Kosovo",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "YEM",
+      "codigo_2": "YE",
+      "nombre_es": "Yemen, Rep. del",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ZAF",
+      "codigo_2": "ZA",
+      "nombre_es": "Sudáfrica",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ZMB",
+      "codigo_2": "ZM",
+      "nombre_es": "Zambia",
+      "alias_aplicacion": []
+    },
+    {
+      "codigo_3": "ZWE",
+      "codigo_2": "ZW",
+      "nombre_es": "Zimbabwe",
+      "alias_aplicacion": []
+    }
+  ]
+}

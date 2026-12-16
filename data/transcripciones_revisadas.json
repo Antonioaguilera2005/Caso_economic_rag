@@ -1,0 +1,63 @@
+{
+  "esquema": "economic-rag-transcripciones-revisadas-v1",
+  "fecha_revision": "2026-12-15",
+  "metodo": "Lectura visual de páginas PDF renderizadas; transcripción de pasajes continuos concretos. Los saltos de línea y guiones tipográficos de fin de línea se normalizan. No se corrigen ni aprueban páginas completas por extensión.",
+  "pasajes": [
+    {
+      "id": "NBER6060_p3_parrafo2",
+      "fuente_id": "NBER_ORO_6060",
+      "pagina_pdf": 3,
+      "pagina_impresa": "1",
+      "seccion": "Introduction: interpretation of the gold standard",
+      "limites": "Interpretación de Eichengreen y Temin; no equivale a certificar un consenso historiográfico actual. Se termina antes de la frase que continúa en otra página.",
+      "texto": "This view betrays a misunderstanding of the state of scholarship in economics and economic history. There now prevails a remarkable degree of consensus among specialists about the causes of the Great Depression. Recent scholarship has resulted in striking agreement on the reasons for the crisis; the modern literature can be regarded as having substantially solved the riddle of the Great Depression. That literature focuses on the gold standard as the mechanism that turned an ordinary business downturn into the Great Depression.",
+      "nota_transcripcion": "Se omite la llamada de nota al pie tras Depression; no se transcribe ni interpreta la nota.",
+      "sha256_pdf_revisado": "f9aceda6d511454592d16b990dc3f7f76cc303521a046734b0e2dd31207df399",
+      "sha256_transcripcion_revisada": "c3c3ce1aad13d71fda5829127e03bcc13e771e3afb2854ac7877cf944708a70b"
+    },
+    {
+      "id": "WB_ASIA_p20_fundamentos",
+      "fuente_id": "WB_MILAGRO_ASIA",
+      "pagina_pdf": 20,
+      "pagina_impresa": "5",
+      "seccion": "Overview: fundamentals and growth",
+      "limites": "Pasaje explicativo; no transcribe gráficos ni incorpora cifras estadísticas como observaciones SQL.",
+      "texto": "Fundamentally sound development policy was a major ingredient in achieving rapid growth. Macroeconomic management was unusually good and macroeconomic performance unusually stable, providing the essential framework for private investment. Policies to increase the integrity of the banking system, and to make it more accessible to nontraditional savers, raised the levels of financial savings. Education policies that focused on primary and secondary schools generated rapid increases in labor force skills. Agricultural policies stressed productivity and did not tax the rural economy excessively. All the HPAEs kept price distortions within reasonable bounds and were open to foreign ideas and technology.",
+      "sha256_pdf_revisado": "d29b62c4721f11da5b5b5093a89bc640fdb6f159376136c60b13fc9532557257",
+      "sha256_transcripcion_revisada": "74a856e15e1bd2208a2bd0b3f6dac94e7cae3a6202e3effc645930b472bf1f3c"
+    },
+    {
+      "id": "WB_ASIA_p21_causalidad",
+      "fuente_id": "WB_MILAGRO_ASIA",
+      "pagina_pdf": 21,
+      "pagina_impresa": "6",
+      "seccion": "Overview: limits of causal identification",
+      "limites": "Conservar las cautelas del informe sobre causalidad y contrafactuales; no presentar asociación como demostración de eficacia universal.",
+      "texto": "In addressing this question, we face a central methodological problem. Since we chose the HPAEs for their unusually rapid growth, we know already that their interventions did not significantly inhibit growth. But it is very difficult to establish statistical links between growth and a specific intervention and even more difficult to establish causality. Because we cannot know what would have happened in the absence of a specific policy, it is difficult to test whether interventions increased growth rates. Other economies attempted similar interventions without success, and on average they used them more pervasively than in the HPAEs. Because the HPAEs differed from less successful economies both in their closer adherence to policy fundamentals and in the manner in which they implemented interventions, it is virtually impossible to measure the relative impact of fundamentals and interventions on HPAE growth. Thus, in attempting to distinguish interventions that contributed to growth from those that were either growth-neutral or harmful to growth, we cannot offer a rigorous counterfactual scenario. Instead, we have had to be content with what Keynes called an “essay in persuasion,” based on analytical and empirical judgments.",
+      "sha256_pdf_revisado": "d29b62c4721f11da5b5b5093a89bc640fdb6f159376136c60b13fc9532557257",
+      "sha256_transcripcion_revisada": "9195187c7849f0eea4d9a4f8b7f219c1026dcaa988d96c822ff545a4571ffc5b"
+    },
+    {
+      "id": "WB_ASIA_p24_debate",
+      "fuente_id": "WB_MILAGRO_ASIA",
+      "pagina_pdf": 24,
+      "pagina_impresa": "9",
+      "seccion": "Overview: neoclassical interpretation",
+      "limites": "Una de las interpretaciones que expone el informe. Debe acompañarse del pasaje revisionista si la pregunta pide contrastar ambas.",
+      "texto": "Adherents of the neoclassical view stress the HPAEs' success in getting the basics right. They argue that the successful Asian economies have been better than others at providing a stable macroeconomic environment and a reliable legal framework to promote domestic and international competition. They also stress that the orientation of the HPAEs toward international trade and the absence of price controls and other distortionary policies have led to low relative price distortions. Investments in people, education, and health are legitimate roles for government in the neoclassical framework, and its adherents stress the importance of human capital in the HPAEs' success.",
+      "sha256_pdf_revisado": "d29b62c4721f11da5b5b5093a89bc640fdb6f159376136c60b13fc9532557257",
+      "sha256_transcripcion_revisada": "e08df27516597a253d03e945e3cb5dfcc9c352196350946089ebd2b78053eaa6"
+    },
+    {
+      "id": "WB_ASIA_p24_revisionistas",
+      "fuente_id": "WB_MILAGRO_ASIA",
+      "pagina_pdf": 24,
+      "pagina_impresa": "9",
+      "seccion": "Overview: revisionist interpretation",
+      "limites": "Interpretación revisionista descrita por el informe; no se asume que cualquier intervención sea eficaz.",
+      "texto": "Adherents of the revisionist view have successfully shown that East Asia does not wholly conform to the neoclassical model. Industrial policy and interventions in financial markets are not easily reconciled within the neoclassical framework. Some policies in some economies are much more in accord with models of state-led development. Moreover, while the neoclassical model would explain growth with a standard set of relatively constant policies, the policy mixes used by East Asian economies were diverse and flexible. Revisionists argue that East Asian governments “led the market” in critical ways. In contrast to the neoclassical view, which acknowledges relatively fewer cases of market failure, revisionists contend that markets consistently fail to guide investment to industries that would generate the highest growth for the overall economy. In East Asia, the revisionists argue, governments remedied this by deliberately “getting the prices wrong”—altering the incentive structure—to boost industries that would not otherwise have thrived.",
+      "sha256_pdf_revisado": "d29b62c4721f11da5b5b5093a89bc640fdb6f159376136c60b13fc9532557257",
+      "sha256_transcripcion_revisada": "b5d1267de08c9ee1229971f36c54e39bcb7f06a38add8454675e2d2bdedc1d61"
+    }
+  ]
+}

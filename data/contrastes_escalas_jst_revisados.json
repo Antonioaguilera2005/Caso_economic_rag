@@ -1,0 +1,675 @@
+{
+  "sha256_jst": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_mpd": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6",
+  "poblacion": {
+    "unidad_de_contraste": "Population, mid-year (thousands)",
+    "ubicacion_mpd": "Notes!B17",
+    "anclas": [
+      {
+        "pais": "AUS",
+        "periodo": "2005",
+        "jst": "20232",
+        "mpd_miles": "20047.81",
+        "referencia_mpd": "MPD_2023:18000",
+        "desviacion_relativa": "0.009187537192341707149060172"
+      },
+      {
+        "pais": "AUS",
+        "periodo": "2010",
+        "jst": "21687.800521512385",
+        "mpd_miles": "21890.95",
+        "referencia_mpd": "MPD_2023:18015",
+        "desviacion_relativa": "0.0092800668078642087255235611"
+      },
+      {
+        "pais": "AUS",
+        "periodo": "2020",
+        "jst": "25132.885919165587",
+        "mpd_miles": "25529.04",
+        "referencia_mpd": "MPD_2023:18045",
+        "desviacion_relativa": "0.0155177821349495711550453914"
+      },
+      {
+        "pais": "BEL",
+        "periodo": "2005",
+        "jst": "10511",
+        "mpd_miles": "10480.38",
+        "referencia_mpd": "MPD_2023:27312",
+        "desviacion_relativa": "0.002921649787507704873296579"
+      },
+      {
+        "pais": "BEL",
+        "periodo": "2010",
+        "jst": "10951",
+        "mpd_miles": "10897.43",
+        "referencia_mpd": "MPD_2023:27327",
+        "desviacion_relativa": "0.004915837954453481233648668"
+      },
+      {
+        "pais": "BEL",
+        "periodo": "2020",
+        "jst": "11639.983579335796",
+        "mpd_miles": "11545.52",
+        "referencia_mpd": "MPD_2023:27357",
+        "desviacion_relativa": "0.008181838439134486796610287"
+      },
+      {
+        "pais": "CAN",
+        "periodo": "2005",
+        "jst": "32386",
+        "mpd_miles": "32359.57",
+        "referencia_mpd": "MPD_2023:57576",
+        "desviacion_relativa": "0.000816759926043516647470903"
+      },
+      {
+        "pais": "CAN",
+        "periodo": "2010",
+        "jst": "33972.320069881614",
+        "mpd_miles": "34127.03",
+        "referencia_mpd": "MPD_2023:57591",
+        "desviacion_relativa": "0.0045333546493318053167826207"
+      },
+      {
+        "pais": "CAN",
+        "periodo": "2020",
+        "jst": "37989.01319316845",
+        "mpd_miles": "38173.83",
+        "referencia_mpd": "MPD_2023:57621",
+        "desviacion_relativa": "0.0048414530800695135908553058"
+      },
+      {
+        "pais": "CHE",
+        "periodo": "2005",
+        "jst": "7489.37",
+        "mpd_miles": "7532.09",
+        "referencia_mpd": "MPD_2023:59904",
+        "desviacion_relativa": "0.0056717325470088647374102009"
+      },
+      {
+        "pais": "CHE",
+        "periodo": "2010",
+        "jst": "7774.228199657579",
+        "mpd_miles": "7884.37",
+        "referencia_mpd": "MPD_2023:59919",
+        "desviacion_relativa": "0.0139696387082824626444471784"
+      },
+      {
+        "pais": "CHE",
+        "periodo": "2020",
+        "jst": "8592.988426182013",
+        "mpd_miles": "8689.45",
+        "referencia_mpd": "MPD_2023:59949",
+        "desviacion_relativa": "0.0111009987764458049703951343"
+      },
+      {
+        "pais": "DEU",
+        "periodo": "2005",
+        "jst": "82415",
+        "mpd_miles": "81353.8",
+        "referencia_mpd": "MPD_2023:94824",
+        "desviacion_relativa": "0.013044258534942436616359654"
+      },
+      {
+        "pais": "DEU",
+        "periodo": "2010",
+        "jst": "81569.3373285127",
+        "mpd_miles": "80300.58",
+        "referencia_mpd": "MPD_2023:94839",
+        "desviacion_relativa": "0.015800101674392638259897998"
+      },
+      {
+        "pais": "DEU",
+        "periodo": "2020",
+        "jst": "84491.34535188948",
+        "mpd_miles": "83178.18",
+        "referencia_mpd": "MPD_2023:94869",
+        "desviacion_relativa": "0.015787377794146012812494815"
+      },
+      {
+        "pais": "DNK",
+        "periodo": "2005",
+        "jst": "5432.335",
+        "mpd_miles": "5420.01",
+        "referencia_mpd": "MPD_2023:101808",
+        "desviacion_relativa": "0.002273981044315416392220679"
+      },
+      {
+        "pais": "DNK",
+        "periodo": "2010",
+        "jst": "5543.81698411249",
+        "mpd_miles": "5548.03",
+        "referencia_mpd": "MPD_2023:101823",
+        "desviacion_relativa": "0.0007593715043916489276373776"
+      },
+      {
+        "pais": "DNK",
+        "periodo": "2020",
+        "jst": "5832.275754017531",
+        "mpd_miles": "5831.08",
+        "referencia_mpd": "MPD_2023:101853",
+        "desviacion_relativa": "0.000205065616923623068110882"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2005",
+        "jst": "43662.613",
+        "mpd_miles": "43672.12",
+        "referencia_mpd": "MPD_2023:113448",
+        "desviacion_relativa": "0.0002176903708819265013926505"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2010",
+        "jst": "46562.483",
+        "mpd_miles": "46572.63",
+        "referencia_mpd": "MPD_2023:113463",
+        "desviacion_relativa": "0.0002178747474643368862784859"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2020",
+        "jst": "47354",
+        "mpd_miles": "47366.01",
+        "referencia_mpd": "MPD_2023:113493",
+        "desviacion_relativa": "0.0002535573505135855859507693"
+      },
+      {
+        "pais": "FIN",
+        "periodo": "2005",
+        "jst": "5255.58",
+        "mpd_miles": "5246.13",
+        "referencia_mpd": "MPD_2023:120432",
+        "desviacion_relativa": "0.001801327835947641404235122"
+      },
+      {
+        "pais": "FIN",
+        "periodo": "2010",
+        "jst": "5375.276",
+        "mpd_miles": "5363.43",
+        "referencia_mpd": "MPD_2023:120447",
+        "desviacion_relativa": "0.002208661248492103001251065"
+      },
+      {
+        "pais": "FIN",
+        "periodo": "2020",
+        "jst": "5533.793",
+        "mpd_miles": "5530.73",
+        "referencia_mpd": "MPD_2023:120477",
+        "desviacion_relativa": "0.000553814776711211720695098"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2005",
+        "jst": "62912",
+        "mpd_miles": "63072.58",
+        "referencia_mpd": "MPD_2023:122760",
+        "desviacion_relativa": "0.0025459557861752286017156742"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2010",
+        "jst": "64707.49770660658",
+        "mpd_miles": "64912.8",
+        "referencia_mpd": "MPD_2023:122775",
+        "desviacion_relativa": "0.0031627397584670511825094588"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2020",
+        "jst": "67139.50578578899",
+        "mpd_miles": "67901.27",
+        "referencia_mpd": "MPD_2023:122805",
+        "desviacion_relativa": "0.0112187034824386937092634644"
+      },
+      {
+        "pais": "GBR",
+        "periodo": "2005",
+        "jst": "60441.46",
+        "mpd_miles": "60682.47",
+        "referencia_mpd": "MPD_2023:127416",
+        "desviacion_relativa": "0.0039716577126804495598152152"
+      },
+      {
+        "pais": "GBR",
+        "periodo": "2010",
+        "jst": "61556.92913172931",
+        "mpd_miles": "63039.94",
+        "referencia_mpd": "MPD_2023:127431",
+        "desviacion_relativa": "0.0235249409861540160095330040"
+      },
+      {
+        "pais": "GBR",
+        "periodo": "2020",
+        "jst": "65795.098200853",
+        "mpd_miles": "67380.21",
+        "referencia_mpd": "MPD_2023:127461",
+        "desviacion_relativa": "0.0235248865972219439506050812"
+      },
+      {
+        "pais": "IRL",
+        "periodo": "2005",
+        "jst": "4133.8",
+        "mpd_miles": "4162.62",
+        "referencia_mpd": "MPD_2023:164664",
+        "desviacion_relativa": "0.0069235241266317847893874531"
+      },
+      {
+        "pais": "IRL",
+        "periodo": "2010",
+        "jst": "4554.8",
+        "mpd_miles": "4562.63",
+        "referencia_mpd": "MPD_2023:164679",
+        "desviacion_relativa": "0.0017161154860245077948463934"
+      },
+      {
+        "pais": "IRL",
+        "periodo": "2020",
+        "jst": "4977.4",
+        "mpd_miles": "4983.46",
+        "referencia_mpd": "MPD_2023:164709",
+        "desviacion_relativa": "0.0012160226027699630377288069"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2005",
+        "jst": "58103.03",
+        "mpd_miles": "58190.99",
+        "referencia_mpd": "MPD_2023:176304",
+        "desviacion_relativa": "0.0015115742144960929518470127"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2010",
+        "jst": "58823.330578624445",
+        "mpd_miles": "59844.38",
+        "referencia_mpd": "MPD_2023:176319",
+        "desviacion_relativa": "0.0170617428299124328800799674"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2020",
+        "jst": "58775.042034507285",
+        "mpd_miles": "59463.72",
+        "referencia_mpd": "MPD_2023:176349",
+        "desviacion_relativa": "0.0115814813720486205706605641"
+      },
+      {
+        "pais": "JPN",
+        "periodo": "2005",
+        "jst": "127537",
+        "mpd_miles": "127678.93",
+        "referencia_mpd": "MPD_2023:183288",
+        "desviacion_relativa": "0.0011116164585652464349442778"
+      },
+      {
+        "pais": "JPN",
+        "periodo": "2010",
+        "jst": "127190.31005857847",
+        "mpd_miles": "127966.76",
+        "referencia_mpd": "MPD_2023:183303",
+        "desviacion_relativa": "0.0060675908448532259471131409"
+      },
+      {
+        "pais": "JPN",
+        "periodo": "2020",
+        "jst": "125450.83099959277",
+        "mpd_miles": "125633.55",
+        "referencia_mpd": "MPD_2023:183333",
+        "desviacion_relativa": "0.0014543806205207924157201639"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2005",
+        "jst": "16407.49",
+        "mpd_miles": "16325.63",
+        "referencia_mpd": "MPD_2023:267096",
+        "desviacion_relativa": "0.005014201595895533587371513"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2010",
+        "jst": "16817.800259067353",
+        "mpd_miles": "16620.73",
+        "referencia_mpd": "MPD_2023:267111",
+        "desviacion_relativa": "0.011856895519471948584689120"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2020",
+        "jst": "17663.0025284974",
+        "mpd_miles": "17448.02",
+        "referencia_mpd": "MPD_2023:267141",
+        "desviacion_relativa": "0.012321313736309334812775318"
+      },
+      {
+        "pais": "NOR",
+        "periodo": "2005",
+        "jst": "4593.041",
+        "mpd_miles": "4624.1",
+        "referencia_mpd": "MPD_2023:269424",
+        "desviacion_relativa": "0.0067167665059146644752492377"
+      },
+      {
+        "pais": "NOR",
+        "periodo": "2010",
+        "jst": "4761.8539703363285",
+        "mpd_miles": "4890.16",
+        "referencia_mpd": "MPD_2023:269439",
+        "desviacion_relativa": "0.0262375933841983697874916158"
+      },
+      {
+        "pais": "NOR",
+        "periodo": "2020",
+        "jst": "5224.650291414248",
+        "mpd_miles": "5380.28",
+        "referencia_mpd": "MPD_2023:269469",
+        "desviacion_relativa": "0.0289259496877024987547116507"
+      },
+      {
+        "pais": "PRT",
+        "periodo": "2005",
+        "jst": "10566.212",
+        "mpd_miles": "10427.33",
+        "referencia_mpd": "MPD_2023:295032",
+        "desviacion_relativa": "0.013319037567622775916749542"
+      },
+      {
+        "pais": "PRT",
+        "periodo": "2010",
+        "jst": "10713.066237698715",
+        "mpd_miles": "10496.63",
+        "referencia_mpd": "MPD_2023:295047",
+        "desviacion_relativa": "0.020619592926369225170364203"
+      },
+      {
+        "pais": "PRT",
+        "periodo": "2020",
+        "jst": "10446.582134746404",
+        "mpd_miles": "10222.62",
+        "referencia_mpd": "MPD_2023:295077",
+        "desviacion_relativa": "0.021908486742772792102220370"
+      },
+      {
+        "pais": "SWE",
+        "periodo": "2005",
+        "jst": "9002",
+        "mpd_miles": "9029.7",
+        "referencia_mpd": "MPD_2023:336936",
+        "desviacion_relativa": "0.0030676545178688107024596609"
+      },
+      {
+        "pais": "SWE",
+        "periodo": "2010",
+        "jst": "9201.352636127916",
+        "mpd_miles": "9378.24",
+        "referencia_mpd": "MPD_2023:336951",
+        "desviacion_relativa": "0.0188614669567087214658613983"
+      },
+      {
+        "pais": "SWE",
+        "periodo": "2020",
+        "jst": "10142.400064822821",
+        "mpd_miles": "10353.56",
+        "referencia_mpd": "MPD_2023:336981",
+        "desviacion_relativa": "0.0203949110428856354722433636"
+      },
+      {
+        "pais": "USA",
+        "periodo": "2005",
+        "jst": "295583",
+        "mpd_miles": "295517",
+        "referencia_mpd": "MPD_2023:376512",
+        "desviacion_relativa": "0.000223337405293096505446387"
+      },
+      {
+        "pais": "USA",
+        "periodo": "2010",
+        "jst": "309238.9292263667",
+        "mpd_miles": "309327",
+        "referencia_mpd": "MPD_2023:376527",
+        "desviacion_relativa": "0.0002847173820368089432865544"
+      },
+      {
+        "pais": "USA",
+        "periodo": "2020",
+        "jst": "329239.7152777321",
+        "mpd_miles": "331512",
+        "referencia_mpd": "MPD_2023:376557",
+        "desviacion_relativa": "0.0068543060953084654552474722"
+      }
+    ],
+    "multiplicadores_candidatos_para_miles": [
+      "0.000001",
+      "0.001",
+      "1",
+      "1000",
+      "1000000"
+    ],
+    "multiplicador_identificado": "1",
+    "tolerancia_revision_fuentes": "0.05",
+    "desviacion_maxima": "0.0289259496877024987547116507",
+    "metodo": "Escala contrastada entre fuentes, no transcripción literal de una unidad del encabezado JST. Las diferencias de nivel se conservan; no se sustituye JST por MPD ni se acredita homogeneidad territorial o metodológica."
+  },
+  "instrumento": {
+    "anclas": [
+      {
+        "pais": "BEL",
+        "periodo": "2005",
+        "base": "DEU",
+        "instrumento_jst": "0.04167",
+        "diferencia_tipos_base_pp": "0.04167",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "BEL",
+        "periodo": "2010",
+        "base": "DEU",
+        "instrumento_jst": "-0.24250001",
+        "diferencia_tipos_base_pp": "-0.242500",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "BEL",
+        "periodo": "2020",
+        "base": "DEU",
+        "instrumento_jst": "-0.06833334",
+        "diferencia_tipos_base_pp": "-0.068333333333333",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2005",
+        "base": "DEU",
+        "instrumento_jst": "0.041669998",
+        "diferencia_tipos_base_pp": "0.04167",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2010",
+        "base": "DEU",
+        "instrumento_jst": "-0.24250001",
+        "diferencia_tipos_base_pp": "-0.242500",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2020",
+        "base": "DEU",
+        "instrumento_jst": "-0.06833334",
+        "diferencia_tipos_base_pp": "-0.068333333333333",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2005",
+        "base": "DEU",
+        "instrumento_jst": "0.04167",
+        "diferencia_tipos_base_pp": "0.04167",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2010",
+        "base": "DEU",
+        "instrumento_jst": "-0.24250001",
+        "diferencia_tipos_base_pp": "-0.242500",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2020",
+        "base": "DEU",
+        "instrumento_jst": "-0.06833334",
+        "diferencia_tipos_base_pp": "-0.068333333333333",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2005",
+        "base": "DEU",
+        "instrumento_jst": "0.04167",
+        "diferencia_tipos_base_pp": "0.04167",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2010",
+        "base": "DEU",
+        "instrumento_jst": "-0.24250001",
+        "diferencia_tipos_base_pp": "-0.242500",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2020",
+        "base": "DEU",
+        "instrumento_jst": "-0.06833334",
+        "diferencia_tipos_base_pp": "-0.068333333333333",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2005",
+        "base": "DEU",
+        "instrumento_jst": "0.04167",
+        "diferencia_tipos_base_pp": "0.04167",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2010",
+        "base": "DEU",
+        "instrumento_jst": "-0.24250001",
+        "diferencia_tipos_base_pp": "-0.242500",
+        "tolerancia_decimal": "0.000002"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2020",
+        "base": "DEU",
+        "instrumento_jst": "-0.06833334",
+        "diferencia_tipos_base_pp": "-0.068333333333333",
+        "tolerancia_decimal": "0.000002"
+      }
+    ],
+    "metodo": "Diferencias de tipos base medidos en porcentaje anual: su unidad es puntos porcentuales. Las anclas verifican la escala; no reconstruyen el instrumento completo ni estiman efectos causales."
+  },
+  "alias_indice": {
+    "codigo_datos": "rgdpbarro",
+    "codigo_tabla_documental": "rgdbarro",
+    "anclas": [
+      {
+        "pais": "AUS",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "BEL",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "CAN",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "CHE",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "DEU",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "DNK",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "ESP",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "FIN",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "FRA",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "GBR",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "IRL",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "ITA",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "JPN",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "NLD",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "NOR",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "PRT",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "SWE",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      },
+      {
+        "pais": "USA",
+        "periodo": "2005",
+        "rgdpbarro": "100"
+      }
+    ]
+  },
+  "api_utilizada": false
+}

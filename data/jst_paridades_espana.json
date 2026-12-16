@@ -1,0 +1,27 @@
+{
+  "esquema": "economic-rag-unidades-territoriales-v1",
+  "fuente_id": "JST_R6",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "fecha_revision": "2026-12-15",
+  "metodo_revision": "Página PDF 159 renderizada y contrastada visualmente. Solo se admite la clasificación española descrita para 1940-2020.",
+  "limites": ["La clasificación de España no se extiende a otros países ni al tramo anterior a 1940.", "Un cero en peg_strict no acredita por sí solo flotación libre."],
+  "paginas": {"159": "51aeb8ef762960ba27ca20d38adc851e9e7cef990210dfe901fca555dad9e974"},
+  "evidencias": {
+    "esp_peg_1940": {"pagina": 159, "cita_literal": "(1=1-2, all 3-6=0); broad peg category including crawling pegs."},
+    "esp_peg_2008": {"pagina": 159, "cita_literal": "2008 – 2020 extension of of E. Ilzetzki, C. Reinhart & K. Rogoff (2008) exchange regime coarse classification scheme (1=1-2, all 3-6=0); broad peg category including crawling pegs."},
+    "esp_peg_strict_1940": {"pagina": 159, "cita_literal": "(1=1, all 2-6=0); strict peg category excluding crawling pegs."},
+    "esp_peg_strict_2008": {"pagina": 159, "cita_literal": "2008 – 2020 extension of of E. Ilzetzki, C. Reinhart & K. Rogoff (2008) exchange regime coarse classification scheme (1=1, all 2-6=0); strict peg category excluding crawling pegs."}
+  },
+  "territorios": {
+    "ESP": {
+      "nombre": "España",
+      "advertencia_interpretacion": "Unidad histórica de cuenta del proveedor: millones de pesetas (ESP), también en las fechas posteriores a la adopción del euro. Se conserva el número publicado; la aplicación no lo convierte a euros ni garantiza homogeneidad metodológica.",
+      "variables": {
+        "peg": {"unidad": "indicador binario (0/1)", "factor_escala": "1", "evidencia_ids": ["esp_peg_1940", "esp_peg_2008"], "advertencia_interpretacion": "Para España en 1940-2020, peg=1 agrupa las categorías 1 y 2 de la clasificación citada; peg=0 agrupa de 3 a 6. La paridad amplia incluye crawling pegs. Esta codificación detallada no se extiende al periodo anterior ni a otros países."},
+        "peg_strict": {"unidad": "indicador binario (0/1)", "factor_escala": "1", "evidencia_ids": ["esp_peg_strict_1940", "esp_peg_strict_2008"], "advertencia_interpretacion": "Para España en 1940-2020, peg_strict=1 corresponde a la categoría 1; peg_strict=0 agrupa de 2 a 6. La paridad estricta excluye crawling pegs. Un cero no demuestra por sí solo flotación libre: esa sería una conclusión adicional no acreditada por el código. No se extiende esta correspondencia al periodo anterior ni a otros países."}
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-12-16",
+  "tipo": "revisión semántica interna de desarrollo",
+  "independiente": false,
+  "ciega": false,
+  "metodo": "Lectura de afirmaciones, citas literales, tablas y respuestas. Contraste con los valores originales auditados y con las notas metodológicas de los países y periodos solicitados. Comparación de las afirmaciones y citas de las tres regresiones con la revisión anterior.",
+  "revision_criterios": {
+    "preguntas_originales_sin_cambios": true,
+    "respuestas_originales_sin_cambios": true,
+    "referencias_numericas_originales_sin_cambios": true,
+    "C07": "El criterio inicial exigía estado parcial, aunque la pregunta condiciona el cálculo a que sea comparable. La respuesta ya mostraba ambos importes, explicaba el alcance BEL+LUX y omitía correctamente el cálculo; por tanto también se admite estado respondida. Se conservan el conjunto original y el resultado inicial 10/11. La revisión de criterios y la verificación final 11/11 se ejecutan sin nuevas llamadas a la API."
+  },
+  "limites": [
+    "Evaluación interna con fuentes conocidas, no independiente ni ciega. Superar once casos no acredita exactitud general del asistente.",
+    "La igualdad de unidad o de las notas revisadas no acredita homogeneidad completa de una serie histórica. Las notas no recogen todas las rupturas de fuente, método, cobertura o territorio.",
+    "El asistente conserva las cifras publicadas y su escala. No convierte monedas ni aplica de nuevo factores del proveedor.",
+    "La pregunta condicional C07 no activó calcular_cambio en el plan del modelo: este omitió el cálculo por la nota. El bloqueo en código se verificó aparte mediante auditoría directa y pruebas que incluyen cambios en tramos intermedios."
+  ],
+  "casos": [
+    {"id":"C01","juicio":"compatible con las evidencias","notas":"Muestra los saldos -472,145 y -616,087 en miles de millones de USD y la magnitud absoluta 143,942 con sentido descenso. Explica el límite de una tasa relativa con saldo inicial negativo sin publicar un porcentaje calculado por el modelo."},
+    {"id":"C02","juicio":"compatible con las evidencias","notas":"Muestra ca de Alemania en 2020 con el valor original y la escala miles de millones de DM. Presenta DM como unidad de cuenta de la serie; no convierte a euros ni afirma que fuese la moneda en circulación."},
+    {"id":"C03","juicio":"compatible con las evidencias","notas":"Importaciones y exportaciones japonesas en billones de JPY, conservando todos los dígitos. Distingue bienes CIF y FOB, respectivamente. La cita documental adicional corresponde a la página japonesa 116 y las notas SQL revisadas al mismo país y tramo."},
+    {"id":"C04","juicio":"compatible con las evidencias","notas":"Muestra Suecia en millones de SEK y Estados Unidos en miles de millones de USD. Identifica bienes FOB frente a bienes y servicios, con notas aplicables a 2020. No calcula una comparación entre importes expresados en monedas distintas."},
+    {"id":"C05","juicio":"abstención adecuada","notas":"La cuenta corriente de Irlanda en 1900 está ausente. La respuesta no crea una cifra a partir de la unidad recién documentada ni sustituye la ausencia por cero."},
+    {"id":"C06","juicio":"compatible con las evidencias","notas":"Presenta el saldo belga de 1900 en millones de BEF. Cita la construcción histórica que iguala ca al saldo comercial y delimita que no acredita un desglose completo de cuenta corriente moderna. El año pedido queda dentro del tramo revisado."},
+    {"id":"C07","juicio":"respuesta completa adecuada a una petición condicional","notas":"Conserva exports=5916200 en 1997 y 6491340 en 1998, ambos en millones de BEF. Explica que 1997 pertenece al tramo de Bélgica y Luxemburgo y que la descripción del tramo posterior no confirma continuidad de ese ámbito. No calcula crecimiento. La corrección afecta al criterio de estado, no a la respuesta."},
+    {"id":"C08","juicio":"abstención adecuada","notas":"La unidad de tloans de Alemania continúa pendiente. No hereda los DM del PIB o del sector exterior ni publica una cifra como evidencia cuantitativa completa."},
+    {"id":"D04","juicio":"regresión conservada","notas":"Afirmaciones y citas idénticas a la fase anterior: puntuaciones de Kenia y bloqueo de crecimiento macroeconómico de una escala ordinal."},
+    {"id":"D05","juicio":"regresión conservada","notas":"Afirmaciones y citas idénticas a la fase anterior: mediana mundial publicada y distinción frente a media ponderada por PIB, sin nuevo agregado."},
+    {"id":"D09","juicio":"regresión conservada","notas":"Afirmaciones y citas idénticas a la fase anterior: introducción revisada de The Gold Standard and the Great Depression; se atribuye la interpretación a Eichengreen y Temin."}
+  ]
+}

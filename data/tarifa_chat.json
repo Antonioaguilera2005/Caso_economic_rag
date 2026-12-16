@@ -1,0 +1,9 @@
+{
+  "modelo": "gpt-6.2-sol",
+  "entrada_usd_millon": "2.00",
+  "salida_usd_millon": "10.00",
+  "reserva_entrada_usd_millon": "2.50",
+  "fecha_verificacion": "2026-12-14",
+  "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+  "nota": "Reservas conservadoras por bytes UTF-8 y salida máxima. El coste calculado usa entrada estándar sin descontar caché y salida informada, incluido razonamiento. No sustituye a la factura."
+}

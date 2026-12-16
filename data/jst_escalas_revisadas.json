@@ -1,0 +1,262 @@
+{
+  "esquema": "economic-rag-escalas-jst-v1",
+  "fecha_revision": "2026-12-16",
+  "sha256_datos": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+  "sha256_definicion": "36b428724246409f52b760d7803bc05a1281677abc7a67d28567a21c1c44e1f2",
+  "url_definicion": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+  "sha256_contrastes": "8ebe53396c0454e6a901a2d8a4d27fd0da095ce036ca2c700a0da45d169253c0",
+  "variables": {
+    "pop": {
+      "nombre_original": "Population",
+      "unidad": "miles de personas",
+      "tipo_medida": "conteo",
+      "metodo_unidad": "contraste_independiente_de_escala",
+      "advertencia_interpretacion": "Escala contrastada con una fuente independiente, no transcrita de un encabezado global JST: 54 anclas de los 18 países frente a MPD, cuya unidad explícita es miles. Solo el mismo orden de escala satisface el contraste; las estimaciones difieren hasta aproximadamente tres por ciento y se conservan. No se convierte ni sustituye el dato JST, ni se afirma misma fecha censal o metodología.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "pop Population"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 31,
+          "sha256_texto_pagina": "14bd7ce41a8c5bf8f56499dd3867b5730601d0f8c01bd3aa90b30d01947c12ad",
+          "cita_literal": "Table “Total population (thousands, end of year)”"
+        }
+      ]
+    },
+    "rgdpbarro": {
+      "nombre_original": "Real GDP per capita (index, 2005=100)",
+      "unidad": "índice (2005=100)",
+      "tipo_medida": "indice",
+      "metodo_unidad": "correspondencia_y_ancla_de_indice",
+      "advertencia_interpretacion": "La tabla de variables escribe rgdbarro; el archivo usa rgdpbarro. La correspondencia se revisa con la sección del PIB real por habitante y las 18 anclas de 2005 iguales a 100. Es un índice, no una cifra monetaria ni un crecimiento porcentual.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "rgdbarro Real GDP per capita (index, 2005=100)"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 21,
+          "sha256_texto_pagina": "f23888e6a1f6ea80f256d754ba2a074a706703be61b257c0dbe1572441e52304",
+          "cita_literal": "Real GDP per capita (index, 2005=100)"
+        }
+      ],
+      "anio_base": "2005",
+      "codigo_en_documento": "rgdbarro"
+    },
+    "iy": {
+      "nombre_original": "Investment-to-GDP ratio",
+      "unidad": "razón de inversión respecto al PIB (adimensional)",
+      "tipo_medida": "razon",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "Unidad adimensional por la definición de cociente del proveedor. Se presenta la razón publicada sin multiplicarla por cien ni llamarla porcentaje. La composición de inversión y el denominador pueden variar: Alemania utiliza NNP en algunos tramos y Japón GNP hasta 2004; consultar las notas nacionales antes de comparar.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "iy Investment-to-GDP ratio"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 155,
+          "sha256_texto_pagina": "2d7728e7dd1113277da1fe365bdd36760816bf94f307bd87cbf70a78b8c7b954",
+          "cita_literal": "Gross Capital Formation divided by GDP."
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 86,
+          "sha256_texto_pagina": "7c77c74f6ee3ba758692a05e8517d9c1d406e08e78c10b14dbee53fa3d8ad55b",
+          "cita_literal": "Investment-to-GDP ratio 1870 – 1913 data from Mitchell, Brian (2013), International Historical Statistics: Europe 1750 – 2005, Pallgrave MacMillen, London. Capital formation (CF) / Net national product (NNP). (note that the 1873 values in Mitchell are accidentially shifted one column to the right!) 1920 – 1924 from van Meerten, Michelangelo. Capital formation in Belgium, 1900-1995. Leuven University Press, 2003. 1925 – 1938 from van Meerten, Michelangelo. Capital formation in Belgium, 1900-1995. Leuven University Press, 2003. 1939 from van Meerten, Michelangelo. Capital formation in Belgium, 1900-1995. Leuven University Press, 2003. 1948 – 1949 from van Meerten, Michelangelo. Capital formation in Belgium, 1900-1995. Leuven University Press, 2003. 1950 – 1959 data from Mitchell, Brian (2013), International Historical Statistics: Europe 1750 – 2005, Pallgrave MacMillen, London. Capital formation (CF) / Net national product (NNP). 1960 – 2020 data from International Monetary Fund, International Financial Statistics. Data Report “National Accounts”, Series “Gross Fixed Capital Formation, Nominal” (accessible online at https://data.imf.org/)."
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 114,
+          "sha256_texto_pagina": "2d4f52c312fd557d7bce31441762d710b0f482ced3911c978018e819bc45174b",
+          "cita_literal": "Investment-to-GDP ratio 1885 – 2004 data from Mitchell, Brian (2013), International Historical Statistics: Africa, Asia & Oceania, 1750 – 2005, London. Series GFCF (gross fixed capital formation) divided by GNP (gross national product). (gap in 1945). Level. 2005 – 2020 data from International Monetary Fund (2021), World Economic Outlook. Total investment (percent of GDP). Level."
+        }
+      ],
+      "notas_por_territorio": {
+        "DEU": [
+          {
+            "desde": 1870,
+            "hasta": 1913,
+            "campo": "cobertura_estadistica",
+            "valor": "CF/NNP",
+            "descripcion": "El tramo alemán utiliza formación de capital dividida por producto nacional neto (NNP), según la documentación; no se presupone el mismo denominador que en los tramos descritos como PIB.",
+            "evidencia_ids": [
+              "jst_iy_86"
+            ]
+          },
+          {
+            "desde": 1950,
+            "hasta": 1959,
+            "campo": "cobertura_estadistica",
+            "valor": "CF/NNP",
+            "descripcion": "El tramo alemán utiliza formación de capital dividida por producto nacional neto (NNP), según la documentación; no se presupone el mismo denominador que en los tramos descritos como PIB.",
+            "evidencia_ids": [
+              "jst_iy_86"
+            ]
+          }
+        ],
+        "JPN": [
+          {
+            "desde": 1885,
+            "hasta": 2004,
+            "campo": "cobertura_estadistica",
+            "valor": "GFCF/GNP",
+            "descripcion": "El tramo japonés utiliza formación bruta de capital fijo dividida por producto nacional bruto (GNP), según la documentación. No se presupone continuidad del denominador fuera del intervalo.",
+            "evidencia_ids": [
+              "jst_iy_114"
+            ]
+          }
+        ]
+      }
+    },
+    "debtgdp": {
+      "nombre_original": "Public debt-to-GDP ratio",
+      "unidad": "razón de deuda pública respecto al PIB (adimensional)",
+      "tipo_medida": "razon",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "Unidad adimensional por el cociente de deuda pública y PIB. Se conserva la razón publicada, sin convertirla automáticamente a porcentaje del PIB. La cobertura institucional y la definición de deuda requieren las notas del país y periodo; no es bdebt, deuda empresarial.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "debtgdp Public debt-to-GDP ratio"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 101,
+          "sha256_texto_pagina": "fa4f866a655527ddf23f0a113a793e06861e7d38d70ef12679d06167133fafab",
+          "cita_literal": "Gross domestic product at current market prices from National Accounts table."
+        }
+      ]
+    },
+    "bond_rate": {
+      "nombre_original": "Gov. bond rate, coupon/price or yield to maturity",
+      "unidad": "razón de rendimiento nominal anual (adimensional)",
+      "tipo_medida": "tasa_interes",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "Unidad adimensional justificada por el cociente publicado de cupón y precio, o su rendimiento a vencimiento. Se conserva la escala original sin convertir a porcentaje; no es el retorno total bond_tr ni el nivel del precio del bono.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 7,
+          "sha256_texto_pagina": "915240ca20b9b0a1a88158f12c85652175d3f1ba825f5407f9f750732bf1f932",
+          "cita_literal": "bond_rate Gov. bond rate, rate[t] = coupon[t] / p[t-1], or yield to maturity at t"
+        }
+      ]
+    },
+    "capital_tr": {
+      "nombre_original": "Total return on wealth, nominal",
+      "unidad": "razón de rendimiento nominal anual (adimensional)",
+      "tipo_medida": "tasa_rendimiento",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "La media ponderada de rendimientos definidos como cocientes de precios e ingresos conserva su unidad adimensional. Se mantiene la escala publicada sin multiplicar por cien, deflactar ni recalcular ponderaciones. Es un rendimiento anual nominal, no el nivel de riqueza ni una rentabilidad acumulada.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 7,
+          "sha256_texto_pagina": "915240ca20b9b0a1a88158f12c85652175d3f1ba825f5407f9f750732bf1f932",
+          "cita_literal": "capital_tr Tot. rtn. on wealth, nominal. Wtd. avg. of housing, equity, bonds and bills"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "eq_tr Equity total return, nominal. r[t] = [[p[t] + d[t]] / p[t-1] ] - 1"
+        }
+      ],
+      "calculo_cambio_permitido": false,
+      "motivo_restriccion_cambio": "La variable ya es un rendimiento anual. No se calcula automáticamente su crecimiento relativo como si fuera el nivel de un activo, ni se estima una rentabilidad acumulada; se muestran los rendimientos originales."
+    },
+    "risky_tr": {
+      "nombre_original": "Total return on risky assets, nominal",
+      "unidad": "razón de rendimiento nominal anual (adimensional)",
+      "tipo_medida": "tasa_rendimiento",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "La media ponderada de rendimientos definidos como cocientes de precios e ingresos conserva su unidad adimensional. Se mantiene la escala publicada sin multiplicar por cien, deflactar ni recalcular ponderaciones. Es un rendimiento anual nominal, no el nivel de riqueza ni una rentabilidad acumulada.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 7,
+          "sha256_texto_pagina": "915240ca20b9b0a1a88158f12c85652175d3f1ba825f5407f9f750732bf1f932",
+          "cita_literal": "risky_tr Tot. rtn. on risky assets, nominal. Wtd. avg. of housing and equity"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "eq_tr Equity total return, nominal. r[t] = [[p[t] + d[t]] / p[t-1] ] - 1"
+        }
+      ],
+      "calculo_cambio_permitido": false,
+      "motivo_restriccion_cambio": "La variable ya es un rendimiento anual. No se calcula automáticamente su crecimiento relativo como si fuera el nivel de un activo, ni se estima una rentabilidad acumulada; se muestran los rendimientos originales."
+    },
+    "safe_tr": {
+      "nombre_original": "Total return on safe assets, nominal",
+      "unidad": "razón de rendimiento nominal anual (adimensional)",
+      "tipo_medida": "tasa_rendimiento",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "La media ponderada de rendimientos definidos como cocientes de precios e ingresos conserva su unidad adimensional. Se mantiene la escala publicada sin multiplicar por cien, deflactar ni recalcular ponderaciones. Es un rendimiento anual nominal, no el nivel de riqueza ni una rentabilidad acumulada.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 7,
+          "sha256_texto_pagina": "915240ca20b9b0a1a88158f12c85652175d3f1ba825f5407f9f750732bf1f932",
+          "cita_literal": "safe_tr Tot. rtn. on safe assets, nominal. Equally wtd. avg. of bonds and bills"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "eq_tr Equity total return, nominal. r[t] = [[p[t] + d[t]] / p[t-1] ] - 1"
+        }
+      ],
+      "calculo_cambio_permitido": false,
+      "motivo_restriccion_cambio": "La variable ya es un rendimiento anual. No se calcula automáticamente su crecimiento relativo como si fuera el nivel de un activo, ni se estima una rentabilidad acumulada; se muestran los rendimientos originales."
+    },
+    "JSTtrilemmaIV": {
+      "nombre_original": "JST trilemma instrument (raw base rate changes)",
+      "unidad": "puntos porcentuales de variación del tipo base",
+      "tipo_medida": "instrumento",
+      "metodo_unidad": "analisis_dimensional_documentado",
+      "advertencia_interpretacion": "Unidad derivada de una diferencia de tipos medidos en porcentaje anual, contrastada en 15 anclas de la base alemana. No es el nivel del tipo doméstico ni una estimación del efecto causal sobre PIB o inflación. Las anclas no reconstruyen el instrumento completo.",
+      "evidencias": [
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "JSTtrilemmaIV JST trilemma instrument (raw base rate changes)"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 6,
+          "sha256_texto_pagina": "8be8a096bc89d2e0e7cc8a8ca12f1bf1873f9d48bba684ccee538258906a9738",
+          "cita_literal": "stir Short-term interest rate (nominal, percent per year)"
+        },
+        {
+          "fuente": "JST_METODOLOGIA",
+          "pagina": 26,
+          "sha256_texto_pagina": "fd71692eccf0159f92c712ddc36d1d484629284b2d85f5810012c454b3ac3587",
+          "cita_literal": "Exogenous variation in the short-term interest rate"
+        }
+      ],
+      "calculo_cambio_permitido": false,
+      "motivo_restriccion_cambio": "Es un instrumento de variación del tipo base. No se interpreta su crecimiento relativo como una magnitud macroeconómica ni como un efecto causal estimado; se conserva el instrumento publicado."
+    }
+  },
+  "limites": [
+    "Se distingue una cita literal del proveedor de la justificación matemática o empírica de su unidad.",
+    "No se convierte ninguna observación a porcentajes ni se corrigen diferencias entre fuentes.",
+    "El contraste de población identifica la escala, no una identidad exacta de estimaciones ni una misma fecha censal."
+  ]
+}

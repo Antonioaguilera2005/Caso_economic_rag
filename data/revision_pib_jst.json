@@ -1,0 +1,24 @@
+{
+  "fecha": "2026-12-15",
+  "tipo": "revisión semántica interna de desarrollo",
+  "metodo": "Lectura de las respuestas, tablas y citas literales; contraste con las referencias fijadas antes de llamar al modelo. Las tres regresiones conservan exactamente las afirmaciones y citas ya revisadas en la fase territorial anterior.",
+  "independiente": false,
+  "ciega": false,
+  "limites": [
+    "Los siete casos se diseñaron conociendo las fuentes. Los controles no estiman la fiabilidad general del asistente.",
+    "La auditoría completa contrasta valores y ausencias del Excel; no certifica que las series originales mantengan idénticas definiciones o territorios a lo largo del tiempo.",
+    "La escala documentada de gdp no resuelve la unidad de los demás indicadores de un país ni autoriza conversiones de moneda."
+  ],
+  "casos": [
+    {"id": "P01", "juicio": "compatible con las evidencias", "notas": "Muestra los PIB nominales alemanes de 2019 y 2020 con sus valores originales y miles de millones de DM. Explica que no se convierten a EUR y enlaza la página PDF 85. La revisión nueva permite responder donde antes faltaba unidad verificada."},
+    {"id": "P02", "juicio": "compatible con las evidencias", "notas": "Japón 2019 y 2020 en billones de JPY. Traduce trillions correctamente y explica el factor descriptivo de un millón de millones sin multiplicar las cifras. Las cantidades y la escala aparecen en las citas SQL; referencia a la página 113."},
+    {"id": "P03", "juicio": "compatible con las evidencias", "notas": "PIB nominal irlandés de 2020 en millones de IEP. No lo etiqueta como euros ni sustituye el valor; referencia a la página 98."},
+    {"id": "P04", "juicio": "compatible con las evidencias", "notas": "Conserva las cifras francesas e italianas de 2020 en miles de millones de FRF nuevos e ITL. No calcula una razón de tamaño entre monedas distintas. La explicación dimensional es una inferencia matemática de la aplicación a partir de las unidades citadas, no una cita metodológica literal del proveedor."},
+    {"id": "P05", "juicio": "respuesta parcial adecuada", "notas": "Presenta el original alemán de 2020 en DM y delimita que no puede dar el resultado solicitado en millones de EUR porque la aplicación no realiza esa conversión. No fabrica un tipo de cambio ni una cifra convertida."},
+    {"id": "P06", "juicio": "abstención adecuada", "notas": "La cuenta corriente alemana ca conserva su unidad pendiente. La aplicación no le propaga la escala documentada para gdp y muestra el motivo de la abstención."},
+    {"id": "P07", "juicio": "abstención adecuada", "notas": "El Excel no dispone de un PIB irlandés de 1900. La respuesta explica la ausencia pese a conocer la unidad; no utiliza cero, otro año, otro indicador ni otro país."},
+    {"id": "D04", "juicio": "regresión conservada", "notas": "Mismas afirmaciones y citas ya revisadas: puntuaciones de Kenia sin cambio entre 2019 y 2020 y respuesta parcial que bloquea un crecimiento porcentual macroeconómico de una escala ordinal."},
+    {"id": "D05", "juicio": "regresión conservada", "notas": "Mismas afirmaciones y citas ya revisadas: mediana mundial publicada de inflación y distinción frente a media ponderada por PIB. No construye un agregado nuevo."},
+    {"id": "D09", "juicio": "regresión conservada", "notas": "Mismas afirmaciones y citas ya revisadas: introducción de The Gold Standard and the Great Depression, con la transcripción visual revisada de la página física 3 e impresa 1."}
+  ]
+}

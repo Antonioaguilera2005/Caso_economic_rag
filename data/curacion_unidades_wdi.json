@@ -1,0 +1,115 @@
+{
+  "fecha_revision": "2026-12-15",
+  "sha256_datos": "abbe23673c4e33387e8a7bd02fe31ca26fff841377fa5ce855c18094b1ec52af",
+  "criterio": "Curaci?n de unidades naturales y razones seg?n nombres y definiciones originales, sin reescalar cifras.",
+  "variables": {
+    "IC.TAX.METG": {
+      "nombre_original": "Number of visits or required meetings with tax officials (average for affected firms)",
+      "sha256_definicion_larga": "fd73926b238b43906efee332e69e207c8128adb58c740f389dfb6db76600632a",
+      "unidad": "visitas o reuniones por empresa afectada (media)",
+      "tipo_medida": "conteo_medio"
+    },
+    "IP.PAT.NRES": {
+      "nombre_original": "Patent applications, nonresidents",
+      "sha256_definicion_larga": "5fb55c32f0bc09d094722e3b5e7c58aa0b2cd5a96fe589d54b2f6026906f8ae4",
+      "unidad": "solicitudes de patente",
+      "tipo_medida": "conteo"
+    },
+    "IP.PAT.RESD": {
+      "nombre_original": "Patent applications, residents",
+      "sha256_definicion_larga": "5fb55c32f0bc09d094722e3b5e7c58aa0b2cd5a96fe589d54b2f6026906f8ae4",
+      "unidad": "solicitudes de patente",
+      "tipo_medida": "conteo"
+    },
+    "MS.MIL.TOTL.P1": {
+      "nombre_original": "Armed forces personnel, total",
+      "sha256_definicion_larga": "5e06c5bb293148c5ff2dfcf629c6eef82a34723f35462683e3f714d64bf523da",
+      "unidad": "personas (personal militar)",
+      "tipo_medida": "conteo"
+    },
+    "SE.ENR.PRIM.FM.ZS": {
+      "nombre_original": "School enrollment, primary (gross), gender parity index (GPI)",
+      "sha256_definicion_larga": "75c782e8629f03fd126105c1b09294fad3bdd9cb2edc077a7f7d0586a4e885f2",
+      "unidad": "razón de matrícula femenina a masculina (GPI)",
+      "tipo_medida": "razon"
+    },
+    "SE.ENR.PRSC.FM.ZS": {
+      "nombre_original": "School enrollment, primary and secondary (gross), gender parity index (GPI)",
+      "sha256_definicion_larga": "9ce7e139c11ff76bd51dd6f3ba060ae5eeb2441a7e1f85a1d3c8b5917d57e0c8",
+      "unidad": "razón de matrícula femenina a masculina (GPI)",
+      "tipo_medida": "razon"
+    },
+    "SE.ENR.SECO.FM.ZS": {
+      "nombre_original": "School enrollment, secondary (gross), gender parity index (GPI)",
+      "sha256_definicion_larga": "7f20cab203b174aa06fa84eca45c787587d0751bc164d425b959ffe6c1c321cd",
+      "unidad": "razón de matrícula femenina a masculina (GPI)",
+      "tipo_medida": "razon"
+    },
+    "SE.PRE.ENRL.TC.ZS": {
+      "nombre_original": "Pupil-teacher ratio, preprimary",
+      "sha256_definicion_larga": "78cda269aedee0e6b005909e03f58acad9f726ec4c4a491ed5fe4306d4983376",
+      "unidad": "alumnos por docente",
+      "tipo_medida": "razon"
+    },
+    "SE.PRM.ENRL.TC.ZS": {
+      "nombre_original": "Pupil-teacher ratio, primary",
+      "sha256_definicion_larga": "05460ee96a703a507c9da18f59cb61c91ed86a95839177499899739d9adafaed",
+      "unidad": "alumnos por docente",
+      "tipo_medida": "razon"
+    },
+    "SE.SEC.ENRL.LO.TC.ZS": {
+      "nombre_original": "Pupil-teacher ratio, lower secondary",
+      "sha256_definicion_larga": "30ab0b728868a0bdc289d3381062df8f910c97ef6ffe52d3593a413b1a3f04dd",
+      "unidad": "alumnos por docente",
+      "tipo_medida": "razon"
+    },
+    "SE.SEC.ENRL.TC.ZS": {
+      "nombre_original": "Pupil-teacher ratio, secondary",
+      "sha256_definicion_larga": "eae3e80121ac4844be96d90e75ea55d7aa1d6ec0fc4fa5e485b13cc026df226b",
+      "unidad": "alumnos por docente",
+      "tipo_medida": "razon"
+    },
+    "SE.SEC.ENRL.UP.TC.ZS": {
+      "nombre_original": "Pupil-teacher ratio, upper secondary",
+      "sha256_definicion_larga": "9cb448b787c26a7cef42de20ab25521b783a425adf32c99ca91f7a1ef7433d23",
+      "unidad": "alumnos por docente",
+      "tipo_medida": "razon"
+    },
+    "SE.TER.ENRL.TC.ZS": {
+      "nombre_original": "Pupil-teacher ratio, tertiary",
+      "sha256_definicion_larga": "88847dd794cc90d81e2c9b944db13aa2251bb1e88e3ab96632234d2495c5822b",
+      "unidad": "alumnos por docente",
+      "tipo_medida": "razon"
+    },
+    "SE.SEC.ENRL.GC": {
+      "nombre_original": "Secondary education, general pupils",
+      "sha256_definicion_larga": "a34012ad08969cbc2f9c0599727db5f2bfc3075461675b67d820be5c2eccf5d2",
+      "unidad": "alumnos",
+      "tipo_medida": "conteo"
+    },
+    "SE.SEC.ENRL.VO": {
+      "nombre_original": "Secondary education, vocational pupils",
+      "sha256_definicion_larga": "84d9c08413cf6ad090ce71ac8d50fd40b21e2879eddacbcc66ccfaff115f3f8e",
+      "unidad": "alumnos",
+      "tipo_medida": "conteo"
+    },
+    "SM.POP.TOTL": {
+      "nombre_original": "International migrant stock, total",
+      "sha256_definicion_larga": "31f467afc6afb6a5a3682ed05286f8f59df078bc1c377a2f743d264f0993a05a",
+      "unidad": "personas",
+      "tipo_medida": "conteo"
+    },
+    "ST.INT.ARVL": {
+      "nombre_original": "International tourism, number of arrivals",
+      "sha256_definicion_larga": "59525de596eea78da720d810b220f0ed928c5f8e1bd581c08944d256bfbef21a",
+      "unidad": "llegadas turísticas internacionales",
+      "tipo_medida": "conteo_flujos"
+    },
+    "ST.INT.DPRT": {
+      "nombre_original": "International tourism, number of departures",
+      "sha256_definicion_larga": "87b425658125cda7854d943864e3ae98d09154242dc7752455ead13e897f230c",
+      "unidad": "salidas turísticas internacionales",
+      "tipo_medida": "conteo_flujos"
+    }
+  }
+}
