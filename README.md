@@ -2,7 +2,7 @@
 
 Asistente RAG para la historia de la economía de los siglos XX y XXI. Proyecto del caso 03 de Machine Learning, UAX, curso 2026–2027. Responde en español a partir de fuentes incorporadas, con citas, tablas reproducibles y abstención cuando falta respaldo.
 
-**Estado a 16 de diciembre de 2026:** aplicación web y CLI operativas, **0 fichas pendientes de unidad**, **223 pruebas de código superadas** y **22/22 controles conversacionales internos**, tras corregir un criterio que exigía una cifra para un dato ausente. Quedan la publicación de esta versión, las preguntas nuevas del usuario y las cinco respuestas reales en la plantilla del profesor. La evaluación es interna y no garantiza ausencia universal de alucinaciones.
+**Estado a 16 de diciembre de 2026:** aplicación web y CLI operativas, **0 fichas pendientes de unidad**, **223 pruebas de código superadas** y **22/22 controles conversacionales internos**, tras corregir un criterio que exigía una cifra para un dato ausente. El código y la documentación están publicados en este repositorio. Quedan las preguntas nuevas del usuario y las cinco respuestas reales en la plantilla del profesor. La evaluación es interna y no garantiza ausencia universal de alucinaciones.
 
 ## Ejecutar
 

@@ -100,6 +100,6 @@ Los resultados íntegros están en `data/processed/revision_cierre_unidades/`, e
 
 Quedan las preguntas nuevas del usuario y las cinco consultas reales de la demostración, que todavía no se han recibido. Debe conservarse su primera respuesta antes de modificar el sistema. Las cinco respuestas completas con fuentes se copiarán a la plantilla Excel oficial del profesor; no se sustituyen por respuestas de prueba.
 
-Falta publicar la versión preparada en GitHub y acordar el acceso a la instantánea de datos si se quiere ejecutar en otro ordenador. La carpeta Git no incluye automáticamente los GB de JSON, bases e índices. Las instrucciones para trasladar o reconstruir datos están en la [guía de ejecución](23_guion_demo_y_ejecucion.md).
+El código, las pruebas y la documentación están publicados en [el repositorio del proyecto](https://github.com/Antonioaguilera2005/Caso_economic_rag). Debe facilitarse el acceso a la instantánea de datos si se quiere ejecutar en otro ordenador. La carpeta Git no incluye automáticamente los GB de JSON, bases e índices. Las instrucciones para trasladar o reconstruir datos están en la [guía de ejecución](23_guion_demo_y_ejecucion.md).
 
 Cero unidades pendientes no elimina las limitaciones de OCR, tablas y figuras sin transcripción validada, cobertura desigual, posibles revisiones de proveedores o rupturas históricas aún no anotadas. La respuesta debe seguir absteniéndose cuando la evidencia disponible no permita sostener lo preguntado.

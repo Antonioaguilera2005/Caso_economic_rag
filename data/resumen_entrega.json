@@ -101,7 +101,7 @@
     }
   },
   "huellas": {
-    "README.md": "97871956b633c565f3806f9c77d54a9cc70a4acae8cff9692a883b0216c4047e",
+    "README.md": "296d20af1be017567aa0bdaed6ac8e03285f2d1aa79269b05e55e31ca4739346",
     "requirements.txt": "57a26a536509a60cbf312f7f3e0c7e34c1212c946cf1a6762b4bc682d6537a86",
     "requirements-lock.txt": "fec58e1885a0afc1e6676eff23b9c6f9172eca8ce16a09d8c1b471bdd3219a02",
     "scripts/servidor_web.py": "d612cfdf2eeacc2cc046eba27ecf0fe26344e0bac6983275a5b8cfe3912d921e",
@@ -158,10 +158,15 @@
     "scripts/auditar_cierre_unidades.py": "e3362edc16357e6f971aa95023f572d442acf0d32f01e28bb663311cf0aa22f5",
     "scripts/evaluar_ampliada.py": "1ca34fd9d7b0ddba2af8380f47fdb0b113fc96243c1a8bca06a554b91090ed11"
   },
+  "publicacion": {
+    "repositorio": "https://github.com/Antonioaguilera2005/Caso_economic_rag",
+    "rama": "main",
+    "estado": "publicada",
+    "commit_base_funcional": "ba2280e454a080b780cbd5f1e79bf99c1502056e"
+  },
   "pendientes": [
     "preguntas nuevas del usuario",
     "cinco respuestas reales en la plantilla oficial",
-    "publicación de la versión preparada en GitHub",
     "acceso a datos fuera de Git si se traslada a otro equipo"
   ],
   "limites": [

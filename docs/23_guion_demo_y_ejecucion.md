@@ -103,4 +103,4 @@ La plantilla y las cinco preguntas todavía no se han aportado a esta fase. No s
 
 ## Cierre de la entrega
 
-La versión preparada incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, documentación de decisiones, arquitectura y esta guía. Falta publicar los cambios en el repositorio, facilitar los datos fuera de Git si se necesita otro equipo y completar el registro oficial de las preguntas reales. Los resultados pequeños de la revisión están en [resumen_entrega.json](../data/resumen_entrega.json); los GB de datos y las credenciales se gestionan por separado.
+La versión publicada incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, documentación de decisiones, arquitectura y esta guía. Queda facilitar los datos fuera de Git si se necesita otro equipo y completar el registro oficial de las preguntas reales. Los resultados pequeños de la revisión están en [resumen_entrega.json](../data/resumen_entrega.json); los GB de datos y las credenciales se gestionan por separado.
