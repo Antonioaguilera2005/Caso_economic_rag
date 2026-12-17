@@ -58,7 +58,7 @@ def combinar(base, ampliacion, destino, control_base, sha_ampliacion, complement
     for f in nuevas:
         conteos.update(r["tipo_registro"] for r in f["registros"])
     resumen = {"registros":sum(conteos.values()), "por_tipo":dict(conteos), "fuentes":len(fuentes_base)+len(nuevas)}
-    consolidacion = {"fecha":"2026-12-15", "sha256_instantanea_base":control_base["sha256_json"],
+    consolidacion = {"fecha":ampliacion.get("fecha","2026-12-15"), "sha256_instantanea_base":control_base["sha256_json"],
         "sha256_ampliacion":sha_ampliacion, "metodo":"Prefijo original copiado byte a byte; nuevas fuentes anexadas como objetos JSON; resumen recalculado.",
         "nota":"Los metadatos iniciales describen la migración base; esta sección identifica la versión consolidada. Las exclusiones del buscador se conservan en revision_calidad_documental.json."}
     agregado = b"".join(b",\n" + json.dumps(f, ensure_ascii=False, separators=(",", ":"), allow_nan=False).encode("utf-8") for f in nuevas)

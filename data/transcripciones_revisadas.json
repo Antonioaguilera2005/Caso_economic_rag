@@ -1,6 +1,6 @@
 {
   "esquema": "economic-rag-transcripciones-revisadas-v1",
-  "fecha_revision": "2026-12-15",
+  "fecha_revision": "2026-12-17",
   "metodo": "Lectura visual de páginas PDF renderizadas; transcripción de pasajes continuos concretos. Los saltos de línea y guiones tipográficos de fin de línea se normalizan. No se corrigen ni aprueban páginas completas por extensión.",
   "pasajes": [
     {
@@ -58,6 +58,66 @@
       "texto": "Adherents of the revisionist view have successfully shown that East Asia does not wholly conform to the neoclassical model. Industrial policy and interventions in financial markets are not easily reconciled within the neoclassical framework. Some policies in some economies are much more in accord with models of state-led development. Moreover, while the neoclassical model would explain growth with a standard set of relatively constant policies, the policy mixes used by East Asian economies were diverse and flexible. Revisionists argue that East Asian governments “led the market” in critical ways. In contrast to the neoclassical view, which acknowledges relatively fewer cases of market failure, revisionists contend that markets consistently fail to guide investment to industries that would generate the highest growth for the overall economy. In East Asia, the revisionists argue, governments remedied this by deliberately “getting the prices wrong”—altering the incentive structure—to boost industries that would not otherwise have thrived.",
       "sha256_pdf_revisado": "d29b62c4721f11da5b5b5093a89bc640fdb6f159376136c60b13fc9532557257",
       "sha256_transcripcion_revisada": "b5d1267de08c9ee1229971f36c54e39bcb7f06a38add8454675e2d2bdedc1d61"
+    },
+    {
+      "id": "WB_TRANSICION_2002_revision_1",
+      "fuente_id": "WB_TRANSICION_2002",
+      "pagina_pdf": 18,
+      "pagina_impresa": "xvi",
+      "seccion": "Two challenges in transition",
+      "limites": "Pasajes concretos cotejados con las páginas renderizadas. Interpretación del Banco Mundial de 2002; no se certifica el resto del PDF, sus tablas ni causalidad universal.",
+      "texto": "Two challenges had to be confronted:\nFirst, the imposition of market discipline on inherited enterprises so that they would face the incentive to restructure and, in so doing, become more productive and able to compete at the new prices. Failure to do so should lead to closure.\nSecond, encouragement of the creation of new enterprises willing and able to compete in the marketplace without seeking special favors from the state.",
+      "nota_transcripcion": "Se normalizan saltos, guiones de final de línea y viñetas. No se incluyen las llamadas a notas al pie.",
+      "sha256_pdf_revisado": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
+      "sha256_transcripcion_revisada": "62a524fe385d2917d374fa95519c0dcab9293b16ff53b37e9670f5fb0e44d9f7"
+    },
+    {
+      "id": "WB_TRANSICION_2002_revision_2",
+      "fuente_id": "WB_TRANSICION_2002",
+      "pagina_pdf": 68,
+      "pagina_impresa": "34",
+      "seccion": "Different transition paths and institutions",
+      "limites": "Pasajes concretos cotejados con las páginas renderizadas. Interpretación del Banco Mundial de 2002; no se certifica el resto del PDF, sus tablas ni causalidad universal.",
+      "texto": "Juxtaposing discipline and encouragement with protection and discouragement highlights two contrasting modes of adjustment. In reality, country outcomes span a range of intermediate possibilities depending on whether liberalization, hard budget constraints, and an enabling business environment were pursued—and in what order and how vigorously. Though it is not possible to categorize transition economies into a spectrum of different modes of adjustment, country examples can be used to exemplify alternative transition paths:",
+      "nota_transcripcion": "Se normalizan saltos, guiones de final de línea y viñetas. No se incluyen las llamadas a notas al pie.",
+      "sha256_pdf_revisado": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
+      "sha256_transcripcion_revisada": "fe4d7b112e97af8c6a3543db4ac2f1a039b61a8302aecd139b1235c122d85efa"
+    },
+    {
+      "id": "WB_TRANSICION_2002_revision_3",
+      "fuente_id": "WB_TRANSICION_2002",
+      "pagina_pdf": 68,
+      "pagina_impresa": "34",
+      "seccion": "Political economy of reform",
+      "limites": "Pasajes concretos cotejados con las páginas renderizadas. Interpretación del Banco Mundial de 2002; no se certifica el resto del PDF, sus tablas ni causalidad universal.",
+      "texto": "Why particular countries or groups of countries get on paths of either discipline and encouragement or protection and discouragement can be traced to economic and political conditions they faced at the onset of transition; the structure of political institutions that determined the relative power of winners and losers from reforms; and initial choices regarding the pace, comprehensiveness, and sequencing of reforms. Understanding the forces that shape the environment helps define the key challenge in the political economy of discipline and encouragement; fostering new coalitions of winners and losers is crucial for shifting the incentives of old enterprises and promoting the development of new enterprises and thus for improving the probabilities of reform.",
+      "nota_transcripcion": "Se normalizan saltos, guiones de final de línea y viñetas. No se incluyen las llamadas a notas al pie.",
+      "sha256_pdf_revisado": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
+      "sha256_transcripcion_revisada": "d3cb78b63d36381c3ec81fb74e2936cc28343f92cb8852cd253bf7472b9ff510"
+    },
+    {
+      "id": "WB_TRANSICION_2002_revision_4",
+      "fuente_id": "WB_TRANSICION_2002",
+      "pagina_pdf": 69,
+      "pagina_impresa": "35",
+      "seccion": "Box 4.1: China and the CIS — agriculture and new enterprises",
+      "limites": "Pasajes concretos cotejados con las páginas renderizadas. Interpretación del Banco Mundial de 2002; no se certifica el resto del PDF, sus tablas ni causalidad universal.",
+      "texto": "Since the onset of reforms in 1978, China has been in the midst of two historic transitions: first, from a rural agricultural society to an urban, industrial one and, second, from a command economy to a market-based one. The first transition was driven by reforms in agriculture, a sector that employed 71 percent of the labor force and started a virtuous circle, not only in agricultural development but also in rural industry. The substantial increase in agricultural productivity fed back into the economy in a number of ways.\nFirst, the increases in productivity freed surplus labor that had been hidden in the commune system to move into rural industry. Second, higher incomes from higher agricultural prices and production provided a market for goods and services produced by rural industry, with product quality upgraded as incomes rose over time.",
+      "nota_transcripcion": "Se normalizan saltos, guiones de final de línea y viñetas. No se incluyen las llamadas a notas al pie.",
+      "sha256_pdf_revisado": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
+      "sha256_transcripcion_revisada": "a6c48b2d6d4193221ebcc41a54e12be48ef1a5cb4eeff1cfa8586caebbded51a"
+    },
+    {
+      "id": "WB_TRANSICION_2002_revision_5",
+      "fuente_id": "WB_TRANSICION_2002",
+      "pagina_pdf": 69,
+      "pagina_impresa": "35",
+      "seccion": "Box 4.1: China — savings, banking and enterprise entry",
+      "limites": "Pasajes concretos cotejados con las páginas renderizadas. Interpretación del Banco Mundial de 2002; no se certifica el resto del PDF, sus tablas ni causalidad universal.",
+      "texto": "Third, the high savings rate—more than 30 percent of GDP—together with an implicit public guarantee of savings in the banking system, led Chinese households to hold deposits with the banking system. The ratio of M2 to GDP rose from 25 percent in 1978 to 89 percent in 1994. This allowed the banking system to channel net flows of 5 percent of GDP to borrowers. Some of the flows covered state enterprise losses and helped finance high-productivity investment in new and nonstate enterprises. Seigniorage accruing to the government in the 1990s allowed the budget deficit and substantial needs of loss-making enterprises to be financed through money creation with low inflation, leaving financial workouts and loan recovery to a later phase of reform.\nFourth, township and village enterprises developed rapidly and achieved high productivity growth and, despite unclear property rights, functioned as private enterprises in almost every way. In coastal areas growth depended less on high domestic savings, as the opening of markets was to lead to a massive inflow of foreign direct investment. The explosive growth of enterprises operating under the banner of townships or villages in rural areas was a source of internal competition, while sectoral liberalization in coastal areas was a source of external competition for state enterprises.",
+      "nota_transcripcion": "Se normalizan saltos, guiones de final de línea y viñetas. No se incluyen las llamadas a notas al pie.",
+      "sha256_pdf_revisado": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
+      "sha256_transcripcion_revisada": "a1b133c1b462434b466a44389582f57127a360ebc84fe59d47d0a3b33dd17517"
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Evaluación externa y web conectada directamente a la API
 
+> Registro histórico de la primera fase del 17 de diciembre. El [estado posterior y sus pendientes](25_recuperacion_por_aspectos_y_cobertura.md) conserva nuevas mejoras y otra evaluación.
+
 **17 de diciembre de 2026.** La revisión utiliza las 30 preguntas de `puntuar_externas_30.md`. El archivo también incluía respuestas de otro sistema: se conservaron aparte y no se incorporaron al índice ni al contexto de respuesta. Su orientación no se considera verdad de referencia automática.
 
 ## Resultado medido

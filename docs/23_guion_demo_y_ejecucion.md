@@ -1,6 +1,6 @@
 # Ejecución y guion de la demostración
 
-**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Cambios y evaluación actual](24_evaluacion_externa_y_web_directa.md).
+**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Cambios, evaluación y pendientes actuales](25_recuperacion_por_aspectos_y_cobertura.md).
 
 ## Arranque en este ordenador
 
@@ -37,7 +37,7 @@ Para trasladar la misma versión, conservar las rutas relativas de los siguiente
 | `data/databases/series_economicas.sqlite` | Observaciones, ausencias, fuentes y selecciones exactas; aproximadamente 4,1 GB. |
 | `data/indexes/busqueda_local.sqlite` | Textos, referencias y búsqueda léxica. |
 | `data/indexes/control_indice_semantico.json` | Identidad de la matriz y de sus entradas. |
-| `data/indexes/matriz_semantica_507d72ecdb978433.npy` | Matriz activa de esta instantánea. No hacen falta las matrices históricas. |
+| `data/indexes/matriz_semantica_21ddaa49479f3d14.npy` | Matriz activa de esta instantánea. No hacen falta las matrices históricas. |
 | `data/indexes/piloto_embeddings.sqlite` | Caché validada de embeddings, incluidas preguntas. |
 | `data/processed/plan_vectores_completos.json` | Correspondencia de vectores y procedencia. |
 | `data/processed/catalogo_datos_textual.json` | Fichas de indicadores candidatas. |
@@ -74,7 +74,7 @@ Con la instantánea completa:
 .\.venv\Scripts\python.exe scripts/auditar_preparacion_entrega.py
 ```
 
-Se esperan 243 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. El 17 de diciembre se comprobó también una pregunta nueva de deuda griega de 2011 mediante la web y API reales, con tabla, cita y exportación completa.
+Se esperan 262 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. El 17 de diciembre se comprobó también una pregunta nueva de deuda griega de 2011 mediante la web y API reales, con tabla, cita y exportación completa.
 
 Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la deuda pública de Grecia en 2010?», mostrar la tabla y desplegar **Fuente 1**. La caché debe coincidir con fecha, historial, código de preparación y prompts; no se promete coste cero otro día. Otra conversación nueva puede comprobar la abstención con «Según JST R6, ¿cuál es tloans de China en 2020?». Explicar que son pruebas conocidas, no preguntas del profesor. Si falta crédito, la interfaz muestra un aviso específico y no lo presenta como falta de evidencia económica.
 
@@ -87,7 +87,7 @@ Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la de
 | 1:30–2:20 | Embeddings: búsqueda semántica multilingüe y léxica, RRF, 600/80 tokens, metadatos y vecinos para contexto. Los vectores localizan textos y fichas; SQL recupera los números. |
 | 2:20–3:10 | Responsabilidad del único LLM: interpretar y redactar. El código valida dimensiones, ejecuta SQL, calcula con Decimal y comprueba citas y cifras. Puede haber una corrección acotada. |
 | 3:10–4:10 | Consulta conocida: enseñar país, periodo, unidad original, referencia y evidencia. Explicar por qué DM puede ser unidad de cuenta de una serie moderna sin afirmar que sea la moneda en circulación. |
-| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 243 pruebas y 30 preguntas revisadas de una evaluación independiente. Enseñar copia completa y exportación. |
+| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 262 pruebas y 30 preguntas revisadas de una evaluación independiente. Enseñar copia completa y exportación. |
 
 La fotografía de referencia orienta la presentación, pero sus modelos, cantidades de datos y tamaño de fragmento no son requisitos del enunciado. Deben explicarse las decisiones y resultados reales de este sistema.
 
@@ -103,4 +103,12 @@ La plantilla y las cinco preguntas todavía no se han aportado a esta fase. No s
 
 ## Cierre de la entrega
 
-La versión incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, documentación de decisiones, arquitectura y esta guía. Queda facilitar los datos fuera de Git si se necesita otro equipo y completar el registro oficial de las preguntas reales. La [evaluación actual](../data/resumen_externas30.json) y la [revisión íntegra de las 30 preguntas](evaluaciones/revision_externas30.md) distinguen resultados completos, carencias y honestidad. Los GB de datos y las credenciales se gestionan por separado.
+La versión incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, documentación de decisiones, arquitectura y esta guía. Queda facilitar los datos fuera de Git si se necesita otro equipo y completar el registro oficial de las preguntas reales. La [evaluación actual y sus pendientes](../data/resumen_mejora_general.json) y la [última revisión completa de las 30 preguntas](evaluaciones/revision_mejora_general_v5.md) distinguen resultados completos, carencias y honestidad. Los GB de datos y las credenciales se gestionan por separado.
+
+## Crédito pendiente y fuentes preparadas
+
+La última comprobación del proveedor devuelve `credit_balance_exhausted`. Se mantiene el índice íntegro disponible de 11.677 vectores; el JSON consolidado contiene además tres fuentes que esperan 298 embeddings (129.247 tokens; previsión de 0,01680211 USD, sin contar chat).
+
+Cuando el usuario confirme la recarga, conservar la instantánea disponible y cerrar el servidor durante la publicación. Reconstruir en orden `construir_busqueda_local.py`, `preparar_vectores_completos.py`, `generar_vectores_completos.py --ejecutar-api --presupuesto-usd 100`, `construir_indice_semantico.py` y `auditar_preparacion_entrega.py`. Ese presupuesto es un parámetro técnico de adquisición, no un control de la web. Comprobar el resultado de cada comando antes del siguiente. Si no se generan los vectores, conservar el índice anterior: no iniciar la aplicación con plan, matriz y SQLite de versiones diferentes.
+
+Repetir las 30 preguntas y las 12 nuevas bajo un nombre de pasada nuevo, con código y datos congelados. Conservar las primeras respuestas y las incidencias. No presentar esa evaluación como terminada ni como ciega: P03 y P04 ya motivaron dos de las nuevas fuentes. Hasta que se confirme la recarga no enviar pruebas nuevas de pago.

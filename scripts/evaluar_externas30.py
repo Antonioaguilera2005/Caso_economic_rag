@@ -44,15 +44,18 @@ def clasificar_error(error):
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--pasada",required=True)
     p.add_argument("--ejecutar-api",action="store_true");p.add_argument("--casos")
+    p.add_argument("--archivo-casos",type=Path,default=CASOS)
     args=p.parse_args(argv)
     if not args.pasada.replace("_","").isalnum():p.error("Nombre de pasada inválido.")
-    casos=json.loads(CASOS.read_text(encoding="utf-8"))["casos"]
+    archivo_casos=args.archivo_casos.resolve()
+    if not archivo_casos.is_relative_to((RAIZ/'data').resolve()):p.error('El conjunto de casos debe estar en data/.')
+    casos=json.loads(archivo_casos.read_text(encoding="utf-8"))["casos"]
     if args.casos:
         ids=set(args.casos.split(","));casos=[c for c in casos if c["id"] in ids]
         if len(casos)!=len(ids):p.error("Caso desconocido.")
     carpeta=CARPETA/args.pasada;carpeta.mkdir(parents=True,exist_ok=True)
-    codigo={**codigo_rag(),**{p:huella(RAIZ/p) for p in ("scripts/evaluar_externas30.py","scripts/seleccion_datos.py","scripts/series_derivadas.py","scripts/etiquetas_inflacion.py","scripts/errores_api.py","data/etiqueta_inflacion_revisada.json","data/alias_territorios.json")}}
-    control={"codigo":codigo,"sha256_casos":huella(CASOS),"casos":[c["id"] for c in casos],"fecha":"2026-12-17",
+    codigo={**codigo_rag(),**{p:huella(RAIZ/p) for p in ("scripts/evaluar_externas30.py","scripts/seleccion_datos.py","scripts/series_derivadas.py","scripts/etiquetas_inflacion.py","scripts/errores_api.py","scripts/catalogo_conceptos.py","scripts/recuperacion_aspectos.py","scripts/comparar_consultas.py","scripts/embeddings_piloto.py","scripts/vectores_completos.py","scripts/ampliar_fuentes_documentales.py","prompts/seleccionar_evidencias.txt","data/fuentes_seleccionadas.json","data/ampliacion_fuentes.json","data/etiqueta_inflacion_revisada.json","data/alias_territorios.json")}}
+    control={"codigo":codigo,"archivo_casos":archivo_casos.relative_to(RAIZ).as_posix(),"sha256_casos":huella(archivo_casos),"casos":[c["id"] for c in casos],"fecha":"2026-12-17",
              "contaminacion": "El adjunto no entra en las evidencias del modelo; solo se utiliza el texto de cada pregunta."}
     preparacion=carpeta/"preparacion.json"
     if preparacion.exists() and json.loads(preparacion.read_text(encoding="utf-8"))!=control:

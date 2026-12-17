@@ -6,7 +6,9 @@ from pydantic import BaseModel, ConfigDict, Field
 
 
 class Contrato(BaseModel):
-    model_config = ConfigDict(extra="forbid")
+    # La API estricta exige todas las propiedades en required, aunque Python
+    # permita un valor por defecto para leer respuestas históricas archivadas.
+    model_config = ConfigDict(extra="forbid", json_schema_extra=lambda s: s.update(required=list(s.get("properties", {}))))
 
 
 class Seleccion(Contrato):
@@ -26,11 +28,19 @@ class Interpretacion(Contrato):
     consultas: list[Seleccion] = Field(max_length=4)
     aclaracion: str
     motivo: str
+    busquedas_documentales: list[str] = Field(default_factory=list, max_length=4)
+    objetivos_respuesta: list[str] = Field(default_factory=list, max_length=6)
 
 
 class Cita(Contrato):
     evidencia_id: str
     cita_literal: str = Field(min_length=12, max_length=900)
+
+
+class SeleccionEvidencias(Contrato):
+    documento_ids: list[str] = Field(max_length=12)
+    aspectos_sin_respaldo: list[str] = Field(max_length=4)
+    busquedas_adicionales: list[str] = Field(max_length=2)
 
 
 class Afirmacion(Contrato):

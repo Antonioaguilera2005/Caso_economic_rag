@@ -15,7 +15,7 @@ from openai import APIConnectionError
 
 from scripts.comprobar_openai import Configuracion
 from scripts.contratos_rag import Redaccion, Interpretacion, Seleccion
-from scripts.llm_rag import Modelo, Registro
+from scripts.llm_rag import Modelo, Registro, SalidaTruncada,llamar_con_salida_completa
 from scripts.rag_economico import validar_redaccion, resolver_territorio, Rag, renderizar, resumir_serie, aclaracion_necesaria
 from scripts.consulta_series import ErrorConsulta, consultar_serie, calcular_cambio
 from scripts.csv_comun import CAMPOS
@@ -110,6 +110,15 @@ class EvidenciaTests(unittest.TestCase):
         plan=plan.model_copy(update={'ruta':'documental'})
         self.assertIsNone(aclaracion_necesaria('Historia del PIB de Alemania entre 1985 y 1995',[],plan,{}))
 
+    def test_geografia_ambigua_no_se_convierte_en_ausencia_de_datos(self):
+        p=Interpretacion(ruta='documental',consultas=[],aclaracion='',motivo='')
+        q=aclaracion_necesaria('¿Cómo evolucionó el desempleo en Europa Occidental en la década de 1970?',[],p,{})
+        self.assertIn('países',q)
+        self.assertIsNone(aclaracion_necesaria('Explica cualitativamente la evolución del desempleo en Europa Occidental',[],p,{}))
+        self.assertIsNone(aclaracion_necesaria('Compara la tasa de desempleo en Europa: ESP y FRA',[],p,{}))
+        q=aclaracion_necesaria('¿Cómo evolucionó el paro en Europa en 1980?',[],p,{})
+        self.assertIn('frecuencia',q)
+
     def test_abstencion_muestra_ausencia_documental_y_aclaracion_numerica(self):
         r=Redaccion(estado='sin_evidencia',afirmaciones=[],faltante='Falta documentación del país.',pregunta_aclaracion='')
         texto=renderizar(r,[],[],['Concreta la unidad.'])
@@ -154,6 +163,17 @@ class EvidenciaTests(unittest.TestCase):
         with patch('scripts.rag_economico.bloquear',side_effect=lambda _:nullcontext()):r=rag.preguntar('¿Qué pasó?')
         self.assertEqual(r['estado'],'parcial')
         self.assertIn('Falta la parte cuantitativa solicitada.',r['respuesta'])
+
+    def test_interpretacion_truncada_archivada_permite_reutilizar_su_ampliacion(self):
+        rag=Rag.__new__(Rag);rag.interpretar,rag.responder='interpretar','redactar';rag.modelo=Mock()
+        rag.modelo.ejecutar_api=True;rag.modelo.registro.resumen.return_value={}
+        rag.modelo.parametros.return_value={}
+        rag.modelo.registro.existente.side_effect=SalidaTruncada(Decimal('.001'))
+        rag.modelo.llamar.side_effect=[(Interpretacion(ruta='documental',consultas=[],aclaracion='',motivo=''),{}),(respuesta(),{})]
+        rag.preparar=Mock(return_value=({},[],self.e,{}))
+        with patch('scripts.rag_economico.bloquear',side_effect=lambda _:nullcontext()):r=rag.preguntar('¿Qué describe el documento?')
+        self.assertEqual(r['estado'],'respondida')
+        rag.modelo.registro.exigir.assert_not_called()
 
     def test_corrige_una_cita_invalida_con_el_mismo_modelo_y_la_revalida(self):
         rag, resultado = self.probar_correccion(True)
@@ -257,6 +277,28 @@ class ModeloTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             self.llamar()
         self.assertEqual(self.api.call_count, 1)
+
+    def test_solo_amplia_una_salida_confirmada_truncada_y_conserva_ambos_costes(self):
+        buena=self.api.return_value
+        truncada=SimpleNamespace(**vars(buena));truncada.status='incomplete';truncada.incomplete_details=SimpleNamespace(reason='max_output_tokens')
+        self.api.side_effect=[truncada,buena]
+        def enviar():return llamar_con_salida_completa(self.modelo,'redaccion','Instrucciones de prueba',{'pregunta':'prueba'},Redaccion,1000)
+        r,uso=enviar()
+        self.assertEqual(r.estado,'respondida');self.assertEqual(self.api.call_count,2)
+        self.assertEqual(self.api.call_args.kwargs['max_output_tokens'],2000)
+        self.assertTrue(uso['ampliacion_por_truncamiento_confirmado'])
+        self.assertEqual(self.registro.gasto(),Decimal('.002000'))
+        enviar();self.assertEqual(self.api.call_count,2)
+
+    def test_no_amplia_rechazo_por_contenido_ni_truncamiento_sin_causa_confirmada(self):
+        self.api.return_value.status='incomplete';self.api.return_value.incomplete_details=SimpleNamespace(reason='content_filter')
+        with self.assertRaises(RuntimeError):llamar_con_salida_completa(self.modelo,'redaccion','Prueba',{},Redaccion,1000)
+        self.assertEqual(self.api.call_count,1)
+
+    def test_dos_salidas_truncadas_terminan_sin_un_tercer_envio(self):
+        self.api.return_value.status='incomplete';self.api.return_value.incomplete_details=SimpleNamespace(reason='max_output_tokens')
+        with self.assertRaises(SalidaTruncada):llamar_con_salida_completa(self.modelo,'redaccion','Prueba',{},Redaccion,1000)
+        self.assertEqual(self.api.call_count,2)
 
     def test_sesion_no_reinicia_modelo_o_presupuesto(self):
         with self.assertRaisesRegex(ValueError, "otro modelo o presupuesto"):

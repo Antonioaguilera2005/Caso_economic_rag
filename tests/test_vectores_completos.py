@@ -11,7 +11,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from scripts.embeddings_piloto import Cache, Entrada, generar
-from scripts.vectores_completos import ejecutar, segundos, espera_limites, bloquear
+from scripts.vectores_completos import ejecutar, segundos, espera_limites, bloquear, comprobar_pendientes
 
 
 class GeneracionCompletaTests(unittest.TestCase):
@@ -76,6 +76,17 @@ class GeneracionCompletaTests(unittest.TestCase):
         r = generar([self.a], self.cache, "clave-ficticia", capturar_limites=True)
         self.assertEqual(r["limites_servidor"], {"x-ratelimit-remaining-tokens": "1000000"})
         self.assertNotIn("valor-ficticio-no-guardar", json.dumps(r))
+
+    def test_solicitud_incierta_solo_permite_un_trabajo_demostrablemente_disjunto(self):
+        self.cache.cx.execute("INSERT INTO solicitudes VALUES('antigua','lote-antiguo','ambigua',2,NULL,'0.2','')")
+        with self.assertRaisesRegex(RuntimeError,'sin confirmar'):
+            comprobar_pendientes(self.cache,[self.a],Decimal('.13'),Decimal('1'),Decimal(0))
+        self.cache.cx.execute('INSERT INTO solicitud_entradas VALUES(?,?)',('antigua',self.b.clave))
+        self.assertEqual(comprobar_pendientes(self.cache,[self.a],Decimal('.13'),Decimal('1'),Decimal(0)),[self.a])
+        with self.assertRaisesRegex(RuntimeError,'sin confirmar'):
+            comprobar_pendientes(self.cache,[self.b],Decimal('.13'),Decimal('1'),Decimal(0))
+        self.assertEqual(self.cache.cx.execute("SELECT estado,coste_estimado_usd FROM solicitudes WHERE id='antigua'").fetchone(),('ambigua','0.2'))
+        self.constructor.assert_not_called()
 
     def test_finalizado_no_absorbe_consultas_futuras_ni_regenera_vectores_borrados(self):
         r = self.ejecutar()

@@ -11,7 +11,7 @@ try:
     from .construir_csv_maestro import RAIZ, PROCESADOS, registro_fuente
     from .construir_json_maestro import guardar_json
     from .csv_comun import CAMPOS, EscritorParte
-    from .csv_documentos import exportar_html, exportar_txt
+    from .csv_documentos import exportar_html, exportar_txt, exportar_pdf
     from .descargar_fuentes import main as descargar, huella
     from .fragmentacion import agrupar, dividir, crear_fragmento, fila_revision, tokenizador
     from .json_corpus import serializar_registro, objeto_fragmento, restaurar_fragmento
@@ -19,7 +19,7 @@ except ImportError:
     from construir_csv_maestro import RAIZ, PROCESADOS, registro_fuente
     from construir_json_maestro import guardar_json
     from csv_comun import CAMPOS, EscritorParte
-    from csv_documentos import exportar_html, exportar_txt
+    from csv_documentos import exportar_html, exportar_txt, exportar_pdf
     from descargar_fuentes import main as descargar, huella
     from fragmentacion import agrupar, dividir, crear_fragmento, fila_revision, tokenizador
     from json_corpus import serializar_registro, objeto_fragmento, restaurar_fragmento
@@ -42,7 +42,7 @@ def registrar():
                      url_licencia=f["url"], cobertura_temporal="Documento histórico; comprobar cada pasaje.",
                      cobertura_geografica="Según el contenido original.",
                      ruta_local=f"data/raw/documentos/ampliacion/{fid}." + formato.lower(),
-                     observaciones="Ampliación documental del 2026-12-15; no sustituye series estadísticas.")
+                     observaciones=f"Ampliación documental, configuración del {config['fecha']}; no sustituye series estadísticas.")
         if fid in existentes:
             if any(existentes[fid][k] != nuevo[k] for k in ("url_descarga", "ruta_local", "formato")):
                 raise ValueError(f"El catálogo ya contiene otra definición de {fid}.")
@@ -72,6 +72,8 @@ def preparar():
         escritor = EscritorParte(archivo, fid)
         if f["formato"] == "TXT":
             exportar_txt(ruta, f, escritor)
+        elif f["formato"] == "PDF":
+            exportar_pdf(ruta, f, escritor)
         else:
             exportar_html(ruta, f, escritor)
         archivo.seek(0)
@@ -80,11 +82,23 @@ def preparar():
         revisiones, fragmentos = [], []
         def revision(fila, motivo):
             revisiones.append(fila_revision(fila, fuente, motivo))
-        for grupo in agrupar([fuente, *filas], {}, revision):
-            for a, b, tokens, solapados in dividir(grupo.texto, enc):
-                frag, refs = crear_fragmento(grupo, fuente, a, b, tokens, solapados, enc)
-                fragmentos.append(objeto_fragmento(frag, refs))
-        if not fragmentos:
+        solo_revision = seleccion.get('solo_transcripciones_revisadas', False)
+        if solo_revision:
+            try:
+                from .transcripciones_revisadas import entradas as revisadas
+            except ImportError:
+                from transcripciones_revisadas import entradas as revisadas
+            admitidas = [e for e in revisadas() if e['referencia']['fuente_id'] == fid]
+            if not admitidas:
+                raise ValueError(f'No hay transcripciones visuales verificadas para {fid}.')
+            for fila in filas:
+                revision(fila, 'Extracción automática excluida; solo pasajes de transcripciones_revisadas.json.')
+        else:
+            for grupo in agrupar([fuente, *filas], {}, revision):
+                for a, b, tokens, solapados in dividir(grupo.texto, enc):
+                    frag, refs = crear_fragmento(grupo, fuente, a, b, tokens, solapados, enc)
+                    fragmentos.append(objeto_fragmento(frag, refs))
+        if not fragmentos and not solo_revision:
             raise ValueError(f"No se extrajo contenido documental: {fid}")
         fuentes.append({"contexto": {"fuente_id": fid, "catalogo": f, "adquisicion": estado},
                         "registros": [json.loads(serializar_registro(r)) for r in [fuente, *filas]],
@@ -138,10 +152,11 @@ def huella_texto(texto):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--descargar", action="store_true")
+    p.add_argument("--max-mib", type=int, default=25)
     args = p.parse_args(argv)
     config = registrar()
     if args.descargar:
-        descargar(["--fecha", config["fecha"], "--max-mib", "10", "--ids", *[f["fuente_id"] for f in config["fuentes"]]])
+        descargar(["--fecha", config["fecha"], "--max-mib", str(args.max_mib), "--ids", *[f["fuente_id"] for f in config["fuentes"]]])
     preparar()
 
 

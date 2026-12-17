@@ -51,6 +51,7 @@ class Cache:
                         "sha_texto TEXT NOT NULL, tokens INTEGER NOT NULL, vector BLOB NOT NULL, sha_vector TEXT NOT NULL)")
         self.cx.execute("CREATE TABLE IF NOT EXISTS solicitudes(id TEXT PRIMARY KEY, lote TEXT NOT NULL, estado TEXT NOT NULL, "
                         "tokens_previstos INTEGER NOT NULL, tokens_uso_reportado INTEGER, coste_estimado_usd TEXT, request_id TEXT)")
+        self.cx.execute("CREATE TABLE IF NOT EXISTS solicitud_entradas(solicitud_id TEXT NOT NULL,clave TEXT NOT NULL,PRIMARY KEY(solicitud_id,clave))")
         self.cx.commit()
 
     def close(self):
@@ -107,6 +108,7 @@ def generar(entradas, cache, clave, precio=Decimal("0.13"), limite_usd=Decimal("
     sid = uuid.uuid4().hex
     cache.cx.execute("INSERT INTO solicitudes(id,lote,estado,tokens_previstos,coste_estimado_usd) VALUES (?,?,'iniciada',?,?)",
                      (sid, lote, plan["tokens_pendientes"], plan["coste_estimado_usd"]))
+    cache.cx.executemany("INSERT INTO solicitud_entradas VALUES(?,?)",[(sid,e.clave) for e in pendientes])
     cache.cx.commit()
     limites = {}
     try:

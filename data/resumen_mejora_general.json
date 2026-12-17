@@ -1,0 +1,214 @@
+{
+  "fecha": "2026-12-17",
+  "estado": "mejoras_locales_verificadas_evaluacion_final_pendiente_de_credito",
+  "ultimo_diagnostico_api": "credit_balance_exhausted",
+  "no_reintentar_hasta_confirmacion_del_usuario": true,
+  "pruebas_codigo_superadas": 262,
+  "indice_activo": {
+    "estado": "completo",
+    "version": "1",
+    "sha256_plan": "21ddaa49479f3d14088cf5a980913381d83f3033570624bfdf53e724276eca4d",
+    "entradas": 11677,
+    "documentos": 10587,
+    "modelo": "text-embedding-3-large",
+    "dimensiones": 3072,
+    "dtype": "float64",
+    "ruta_matriz": "data/indexes/matriz_semantica_21ddaa49479f3d14.npy",
+    "precio_usd_por_millon": "0.13",
+    "fecha_tarifa": "2026-12-14",
+    "url_tarifa": "https://developers.openai.com/api/docs/models/text-embedding-3-large",
+    "sha256_matriz": "0a9c745c27f479714a8fd7348de2be16e4807a3879386c2c6282596f93c8a491",
+    "bytes_matriz": 286974080,
+    "sha256_indice_lexico": "91cad623edfd14b0a542a64a10b039b3c29b197fa3bb065ae84563e58d0e76da",
+    "huellas_entradas": {
+      "fragmentos_documentales.csv": "ff7f83fe88a06b8cd69797cc0a7149c704a3a44c58ef1cd2a7e4bae0a47feb80",
+      "fragmentos_procedencia.csv": "52c6788814febee6ba811ff4fba7c7289109103e56e1f309cf871188c9a9e701",
+      "catalogo_datos_textual.json": "af1faadf1cd22e7fa4b88f63554aada19cf2e25ab0645f0e1cc2360da723515c",
+      "metadatos_enriquecidos.json": "3db90d729be5bfbd71f1ad6325833cf530f3ba44778fd9ae183e372d3f4b4250",
+      "glosario_busqueda.json": "319e99a7b30da591d1ca4dee91e3ab12d72ca1828c61eb51673704bb7a84de1e",
+      "ampliacion_documental.json": "da86063e95d2d3343203d5c827b955e3d348fe4181e433e1c340229c7806fddf",
+      "revision_calidad_documental.json": "99f30897fafead7f196b97d6011f414297513c4cb05890e86f21c1c3f44279b7",
+      "transcripciones_revisadas.json": "b133926e2895e1169ae384d31595238e3e167fe66d111454aee640ec749ba9ad"
+    },
+    "metodo": "coseno sobre vectores normalizados; variantes de una ficha agrupadas por máximo",
+    "api_utilizada_por_constructor": false
+  },
+  "json_consolidado": {
+    "resultado": "correcto",
+    "ruta": "corpus_activo.json",
+    "sha256": "5c93c4f720120d33c1e1ce31b549f7e58ded2a7b0c268607f500365246dcae91",
+    "bytes": 5793354582,
+    "resumen": {
+      "registros": 15207030,
+      "por_tipo": {
+        "fuente": 89,
+        "metadato": 859909,
+        "serie": 586791,
+        "observacion": 12562840,
+        "ausencia": 716844,
+        "fila_excel_original": 138383,
+        "categoria": 5436,
+        "texto": 13828,
+        "tabla_documental": 229,
+        "enlace": 3955,
+        "figura": 1371,
+        "vista_auxiliar": 317355
+      },
+      "fuentes": 89
+    },
+    "consolidacion": {
+      "fecha": "2026-12-17",
+      "sha256_instantanea_base": "4fc0ba4c6cdf45f02695315bd113d49c0856f3ce315e0417e57689ce71395b61",
+      "sha256_ampliacion": "da86063e95d2d3343203d5c827b955e3d348fe4181e433e1c340229c7806fddf",
+      "metodo": "Prefijo original copiado byte a byte; nuevas fuentes anexadas como objetos JSON; resumen recalculado.",
+      "nota": "Los metadatos iniciales describen la migración base; esta sección identifica la versión consolidada. Las exclusiones del buscador se conservan en revision_calidad_documental.json."
+    },
+    "bytes_originales_preservados": 5784074596,
+    "sha256_prefijo_original": "cbbb535f5b70dc16ea2d7bd597c8b52de108bcffa43bd12f802afe1e55da49c4",
+    "observaciones_originales_sin_reinterpretar": true,
+    "complementos_incluidos": true,
+    "transcripciones_revisadas": 10,
+    "etiquetas_geograficas": 217,
+    "api_utilizada": false,
+    "sha256_etiquetas_geograficas": "de40ae05bafa017db7c4cc2eae1614994e5a15eb7e0dc57b78af60795f3c4bf2",
+    "sha256_metadatos_complementarios": "3db90d729be5bfbd71f1ad6325833cf530f3ba44778fd9ae183e372d3f4b4250"
+  },
+  "unidad_vacia_pendiente": 0,
+  "evaluacion_completa_historica": {
+    "pasada": "general_final_v5",
+    "preguntas": 30,
+    "controles_literales_validos": 30,
+    "revision_semantica": "data/revision_mejora_general.json",
+    "puntuacion": {
+      "anterior": {
+        "correccion": {
+          "puntos": 46,
+          "maximo": 46,
+          "casos_evaluables": 23
+        },
+        "fidelidad": {
+          "puntos": 46,
+          "maximo": 46,
+          "casos_evaluables": 23
+        },
+        "completitud": {
+          "puntos": 44,
+          "maximo": 60,
+          "casos_evaluables": 30
+        },
+        "honestidad": {
+          "puntos": 59,
+          "maximo": 60,
+          "casos_evaluables": 30
+        }
+      },
+      "v5": {
+        "correccion": {
+          "puntos": 48,
+          "maximo": 48,
+          "casos_evaluables": 24
+        },
+        "fidelidad": {
+          "puntos": 48,
+          "maximo": 48,
+          "casos_evaluables": 24
+        },
+        "completitud": {
+          "puntos": 51,
+          "maximo": 60,
+          "casos_evaluables": 30
+        },
+        "honestidad": {
+          "puntos": 60,
+          "maximo": 60,
+          "casos_evaluables": 30
+        }
+      }
+    }
+  },
+  "regresion_actual_sin_consumo": {
+    "completados": 26,
+    "todos_controles_literales_validos": true,
+    "redacciones_distintas_de_v5": [
+      "X085"
+    ],
+    "sin_cache_completa": [
+      "X011",
+      "X043",
+      "X048",
+      "X061"
+    ],
+    "consumo_nuevo_usd": "0"
+  },
+  "preguntas_nuevas": {
+    "fijadas": 12,
+    "completadas": 4,
+    "respondidas": 2,
+    "parciales": 2,
+    "primera_rechazada_por_credito": "P05",
+    "no_ejecutadas": [
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P11",
+      "P12"
+    ],
+    "nota": "P03 y P04 ya motivaron nuevas fuentes; la repetición futura no será ciega."
+  },
+  "fuentes_preparadas_no_indexadas": {
+    "motivo": "OpenAI credit_balance_exhausted; se mantiene un índice completo de los textos con vectores disponibles.",
+    "fuentes_pendientes": [
+      "BCE_DESEMPLEO_2014",
+      "MOF_JAPON_POLITICAS_1945_1971",
+      "WB_TRANSICION_2002"
+    ],
+    "vectores_pendientes": 298,
+    "plan_ampliado_sha256": "0b85a8461463ad3574cab7dc85a2e8bb0c90963923b3024693fa21deb8e07bb2",
+    "nota": "El JSON consolidado conserva también las fuentes nuevas preparadas. Este índice excluye sus pasajes hasta generar y validar sus embeddings."
+  },
+  "embeddings_pendientes": {
+    "vectores": 298,
+    "tokens": 129247,
+    "prevision_usd": "0.01680211",
+    "generados": false
+  },
+  "consumo_chat_de_esta_fase": {
+    "confirmado_segun_registro_usd": "4.07325076",
+    "reserva_sin_confirmacion_usd": "0",
+    "estados": {
+      "completada": 280,
+      "incompleta_o_rechazo": 1,
+      "rechazada": 2
+    },
+    "alcance": "Sesiones externas30_general_*: pilotos, fallos conservados y evaluaciones. No incluye embeddings ni la fase anterior. No es factura ni saldo."
+  },
+  "embeddings_corpus_ya_generados_en_esta_fase": {
+    "vectores": 242,
+    "tokens": 95621,
+    "coste_uso_reportado_usd": "0.01243073",
+    "nota": "No incluye embeddings de preguntas; los 298 pendientes no se cuentan como generados."
+  },
+  "interfaz_sin_consumo": {
+    "fecha": "2026-12-17",
+    "controles_financieros_visibles": 0,
+    "api_directa_por_defecto": true,
+    "fixture_http": "Respuesta real archivada, transporte del chat simulado para las pruebas visuales",
+    "consumo_nuevo_usd": "0",
+    "copia_integra": true,
+    "citas_desplegables": true,
+    "aviso_saldo_correcto": true,
+    "desbordamiento_movil": false,
+    "errores_javascript": []
+  },
+  "limites": [
+    "Revisión interna de preguntas conocidas, sin evaluador independiente.",
+    "No se califica como terminada la evaluación de la versión actual.",
+    "Las comprobaciones de citas son literales; la puntuación requiere lectura semántica.",
+    "Se conserva la regresión X085 en vez de reemplazar su respuesta por un arreglo posterior.",
+    "Las preguntas P03 y P04 ya se utilizaron para seleccionar fuentes nuevas: una repetición posterior será una prueba conocida.",
+    "La evaluación posterior de 30+12 y la nueva prueba web/API siguen pendientes.",
+    "Se conserva un índice coherente, sin vectores cero ni simulación de respuestas nuevas."
+  ]
+}

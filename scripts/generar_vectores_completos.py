@@ -10,9 +10,11 @@ from openai import APIStatusError, APIConnectionError
 try:
     from .vectores_completos import (cargar_plan, bloquear, comprobar_pendientes, ejecutar, RUTA_CACHE,
                                     cargar_configuracion, Cache, PROCESADOS)
+    from .errores_api import diagnosticar
 except ImportError:
     from vectores_completos import (cargar_plan, bloquear, comprobar_pendientes, ejecutar, RUTA_CACHE,
                                    cargar_configuracion, Cache, PROCESADOS)
+    from errores_api import diagnosticar
 
 
 def main(argv=None):
@@ -42,7 +44,8 @@ def main(argv=None):
             print(json.dumps(estado, ensure_ascii=False, indent=2))
             return 0
     except APIStatusError as error:
-        print(f"OpenAI devolvió HTTP {error.status_code}; se conservan los lotes completados. No se repite una solicitud con resultado incierto.")
+        print(json.dumps(diagnosticar(error), ensure_ascii=False))
+        print("Se conservan los lotes completados. No se repite una solicitud con resultado incierto.")
     except APIConnectionError:
         print("La solicitud no pudo confirmarse. Se detiene para revisar el uso antes de repetir cargos.")
     except (ValueError, RuntimeError, InvalidOperation) as error:

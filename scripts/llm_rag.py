@@ -19,6 +19,21 @@ except ImportError:
 RUTA = RAIZ / "data/indexes/chat_rag.sqlite"
 
 
+class SalidaTruncada(RuntimeError):
+    def __init__(self,coste):
+        super().__init__('OpenAI confirmó que la salida se cortó por el límite de tokens; su consumo está registrado.')
+        self.coste=coste
+
+
+def llamar_con_salida_completa(modelo,fase,instrucciones,entrada,contrato,max_salida):
+    """Una ampliación solo ante truncamiento confirmado; nunca ante conexión incierta."""
+    try:return modelo.llamar(fase,instrucciones,entrada,contrato,max_salida)
+    except SalidaTruncada as error:
+        respuesta,uso=modelo.llamar(fase,instrucciones,entrada,contrato,max_salida*2)
+        return respuesta,{**uso,'ampliacion_por_truncamiento_confirmado':True,
+            'limites_salida_intentos':[max_salida,max_salida*2],'coste_truncado_registrado_usd':str(error.coste)}
+
+
 def canonico(objeto):
     return json.dumps(objeto, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False)
 
@@ -63,6 +78,8 @@ class Registro:
             return None
         if fila[0] == "completada":
             return json.loads(fila[1]), json.loads(fila[2])
+        if fila[0]=='truncada' and fila[3] is not None:
+            raise SalidaTruncada(Decimal(fila[3]))
         if fila[0] in {"rechazada","sin_envio"} and fila[3] is not None and Decimal(fila[3]) == 0:
             return None  # Un rechazo confirmado sin consumo permite un nuevo envío explícito.
         raise RuntimeError("Existe una solicitud anterior no reutilizable. Revisar su estado y consumo antes de repetirla.")
@@ -152,6 +169,12 @@ class Modelo:
         uso = {"input_tokens": entrada_tokens, "output_tokens": salida_tokens, "coste_calculado_usd": str(coste),
                "modelo_resuelto": r.model, "fase": fase, "reintentos_preconexion": reintentos_preconexion}
         if r.status != "completed" or not r.output_text:
+            detalle=getattr(r,'incomplete_details',None)
+            motivo=detalle.get('reason') if isinstance(detalle,dict) else getattr(detalle,'reason',None)
+            uso.update(estado_respuesta=r.status,motivo_incompleto=motivo)
+            if r.status=='incomplete' and motivo=='max_output_tokens':
+                self.registro.finalizar(clave,'truncada',coste,uso=uso,request_id=r.id)
+                raise SalidaTruncada(coste)
             self.registro.finalizar(clave, "incompleta_o_rechazo", coste, uso=uso, request_id=r.id)
             raise RuntimeError("El modelo no completó la salida estructurada; se ha registrado su consumo.")
         try:

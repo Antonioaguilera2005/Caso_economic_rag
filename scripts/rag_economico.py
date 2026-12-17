@@ -13,27 +13,33 @@ try:
     from .busqueda_semantica import Buscador, entrada_pregunta, vector_pregunta
     from .consulta_series import consultar_serie, calcular_cambio, ordinal, ErrorConsulta
     from .texto_series import firma_comparabilidad
-    from .contratos_rag import Interpretacion, Redaccion, Afirmacion, Cita
+    from .contratos_rag import Interpretacion, Redaccion, Afirmacion, Cita, SeleccionEvidencias
     from .contexto_rag import empaquetar, indice_vecinos, medir_tokens, TOKENS_ENTRADA, BYTES_ENTRADA
     from .embeddings_piloto import Cache
-    from .llm_rag import canonico, digest
+    from .llm_rag import canonico, digest,llamar_con_salida_completa,SalidaTruncada
     from .vectores_completos import bloquear, RUTA_CACHE, RAIZ, PROCESADOS
     from .seleccion_datos import opciones_territorio, paises_pedidos, etiquetas_ficha, cobertura_para_plan,filtrar_fichas
     from .etiquetas_inflacion import normalizar_ficha
     from .series_derivadas import ficha_pib_mpd,consultar_pib_mpd,crecimiento_medio,ID_PIB
+    from .recuperacion_aspectos import consultas_validas,intercalar_aspectos,fuentes_por_tema,paquete_seleccion,validar_seleccion
+    from .catalogo_conceptos import candidatas_conceptuales,evolucion_por_habitante
+    from .comparar_consultas import comparar as comparar_territorios
 except ImportError:
     from base_series import conectar_lectura
     from busqueda_semantica import Buscador, entrada_pregunta, vector_pregunta
     from consulta_series import consultar_serie, calcular_cambio, ordinal, ErrorConsulta
     from texto_series import firma_comparabilidad
-    from contratos_rag import Interpretacion, Redaccion, Afirmacion, Cita
+    from contratos_rag import Interpretacion, Redaccion, Afirmacion, Cita, SeleccionEvidencias
     from contexto_rag import empaquetar, indice_vecinos, medir_tokens, TOKENS_ENTRADA, BYTES_ENTRADA
     from embeddings_piloto import Cache
-    from llm_rag import canonico, digest
+    from llm_rag import canonico, digest,llamar_con_salida_completa,SalidaTruncada
     from vectores_completos import bloquear, RUTA_CACHE, RAIZ, PROCESADOS
     from seleccion_datos import opciones_territorio, paises_pedidos, etiquetas_ficha, cobertura_para_plan,filtrar_fichas
     from etiquetas_inflacion import normalizar_ficha
     from series_derivadas import ficha_pib_mpd,consultar_pib_mpd,crecimiento_medio,ID_PIB
+    from recuperacion_aspectos import consultas_validas,intercalar_aspectos,fuentes_por_tema,paquete_seleccion,validar_seleccion
+    from catalogo_conceptos import candidatas_conceptuales,evolucion_por_habitante
+    from comparar_consultas import comparar as comparar_territorios
 
 ABSTENCION = "No dispongo de evidencia suficiente para responder"
 PATRON_NUMERO = r"(?<!\w)[+\-−]?\d+(?:[.,]\d+)*(?:[eE][+\-]?\d+)?(?!\w)"
@@ -219,6 +225,13 @@ def contexto_intencion(pregunta, historial):
 
 def aclaracion_necesaria(pregunta, historial, plan, candidatas):
     texto = normalizar(contexto_intencion(pregunta, historial))
+    if (re.search(r'\b(paro|desempleo|unemployment)\b',texto) and re.search(r'evoluc|tasa|porcent|cuanto|cual fue',texto)
+            and re.search(r'\beuropa(?: occidental)?\b',texto) and not re.search(r'union europea|zona (?:del )?euro|cualitativ|sin cifras',texto)
+            and not paises_pedidos(contexto_intencion(pregunta,historial))):
+        un_anio=len(set(re.findall(r'\b(?:19|20)\d{2}\b',texto)))==1 and 'decada' not in texto
+        temporal=' Para describir la evolución, concreta también el intervalo o la frecuencia dentro de ese año.' if un_anio else ''
+        if plan.ruta=='aclaracion' and plan.aclaracion:return plan.aclaracion+temporal
+        return '¿Qué países incluyes en Europa o Europa Occidental? ¿Quieres un agregado publicado o comparar países, y con qué definición o fuente de desempleo?'+temporal
     anios = [int(a) for a in re.findall(r'\b(?:19|20)\d{2}\b', texto)]
     aviso = (" El intervalo incluye la reunificación alemana: antes de calcular hay que comprobar si el ámbito territorial y la serie son comparables."
              if 'alemania' in texto and re.search(r'\b(pib|gdp)\b', texto)
@@ -242,6 +255,9 @@ def aclaracion_necesaria(pregunta, historial, plan, candidatas):
         return None
     if "maddison" in texto and re.search(r"habitante|capita", texto):
         return None  # Fuente explícita con su definición de PIB real por habitante.
+    pib_seleccionado=[f for f in seleccionadas if es_medida_pib(f)] if seleccionadas else []
+    if evolucion_por_habitante(texto) and pib_seleccionado and all(f['fuente_id']=='MPD_2023' and f['indicador_codigo']=='gdppc' for f in pib_seleccionado):
+        return None  # Convención histórica declarada en el resultado, no definición oculta.
     if any((f := candidatas.get(s.ficha_id)) and f["fuente_id"] == "WB_WDI"
            and f["indicador_codigo"].lower() in texto for s in plan.consultas):
         return None  # El código WDI explícito identifica una medida concreta.
@@ -392,11 +408,13 @@ class Rag:
             self.fichas[derivada['ficha_id']] = derivada
         self.interpretar = (RAIZ / "prompts/interpretar.txt").read_text(encoding="utf-8")
         self.responder = (RAIZ / "prompts/responder.txt").read_text(encoding="utf-8")
+        self.seleccionar = (RAIZ / 'prompts/seleccionar_evidencias.txt').read_text(encoding='utf-8')
+        self.temas_fuentes=json.loads((RAIZ/'data/fuentes_seleccionadas.json').read_text(encoding='utf-8'))
 
     def close(self):
         self.motor.close()
 
-    def recuperar(self, pregunta):
+    def recuperar(self, pregunta, tipos=("datos", "documental")):
         control = self.motor.control
         e = entrada_pregunta(pregunta, control["modelo"], control["dimensiones"])
         with closing(Cache(RUTA_CACHE, solo_lectura=True)) as cache:
@@ -421,14 +439,21 @@ class Rag:
         # Cada tipo obtiene su propia ventana de candidatos; los miles de fichas de
         # datos no desplazan documentos fuera de la ventana léxica, ni al contrario.
         rankings = {tipo: self.motor.clasificar(pregunta, vector, tipo=tipo)
-                    for tipo in ("datos", "documental")}
+                    for tipo in tipos}
         fuentes = fuentes_explicitas(pregunta,self.motor.documentos)
         preferidos = []
         for fuente in fuentes:
             ranking = self.motor.clasificar(pregunta,vector,tipo="documental",fuente=fuente)
             preferidos.extend(ranking["semantica"][:2])
             preferidos.extend(ranking["hibrida"][:2])
-        rankings["documental"]["preferidos_fuente_explicita"] = preferidos
+        if 'documental' in rankings:
+            rankings["documental"]["preferidos_fuente_explicita"] = preferidos
+            tematicas=fuentes_por_tema(pregunta,getattr(self,'temas_fuentes',[]))
+            prioridad=[]
+            for fid in tematicas:
+                prioridad.extend([r for r in rankings['documental']['semantica'] if any(v['fuente_id']==fid for v in self.motor.documentos[r['documento_id']]['referencias'])][:2])
+            rankings['documental']['prioridad_tematica']=prioridad
+            uso['fuentes_priorizadas_por_etiquetas']=tematicas
         uso["fuentes_explicitas"] = fuentes
         return rankings, uso
 
@@ -437,7 +462,10 @@ class Rag:
         rankings, uso = self.recuperar(busqueda)
         seleccion = candidatos_diversos(rankings.get("datos", rankings), self.motor.documentos, "datos", 160)
         candidatas, breves = {}, []
-        elegidas = [self.fichas[self.motor.documentos[r['documento_id']]['referencias'][0]['ficha_id']] for r in seleccion]
+        recuperadas = [self.fichas[self.motor.documentos[r['documento_id']]['referencias'][0]['ficha_id']] for r in seleccion]
+        conceptuales=candidatas_conceptuales(busqueda,self.fichas.values())
+        vistas=set()
+        elegidas=[f for f in [*conceptuales,*recuperadas] if not(f['ficha_id'] in vistas or vistas.add(f['ficha_id']))]
         pedidos = paises_pedidos(busqueda)
         elegidas = filtrar_fichas(elegidas,pedidos,busqueda)
         texto = normalizar(busqueda)
@@ -471,6 +499,52 @@ class Rag:
         evidencias, auditoria = empaquetar(documentos, self.motor.documentos, getattr(self, "vecinos_documentales", {}))
         uso["contexto"] = auditoria
         return candidatas, breves, evidencias, uso
+
+    def ampliar_documentos(self,pregunta,plan,documentos,uso):
+        consultas=consultas_validas(pregunta,plan.busquedas_documentales)
+        if not consultas or plan.ruta not in {'documental','mixta'}:return documentos
+        originales=[{'documento_id':r['documento_id']} for r in uso.get('contexto',{}).get('seleccion',[])]
+        grupos=[];auditoria=[]
+        def recuperar_aspecto(consulta):
+            rankings,consumo=self.recuperar(consulta,tipos=('documental',))
+            candidatos=candidatos_diversos(rankings['documental'],self.motor.documentos,'documental',24)
+            prioridad=rankings['documental'].get('prioridad_tematica',[])
+            vistos=set()
+            candidatos=[r for r in [*prioridad,*candidatos] if not(r['documento_id'] in vistos or vistos.add(r['documento_id']))]
+            grupos.append(candidatos)
+            auditoria.append({'consulta':consulta,'candidatos':[r['documento_id'] for r in candidatos[:8]],'uso_embedding':consumo,
+                'advertencia':'La consulta interpreta la intención; no acredita hechos ni se incluye como evidencia.'})
+        for consulta in consultas:recuperar_aspecto(consulta)
+        selecciones=[];candidatos=intercalar_aspectos(originales,grupos)
+        for ronda in range(2):
+            paquete,mapa=paquete_seleccion(candidatos,self.motor.documentos)
+            entrada={'pregunta':pregunta,'objetivos_respuesta':plan.objetivos_respuesta,'aspectos_interpretados':plan.busquedas_documentales,'ultima_seleccion':ronda==1,'pasajes':paquete}
+            seleccion,consumo=llamar_con_salida_completa(self.modelo,'interpretacion_evidencias',self.seleccionar,entrada,SeleccionEvidencias,1600)
+            ids=seleccion.documento_ids
+            descartados=[i for i in ids if i not in mapa]
+            validos=list(dict.fromkeys(i for i in ids if i in mapa))
+            duplicados=len(ids)-len(descartados)-len(validos)
+            respaldo=bool(ids and not validos)
+            if respaldo:validos=[p['documento_id'] for p in paquete[:12]]
+            # Nunca repara un hash por semejanza: solo acepta referencias exactas
+            # al paquete presente. Duplicados y referencias desconocidas se auditan.
+            verificados=validar_seleccion(validos,paquete)
+            elegidos=[{'documento_id':mapa[r['documento_id']]} for r in verificados]
+            selecciones.append({'ronda':ronda+1,'documentos_evaluados':len(paquete),'tokens_pasajes':medir_tokens(paquete),
+                'alias_elegidos':validos,'alias_a_documentos':mapa,
+                'documentos_elegidos':[r['documento_id'] for r in elegidos],
+                'referencias_descartadas':descartados,'duplicados_descartados':duplicados,'seleccion_por_recuperacion_de_respaldo':respaldo,
+                'aspectos_sin_respaldo':seleccion.aspectos_sin_respaldo,'uso':consumo})
+            nuevas=consultas_validas(pregunta,[q for q in seleccion.busquedas_adicionales if q not in consultas])[:2]
+            if ronda==1 or not nuevas:
+                candidatos=elegidos;break
+            for consulta in nuevas:recuperar_aspecto(consulta)
+            consultas.extend(nuevas)
+            candidatos=intercalar_aspectos(elegidos,grupos)
+        evidencias,contexto=empaquetar(candidatos,self.motor.documentos,self.vecinos_documentales)
+        uso['recuperacion_por_aspectos']=auditoria;uso['seleccion_pertinencia']=selecciones
+        uso['contexto_inicial']=uso.get('contexto',{});uso['contexto']=contexto
+        return evidencias
 
     def ejecutar_consulta(self, seleccion, candidatas):
         if seleccion.ficha_id not in candidatas:
@@ -524,9 +598,11 @@ class Rag:
             entrada_plan = {"pregunta": pregunta, "historial": historial, "fecha_actual": date.today().isoformat(), "candidatas": breves}
             params = self.modelo.parametros("interpretacion", self.interpretar, entrada_plan, Interpretacion, 1600)
             # Reservar margen para redactar antes de pagar por la interpretación.
-            if self.modelo.ejecutar_api and not self.modelo.registro.existente("chat:" + digest(params)):
-                self.modelo.registro.exigir(self.modelo.reserva(params) + Decimal("0.12"))
-            plan, uso_plan = self.modelo.llamar("interpretacion", self.interpretar, entrada_plan, Interpretacion, 1600)
+            if self.modelo.ejecutar_api:
+                try:previa=self.modelo.registro.existente("chat:" + digest(params))
+                except SalidaTruncada:previa=True  # El helper comprueba la ampliación; no vuelve a pagar el intento inicial.
+                if not previa:self.modelo.registro.exigir(self.modelo.reserva(params) + Decimal("0.12"))
+            plan, uso_plan = llamar_con_salida_completa(self.modelo,"interpretacion", self.interpretar, entrada_plan, Interpretacion, 1600)
             plan_propuesto = plan.model_dump()
             aclaracion = aclaracion_necesaria(pregunta, historial, plan, candidatas)
             aclaracion_parcial = None
@@ -537,7 +613,8 @@ class Rag:
                         "motivo":"Se conserva la parte histórica documentada; la parte numérica necesita concretar su definición."})
                 else:
                     plan = plan.model_copy(update={"ruta": "aclaracion", "consultas": [], "aclaracion": aclaracion,
-                        "motivo": "La aplicación no permite elegir una definición de PIB ausente de la pregunta."})
+                        "motivo": "Hace falta concretar la definición estadística o el ámbito solicitado."})
+            documentos=self.ampliar_documentos(pregunta,plan,documentos,uso_embedding)
             consultas, errores, ausencia_numerica = [], [], False
             if aclaracion_parcial:
                 errores.append('Para la parte cuantitativa: '+aclaracion_parcial)
@@ -561,6 +638,9 @@ class Rag:
                     evidencias = [{**e, "evidencia_id": f"E{len(documentos)+i+1:02d}"} for i, e in enumerate(notas)] + documentos
             for q in consultas:
                 r = q["resultado"]
+                if evolucion_por_habitante(contexto_intencion(pregunta,historial)) and r['serie']['fuente_id']=='MPD_2023' and r['serie']['indicador_codigo']=='gdppc':
+                    nota='Convención explícita para la evolución histórica: PIB real por habitante de Maddison en dólares internacionales de 2011. No es PIB nominal en dólares corrientes; se usa el intervalo efectivamente disponible y no se extrapola.'
+                    r['advertencias'].append(nota);r['texto_evidencia']+='\n'+nota+'\n'
                 complemento = r["serie"].get("metadatos_complementarios", {})
                 restriccion = restriccion_cambio_solicitada(pregunta, complemento)
                 if restriccion:
@@ -581,6 +661,11 @@ class Rag:
                     errores.append(q["error_cambio"])
                 if any(x["estado_resultado"] != "disponible" for x in r["resultados"]):
                     errores.append("La selección contiene periodos sin una observación utilizable; no equivale a cero.")
+            comparacion=comparar_territorios(consultas)
+            if comparacion:
+                ids={q['evidencia_id'] for q in consultas}
+                referencias=[ref for e in evidencias if e['evidencia_id'] in ids for ref in e['referencias']]
+                evidencias.append({'evidencia_id':f'E{len(evidencias)+1:02d}','tipo':'calculo_sql','texto':canonico(comparacion),'referencias':referencias})
             errores = list(dict.fromkeys(errores))
             uso_respuesta, uso_correccion, incidencias_resueltas = None, None, []
             if plan.ruta == "sin_evidencia" or (plan.ruta == "numerica" and not consultas and ausencia_numerica):
@@ -592,6 +677,8 @@ class Rag:
                 redaccion = Redaccion(estado="sin_evidencia", afirmaciones=[], faltante="", pregunta_aclaracion="")
             else:
                 entrada = {"pregunta": pregunta, "historial": historial, "ruta": plan.ruta,
+                           "objetivos_respuesta":plan.objetivos_respuesta,
+                           "carencias_documentales_propuestas":uso_embedding.get('seleccion_pertinencia',[{}])[-1].get('aspectos_sin_respaldo',[]) if uso_embedding.get('seleccion_pertinencia') else [],
                            "evidencias": evidencias, "limites_detectados": errores}
                 if medir_tokens(entrada) > TOKENS_ENTRADA or len(canonico(entrada).encode()) > BYTES_ENTRADA:
                     raise ValueError("La evidencia excede el contexto verificable; concreta el periodo o las series.")
@@ -601,7 +688,7 @@ class Rag:
                         "Responde condicionalmente cuando solo tengas la definición. Identifica los números como 'código 0' o 'categoría 2'; "
                         "estos códigos deben aparecer en la cita de esa definición. No atribuyas al país y año un estado observado sin consulta SQL, "
                         "ni repitas un año de la pregunta como hecho documentado si no está respaldado por la cita. Cantidades y porcentajes siguen requiriendo SQL.")
-                redaccion, uso_respuesta = self.modelo.llamar("redaccion", instrucciones_redaccion, entrada, Redaccion, 2200)
+                redaccion, uso_respuesta = llamar_con_salida_completa(self.modelo,"redaccion", instrucciones_redaccion, entrada, Redaccion, 4800)
                 try:
                     validar_redaccion(redaccion, evidencias, plan.ruta in {"numerica", "mixta"})
                 except ValueError as error:
@@ -614,7 +701,7 @@ class Rag:
                         "o citar el campo positivo magnitud_cambio o magnitud_variacion_relativa_pct junto con sentido_cambio. "
                         "No redondees ni inventes una magnitud. Añade citas existentes o elimina el detalle no respaldado.")
                     try:
-                        corregida, uso_correccion = self.modelo.llamar("correccion_citas", instruccion, correccion, Redaccion, 2200)
+                        corregida, uso_correccion = llamar_con_salida_completa(self.modelo,"correccion_citas", instruccion, correccion, Redaccion, 4800)
                         validar_redaccion(corregida, evidencias, plan.ruta in {"numerica", "mixta"})
                         redaccion = corregida
                         incidencias_resueltas.append({"tipo": "redaccion", "error_detectado": error_inicial, "correccion_validada": True})

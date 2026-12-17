@@ -910,5 +910,137 @@
     "content_type": "text/plain; charset=utf-8",
     "last_modified": "Sat, 07 Nov 2026 09:12:53 GMT",
     "etag": ""
+  },
+  "WB_CHINA_REFORMAS_2018": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "ruta_local": "data/raw/documentos/ampliacion/WB_CHINA_REFORMAS_2018.html",
+    "bytes": 78188,
+    "sha256": "755dfbe438ab52ce03b9f8322fe74473962239ee07ace31fcd1203b81abafff7",
+    "url_resuelta": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "url_temporal_omitida": false,
+    "content_type": "text/html;charset=utf-8",
+    "last_modified": "Fri, 11 Dec 2026 11:19:46 GMT",
+    "etag": ""
+  },
+  "IMF_NIGERIA_EXTERIOR_2001": {
+    "estado": "error_descarga",
+    "fecha_intento": "2026-12-17",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "IMF_NIGERIA_LECCIONES_2008": {
+    "estado": "error_descarga",
+    "fecha_intento": "2026-12-17",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "BOJ_TRANSICION_CRECIMIENTO_2011": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.boj.or.jp/en/about/press/koen_2011/ko110506a.htm",
+    "ruta_local": "data/raw/documentos/ampliacion/BOJ_TRANSICION_CRECIMIENTO_2011.html",
+    "bytes": 51218,
+    "sha256": "3f155f8fda604f4698f93f41e97ce2abe6193ca9f8e6ae0f6fd8fa90a6aa4a9b",
+    "url_resuelta": "https://www.boj.or.jp/en/about/press/koen_2011/ko110506a.htm",
+    "url_temporal_omitida": false,
+    "content_type": "text/html;charset=UTF-8",
+    "last_modified": "",
+    "etag": "\"248827\""
+  },
+  "BUNDESBANK_INFLACION_1923": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.bundesbank.de/de/aufgaben/themen/inflation-lehren-aus-der-geschichte-614516",
+    "ruta_local": "data/raw/documentos/ampliacion/BUNDESBANK_INFLACION_1923.html",
+    "bytes": 340932,
+    "sha256": "1818ae189579af1a1c1beb10f5e428d88ff8a19313eb733e782a8872f3bd1948",
+    "url_resuelta": "https://www.bundesbank.de/de/aufgaben/themen/inflation-lehren-aus-der-geschichte-614516",
+    "url_temporal_omitida": false,
+    "content_type": "text/html;charset=UTF-8",
+    "last_modified": "",
+    "etag": ""
+  },
+  "UE_HISTORIA_1950_1959": {
+    "estado": "error_descarga",
+    "fecha_intento": "2026-12-17",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "UE_HISTORIA_1980_1989": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es",
+    "ruta_local": "data/raw/documentos/ampliacion/UE_HISTORIA_1980_1989.html",
+    "bytes": 98226,
+    "sha256": "f92a693a1487db85b30483616af0cd9dab4dc8afbb074aef015ec6d56542e2bf",
+    "url_resuelta": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es",
+    "url_temporal_omitida": false,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "",
+    "etag": ""
+  },
+  "UE_HISTORIA_1945_1959_EN": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+    "ruta_local": "data/raw/documentos/ampliacion/UE_HISTORIA_1945_1959_EN.html",
+    "bytes": 99508,
+    "sha256": "7971f46bba8f921fb72fc629612d34e64de0e11d7d0b28cba622c3e001aad8a9",
+    "url_resuelta": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+    "url_temporal_omitida": false,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "",
+    "etag": ""
+  },
+  "WB_NIGERIA_AJUSTE_HISTORICO": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://documents1.worldbank.org/curated/en/959091468775569769/pdf/multi0page.pdf",
+    "ruta_local": "data/raw/documentos/ampliacion/WB_NIGERIA_AJUSTE_HISTORICO.pdf",
+    "bytes": 6927451,
+    "sha256": "b07ae24b6f162c02460b206ccbc92c66c6424fd6b57c1dfae8bfb0827270926c",
+    "url_resuelta": "https://documents1.worldbank.org/curated/en/959091468775569769/pdf/multi0page.pdf",
+    "url_temporal_omitida": false,
+    "content_type": "application/pdf;charset=utf-8",
+    "last_modified": "Wed, 16 Dec 2026 13:16:17 GMT",
+    "etag": ""
+  },
+  "WB_TRANSICION_2002": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://documents1.worldbank.org/curated/en/319481468770972868/pdf/multi0page.pdf",
+    "ruta_local": "data/raw/documentos/ampliacion/WB_TRANSICION_2002.pdf",
+    "bytes": 10722026,
+    "sha256": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
+    "url_resuelta": "https://documents1.worldbank.org/curated/en/319481468770972868/pdf/multi0page.pdf",
+    "url_temporal_omitida": false,
+    "content_type": "application/pdf;charset=utf-8",
+    "last_modified": "Fri, 11 Dec 2026 01:22:30 GMT",
+    "etag": ""
+  },
+  "MOF_JAPON_POLITICAS_1945_1971": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.mof.go.jp/english/pri/publication/policy_1945-1971/Full_edition1945-1971.pdf",
+    "ruta_local": "data/raw/documentos/ampliacion/MOF_JAPON_POLITICAS_1945_1971.pdf",
+    "bytes": 906018,
+    "sha256": "e97ff5abaf0e79459100c14656adbace6741c35cd8a4405c521c0413ed6d311f",
+    "url_resuelta": "https://www.mof.go.jp/english/pri/publication/policy_1945-1971/Full_edition1945-1971.pdf",
+    "url_temporal_omitida": false,
+    "content_type": "application/pdf",
+    "last_modified": "Tue, 12 Apr 2022 01:00:05 GMT",
+    "etag": "\"dd322-5dc6a94d22f40\""
+  },
+  "BCE_DESEMPLEO_2014": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.ecb.europa.eu/press/key/date/2014/html/sp140822.en.html",
+    "ruta_local": "data/raw/documentos/ampliacion/BCE_DESEMPLEO_2014.html",
+    "bytes": 135254,
+    "sha256": "8f05e4c0da41b81a0736fa54061aaafa203376d4f8ddf6645771008458b7cdfd",
+    "url_resuelta": "https://www.ecb.europa.eu/press/key/date/2014/html/sp140822.en.html",
+    "url_temporal_omitida": false,
+    "content_type": "text/html; charset=UTF-8",
+    "last_modified": "",
+    "etag": "\"myra-b38fc084\""
   }
 }

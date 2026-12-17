@@ -1479,7 +1479,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/FRH_ORO_1971.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "FRH_VOLCKER_1981",
@@ -1500,7 +1500,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/FRH_VOLCKER_1981.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "ARCHIVES_MARSHALL",
@@ -1520,7 +1520,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/ARCHIVES_MARSHALL.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas.",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas.",
     "selector_html": {
       "id": "block-system-main"
     }
@@ -1545,7 +1545,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/IMF_ASIA_1998_HTML.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "BCE_OMT_2012",
@@ -1566,7 +1566,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/BCE_OMT_2012.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "BCE_INFORME_2022_ES",
@@ -1588,7 +1588,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/BCE_INFORME_2022_ES.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "BDE_HISTORIA",
@@ -1610,7 +1610,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/BDE_HISTORIA.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "WTO_CHINA_2001_ES",
@@ -1633,7 +1633,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/WTO_CHINA_2001_ES.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   },
   {
     "fuente_id": "NBER_ORO_3488_HTML",
@@ -1654,7 +1654,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/NBER_ORO_3488_HTML.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas.",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas.",
     "selector_html": {
       "clase": "page-header__intro-inner"
     }
@@ -1677,7 +1677,7 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/NBER_ORO_6060_HTML.html",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas.",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas.",
     "selector_html": {
       "clase": "page-header__intro-inner"
     }
@@ -1703,6 +1703,289 @@
     "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
     "cobertura_geografica": "Según el contenido original.",
     "ruta_local": "data/raw/documentos/ampliacion/KEYNES_PAZ_1919_TXT.txt",
-    "observaciones": "Ampliación documental del 2026-12-15; no sustituye series estadísticas."
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "WB_CHINA_REFORMAS_2018",
+    "titulo": "Reflections on forty years of China’s reforms",
+    "institucion": "Banco Mundial; Bert Hofman",
+    "idioma": "en",
+    "temas": [
+      "China",
+      "reformas",
+      "1978",
+      "transición",
+      "instituciones"
+    ],
+    "nota_fuente": "Análisis de un autor del Banco Mundial publicado en 2018; las previsiones de ese texto no son hechos posteriores.",
+    "url_origen": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "url_descarga": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/WB_CHINA_REFORMAS_2018.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas.",
+    "selector_html": {
+      "clase": "field--name-field-html-area"
+    }
+  },
+  {
+    "fuente_id": "IMF_NIGERIA_EXTERIOR_2001",
+    "titulo": "The Size and Sustainability of Nigerian Current Account Deficits — WP/01/87",
+    "institucion": "Fondo Monetario Internacional",
+    "idioma": "en",
+    "formato": "PDF",
+    "temas": [
+      "Nigeria",
+      "petróleo",
+      "1986",
+      "sector exterior",
+      "ajuste estructural"
+    ],
+    "url_origen": "https://www.imf.org/external/pubs/ft/wp/2001/wp0187.pdf",
+    "url_descarga": "https://www.imf.org/external/pubs/ft/wp/2001/wp0187.pdf",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://www.imf.org/external/pubs/ft/wp/2001/wp0187.pdf",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_NIGERIA_EXTERIOR_2001.pdf",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "IMF_NIGERIA_LECCIONES_2008",
+    "titulo": "Nigeria’s Shot at Redemption — Finance & Development, December 2008",
+    "institucion": "Fondo Monetario Internacional; Ngozi Okonjo-Iweala",
+    "idioma": "en",
+    "formato": "PDF",
+    "temas": [
+      "Nigeria",
+      "petróleo",
+      "instituciones",
+      "reformas"
+    ],
+    "nota_fuente": "Relato y análisis de una exministra de Finanzas; atribuir las interpretaciones a su autora.",
+    "url_origen": "https://www.imf.org/external/pubs/ft/fandd/2008/12/pdf/okonjo.pdf",
+    "url_descarga": "https://www.imf.org/external/pubs/ft/fandd/2008/12/pdf/okonjo.pdf",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://www.imf.org/external/pubs/ft/fandd/2008/12/pdf/okonjo.pdf",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_NIGERIA_LECCIONES_2008.pdf",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "BOJ_TRANSICION_CRECIMIENTO_2011",
+    "titulo": "The Transition from High Growth to Stable Growth: Japan’s Experience and Implications for Emerging Economies",
+    "institucion": "Banco de Japón; Masaaki Shirakawa",
+    "idioma": "en",
+    "temas": [
+      "Japón",
+      "posguerra",
+      "crecimiento",
+      "instituciones",
+      "convergencia"
+    ],
+    "nota_fuente": "Discurso del gobernador de 2011; distinguir interpretación institucional de observaciones estadísticas.",
+    "url_origen": "https://www.boj.or.jp/en/about/press/koen_2011/ko110506a.htm",
+    "url_descarga": "https://www.boj.or.jp/en/about/press/koen_2011/ko110506a.htm",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://www.boj.or.jp/en/about/press/koen_2011/ko110506a.htm",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/BOJ_TRANSICION_CRECIMIENTO_2011.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "BUNDESBANK_INFLACION_1923",
+    "titulo": "Inflation – Lehren aus der Geschichte",
+    "institucion": "Deutsche Bundesbank",
+    "idioma": "de",
+    "temas": [
+      "Alemania",
+      "Primera Guerra Mundial",
+      "hiperinflación",
+      "1923"
+    ],
+    "url_origen": "https://www.bundesbank.de/de/aufgaben/themen/inflation-lehren-aus-der-geschichte-614516",
+    "url_descarga": "https://www.bundesbank.de/de/aufgaben/themen/inflation-lehren-aus-der-geschichte-614516",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://www.bundesbank.de/de/aufgaben/themen/inflation-lehren-aus-der-geschichte-614516",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/BUNDESBANK_INFLACION_1923.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "UE_HISTORIA_1950_1959",
+    "titulo": "Historia de la Unión Europea 1950–1959",
+    "institucion": "Unión Europea",
+    "idioma": "es",
+    "temas": [
+      "CEE",
+      "Tratado de Roma",
+      "integración europea"
+    ],
+    "url_origen": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es",
+    "url_descarga": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_es",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/UE_HISTORIA_1950_1959.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "UE_HISTORIA_1980_1989",
+    "titulo": "Historia de la Unión Europea 1980–1989",
+    "institucion": "Unión Europea",
+    "idioma": "es",
+    "temas": [
+      "Acta Única",
+      "mercado único",
+      "integración europea"
+    ],
+    "url_origen": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es",
+    "url_descarga": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_es",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/UE_HISTORIA_1980_1989.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "UE_HISTORIA_1945_1959_EN",
+    "titulo": "History of the European Union 1945–1959",
+    "institucion": "Unión Europea",
+    "idioma": "en",
+    "temas": [
+      "CEE",
+      "Tratado de Roma",
+      "integración europea"
+    ],
+    "url_origen": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+    "url_descarga": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/UE_HISTORIA_1945_1959_EN.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "WB_NIGERIA_AJUSTE_HISTORICO",
+    "titulo": "Nigeria — Structural adjustment program: policies, implementation, and impact",
+    "institucion": "Banco Mundial",
+    "idioma": "en",
+    "formato": "PDF",
+    "temas": [
+      "Nigeria",
+      "petróleo",
+      "1986",
+      "ajuste estructural",
+      "comercio exterior"
+    ],
+    "nota_fuente": "Evaluación institucional retrospectiva del ajuste; atribuir las interpretaciones a la fuente y distinguir cifras del documento de las series seleccionadas.",
+    "url_origen": "https://documents1.worldbank.org/curated/en/959091468775569769/pdf/multi0page.pdf",
+    "url_descarga": "https://documents1.worldbank.org/curated/en/959091468775569769/pdf/multi0page.pdf",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://documents1.worldbank.org/curated/en/959091468775569769/pdf/multi0page.pdf",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/WB_NIGERIA_AJUSTE_HISTORICO.pdf",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "WB_TRANSICION_2002",
+    "titulo": "Transition — The First Ten Years: Analysis and Lessons for Eastern Europe and the Former Soviet Union",
+    "institucion": "Banco Mundial",
+    "idioma": "en",
+    "formato": "PDF",
+    "temas": [
+      "Europa Oriental",
+      "Unión Soviética",
+      "transición",
+      "reformas",
+      "privatización",
+      "instituciones"
+    ],
+    "nota_fuente": "Estudio comparativo institucional de 2002; no supone que todos los países siguieran el mismo ritmo ni que sus interpretaciones sean consenso universal. PDF escaneado: se excluye su extracción automática. Solo cinco pasajes de tres páginas se incorporan mediante transcripción visual revisada; no se incorpora todo el libro al buscador.",
+    "url_origen": "https://documents1.worldbank.org/curated/en/319481468770972868/pdf/multi0page.pdf",
+    "url_descarga": "https://documents1.worldbank.org/curated/en/319481468770972868/pdf/multi0page.pdf",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://documents1.worldbank.org/curated/en/319481468770972868/pdf/multi0page.pdf",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/WB_TRANSICION_2002.pdf",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas.",
+    "solo_transcripciones_revisadas": true
+  },
+  {
+    "fuente_id": "MOF_JAPON_POLITICAS_1945_1971",
+    "titulo": "Fiscal and Monetary Policies of Japan in Reconstruction and High-Growth — 1945 to 1971",
+    "institucion": "Ministerio de Finanzas de Japón, Office of Historical Studies",
+    "idioma": "en",
+    "formato": "PDF",
+    "temas": [
+      "Japón",
+      "posguerra",
+      "ahorro",
+      "inversión",
+      "instituciones",
+      "reconstrucción",
+      "política monetaria",
+      "política fiscal"
+    ],
+    "nota_fuente": "Historia institucional publicada en abril de 2010. Las cifras de las tablas requieren extracción y validación estructurada antes de usarse como observaciones.",
+    "url_origen": "https://www.mof.go.jp/english/pri/publication/policy_1945-1971/Full_edition1945-1971.pdf",
+    "url_descarga": "https://www.mof.go.jp/english/pri/publication/policy_1945-1971/Full_edition1945-1971.pdf",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://www.mof.go.jp/english/pri/publication/policy_1945-1971/Full_edition1945-1971.pdf",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/MOF_JAPON_POLITICAS_1945_1971.pdf",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
+  },
+  {
+    "fuente_id": "BCE_DESEMPLEO_2014",
+    "titulo": "Unemployment in the euro area — Jackson Hole, 22 August 2014",
+    "institucion": "Banco Central Europeo; Mario Draghi",
+    "idioma": "en",
+    "temas": [
+      "desempleo",
+      "crisis de deuda",
+      "zona euro",
+      "España",
+      "2014"
+    ],
+    "nota_fuente": "Discurso y análisis institucional de 2014; distinguir mecanismos propuestos, datos descriptivos y efectos causales identificados.",
+    "url_origen": "https://www.ecb.europa.eu/press/key/date/2014/html/sp140822.en.html",
+    "url_descarga": "https://www.ecb.europa.eu/press/key/date/2014/html/sp140822.en.html",
+    "formato": "HTML",
+    "tipo": "documental",
+    "licencia": "Consultar condiciones del editor; conservar autoría y procedencia.",
+    "url_licencia": "https://www.ecb.europa.eu/press/key/date/2014/html/sp140822.en.html",
+    "cobertura_temporal": "Documento histórico; comprobar cada pasaje.",
+    "cobertura_geografica": "Según el contenido original.",
+    "ruta_local": "data/raw/documentos/ampliacion/BCE_DESEMPLEO_2014.html",
+    "observaciones": "Ampliación documental, configuración del 2026-12-17; no sustituye series estadísticas."
   }
 ]

@@ -145,9 +145,15 @@ def uso_trabajo(cache, trabajo, precio):
 
 
 def comprobar_pendientes(cache, entradas, precio, limite, gastado):
-    if cache.cx.execute("SELECT 1 FROM solicitudes WHERE estado IN ('iniciada','ambigua','respuesta_invalida') LIMIT 1").fetchone():
-        raise RuntimeError("Hay una solicitud sin confirmar en la caché. Se detiene para evitar repetir cargos; revisar su uso antes de reanudar.")
     pendientes = [e for e in entradas if cache.obtener(e) is None]
+    claves={e.clave for e in pendientes}
+    tiene_miembros=cache.cx.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='solicitud_entradas'").fetchone()
+    for (sid,) in cache.cx.execute("SELECT id FROM solicitudes WHERE estado IN ('iniciada','ambigua','respuesta_invalida')"):
+        miembros={r[0] for r in cache.cx.execute('SELECT clave FROM solicitud_entradas WHERE solicitud_id=?',(sid,))} if tiene_miembros else set()
+        # Un envío incierto bloquea sus entradas, no otro trabajo disjunto. Si
+        # desconocemos su alcance histórico, seguimos bloqueando por prudencia.
+        if claves and (not miembros or claves & miembros):
+            raise RuntimeError("Hay una solicitud sin confirmar que podría contener estas entradas. Revisar su uso antes de reanudar.")
     coste = Decimal(sum(len(e.tokens) for e in pendientes)) * precio / 1000000
     if gastado + coste > limite:
         raise ValueError("El gasto acumulado y las entradas pendientes superan el presupuesto global.")
