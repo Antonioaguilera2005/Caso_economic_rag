@@ -1,8 +1,11 @@
 """La interfaz comparte el motor y sus límites; estas pruebas no llaman al proveedor."""
 
 import json
+import copy
+import tempfile
 import threading
 import unittest
+from pathlib import Path
 from decimal import Decimal
 from http.client import HTTPConnection
 from http.server import HTTPServer
@@ -13,6 +16,15 @@ from scripts.comprobar_openai import Configuracion
 
 
 class WebTests(unittest.TestCase):
+    def setUp(self):
+        carpeta = tempfile.TemporaryDirectory()
+        self.addCleanup(carpeta.cleanup)
+        self.raiz = Path(carpeta.name)
+        (self.raiz/'control_indice_semantico.json').write_text('{}',encoding='utf-8')
+        parche = patch('scripts.servidor_web.PROCESADOS', self.raiz)
+        parche.start()
+        self.addCleanup(parche.stop)
+
     def test_api_directa_sin_casilla_ni_presupuesto_de_usuario(self):
         app = Aplicacion()
         sid=app.crear({})["id"]
@@ -67,9 +79,87 @@ class WebTests(unittest.TestCase):
             r = c.getresponse(); self.assertEqual(r.status, 403);r.read()
             c.request("GET", "/.env");r=c.getresponse();self.assertEqual(r.status, 404);r.read()
             c.request("GET", "/api/config");r=c.getresponse();self.assertEqual(r.status, 200);self.assertEqual(json.loads(r.read())["conexion"],"api_directa")
+            c.request('GET', '/api/conversaciones');r=c.getresponse();self.assertEqual(r.status,200);self.assertIn('conversaciones',json.loads(r.read()))
+            c.request('GET', '/api/conversacion?sesion=../../.env');r=c.getresponse();self.assertEqual(r.status,400);r.read()
             c.close()
         finally:
             servidor.shutdown();servidor.server_close();hilo.join(timeout=5)
+
+    def ejemplo(self):
+        return {'pregunta':'Pregunta inicial','estado':'parcial','respuesta':'Texto histórico con la limitación al final.',
+            'redaccion':{'estado':'parcial','afirmaciones':[{'texto':'La fuente documenta una desaceleración.',
+                'citas':[{'evidencia_id':'E01','cita_literal':'The economy experienced a slowdown.'}]}],
+                'faltante':'Falta evidencia específica de las causas.','pregunta_aclaracion':''},
+            'evidencias':[{'evidencia_id':'E01','tipo':'documental','texto':'The economy experienced a slowdown.',
+                'referencias':[{'fuente_id':'ejemplo','titulo':'Fuente de prueba','url_origen':'https://example.org','ubicacion':'página 1'}]}],
+            'consultas':[],'limites':[],'presupuesto':{'coste_o_reserva_usd':'0'}}
+
+    def responder_sin_api(self, app, sid, identificador='a', pregunta='Pregunta inicial'):
+        with patch('scripts.servidor_web.Registro') as registro, patch('scripts.servidor_web.Rag') as rag, patch('scripts.servidor_web.cargar_configuracion',return_value=Configuracion('ficticia')):
+            registro.return_value.modelo='gpt-6.2-sol'
+            registro.return_value.resumen.return_value={'coste_o_reserva_usd':'0'}
+            resultado=copy.deepcopy(self.ejemplo());resultado['pregunta']=pregunta
+            rag.return_value.preguntar.return_value=resultado
+            r=app.preguntar({'sesion':sid,'solicitud':identificador,'pregunta':pregunta})
+            return r,rag.return_value.preguntar.call_args
+
+    def test_historial_persistente_y_reenvio_confirmado_no_vuelve_a_llamar_modelo(self):
+        app=Aplicacion();sid=app.crear({})['id']
+        primero,_=self.responder_sin_api(app,sid)
+        nueva=Aplicacion()
+        self.assertEqual(nueva.listar()['conversaciones'][0]['id'],sid)
+        self.assertEqual(nueva.detalle(sid)['turnos'][0]['respuesta'],primero['respuesta'])
+        with patch('scripts.servidor_web.Rag') as rag:
+            self.assertEqual(nueva.preguntar({'sesion':sid,'solicitud':'a','pregunta':'Pregunta inicial'}),primero)
+            rag.assert_not_called()
+        _,llamada=self.responder_sin_api(nueva,sid,'b','¿Y después?')
+        self.assertIn('Falta evidencia específica',llamada.args[1][0]['respuesta'])
+        self.assertTrue(llamada.args[1][0]['respuesta'].startswith('La respuesta es parcial.'))
+
+    def test_pendiente_sobrevive_reinicio_y_no_se_reenvia(self):
+        app=Aplicacion();sid=app.crear({})['id']
+        app.obtener(sid)['solicitudes']['p']={'pregunta':'Sin confirmar','estado':'iniciada'};app.persistir(sid)
+        nueva=Aplicacion()
+        self.assertEqual(nueva.detalle(sid)['pendientes'],['Sin confirmar'])
+        with self.assertRaisesRegex(ValueError,'no se confirmó'):
+            nueva.preguntar({'sesion':sid,'solicitud':'p','pregunta':'Sin confirmar'})
+
+    def test_recupera_respuesta_guardada_antes_de_actualizar_el_diario(self):
+        app=Aplicacion();sid=app.crear({})['id'];self.responder_sin_api(app,sid)
+        app.obtener(sid)['solicitudes']['a']={'pregunta':'Pregunta inicial','estado':'iniciada'};app.persistir(sid)
+        nueva=Aplicacion()
+        self.assertEqual(nueva.detalle(sid)['pendientes'],[])
+        with patch('scripts.servidor_web.Rag') as rag:
+            r=nueva.preguntar({'sesion':sid,'solicitud':'a','pregunta':'Pregunta inicial'})
+            self.assertEqual(r['estado'],'parcial');rag.assert_not_called()
+
+    def test_registros_antiguos_se_presentan_con_limite_delante_sin_reescribirlos(self):
+        sid='a'*32;carpeta=self.raiz/'conversaciones'/('web_'+sid);carpeta.mkdir(parents=True)
+        original=json.dumps(self.ejemplo(),ensure_ascii=False).encode();(carpeta/'001.json').write_bytes(original)
+        (carpeta/'003.json').write_bytes(original)
+        app=Aplicacion();turno=app.detalle(sid)['turnos'][0]
+        self.assertLess(turno['respuesta'].index('Falta evidencia'),turno['respuesta'].index('La fuente documenta'))
+        self.assertEqual((carpeta/'001.json').read_bytes(),original)
+        self.responder_sin_api(app,sid,'nuevo')
+        self.assertTrue((carpeta/'004.json').exists())
+        self.assertEqual((carpeta/'003.json').read_bytes(),original)
+
+    def test_historial_ilegible_no_se_sobrescribe_ni_se_continua_en_silencio(self):
+        sid='b'*32;carpeta=self.raiz/'conversaciones'/('web_'+sid);carpeta.mkdir(parents=True)
+        original=b'{incompleto';(carpeta/'001.json').write_bytes(original)
+        app=Aplicacion();self.assertTrue(app.listar()['conversaciones'][0]['error_historial'])
+        with self.assertRaisesRegex(ValueError,'historial'):app.detalle(sid)
+        self.assertEqual((carpeta/'001.json').read_bytes(),original)
+
+    def test_chat_antiguo_con_presupuesto_continua_sin_reactivar_el_limite(self):
+        sid='c'*32;carpeta=self.raiz/'conversaciones'/('web_'+sid);carpeta.mkdir(parents=True)
+        d=self.ejemplo();d['presupuesto'].update(presupuesto_usd='0.50',sesion='web_'+sid)
+        original=json.dumps(d).encode();(carpeta/'001.json').write_bytes(original)
+        app=Aplicacion()
+        self.assertEqual(app.obtener(sid)['registro_api'],'web_'+sid+'_continuacion')
+        self.responder_sin_api(app,sid,'b','Otra pregunta')
+        self.assertEqual((carpeta/'001.json').read_bytes(),original)
+        nuevo=Aplicacion();self.assertEqual(nuevo.obtener(sid)['registro_api'],app.obtener(sid)['registro_api'])
 
 
 if __name__ == "__main__":

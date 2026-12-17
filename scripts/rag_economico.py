@@ -367,12 +367,13 @@ def renderizar(redaccion, evidencias, consultas, limites=None):
     elif redaccion.estado == "aclaracion":
         lineas.append(redaccion.pregunta_aclaracion)
     else:
+        if redaccion.estado == "parcial":
+            lineas.append("La respuesta es parcial. " + redaccion.faltante.strip())
+            lineas.append("Con ese límite, las fuentes respaldan lo siguiente:")
         for a in redaccion.afirmaciones:
             ids = list(dict.fromkeys(c.evidencia_id for c in a.citas))
             usados.extend(ids)
             lineas.append(a.texto + " " + " ".join(f"[{i}]" for i in ids))
-        if redaccion.estado == "parcial":
-            lineas.append(ABSTENCION + ": " + redaccion.faltante)
     for q in consultas:
         r = q["resultado"]
         serie = r["serie"]

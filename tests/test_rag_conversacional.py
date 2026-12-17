@@ -125,6 +125,13 @@ class EvidenciaTests(unittest.TestCase):
         self.assertIn('Falta documentación del país.',texto)
         self.assertIn('Concreta la unidad.',texto)
 
+    def test_respuesta_parcial_expone_el_limite_antes_de_los_hechos_sin_repetirlo(self):
+        r=respuesta().model_copy(update={'estado':'parcial','faltante':'Falta evidencia de las causas concretas.'})
+        texto=renderizar(r,self.e,[])
+        self.assertLess(texto.index(r.faltante),texto.index(r.afirmaciones[0].texto))
+        self.assertEqual(texto.count(r.faltante),1)
+        self.assertNotIn('No dispongo de evidencia suficiente para responder:',texto)
+
     def probar_correccion(self, segunda_correcta):
         rag = Rag.__new__(Rag)
         rag.interpretar, rag.responder = "interpretar", "redactar"

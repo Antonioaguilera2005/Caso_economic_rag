@@ -2,7 +2,9 @@
 
 Asistente RAG para la historia de la economía de los siglos XX y XXI. Proyecto del caso 03 de Machine Learning, UAX, curso 2026–2027. Responde en español a partir de fuentes incorporadas, con citas, tablas reproducibles y abstención cuando falta respaldo.
 
-**Estado a 17 de diciembre de 2026:** recarga comprobada, todas las fuentes preparadas incorporadas al índice y **266 pruebas de código superadas**. Se conservan **42 respuestas evaluadas** en la misma versión. En las 30 conocidas, la completitud interna pasa de 44/60 a 51/60 y ahora **54/60**. Las 12 adicionales obtienen **23/24**. La honestidad observada es 60/60 y 24/24, respectivamente; no es una evaluación independiente ni una garantía universal. [Resultados, cambios y límites](docs/26_recarga_y_validacion_final.md); [42 respuestas completas](docs/evaluaciones/revision_recarga_final.md).
+**Estado a 17 de diciembre de 2026:** interfaz con barra lateral, búsqueda e historial persistente; los límites de las respuestas parciales aparecen al principio. **273 pruebas de código superadas**. [Cambios y revisión crítica de las dos preguntas](docs/27_interfaz_con_historial_y_limites.md).
+
+La evaluación de contenido más reciente conserva 42 respuestas: completitud interna de **54/60** en las 30 conocidas y **23/24** en las adicionales. No es una evaluación independiente ni una garantía universal. Esta actualización verifica de nuevo su presentación sin modificar sus afirmaciones o citas. [Resultados y limitaciones de contenido](docs/26_recarga_y_validacion_final.md).
 
 ## Ejecutar
 
@@ -16,7 +18,7 @@ Abrir **http://127.0.0.1:8080**. La arquitectura está en **http://127.0.0.1:808
 
 La web utiliza la API al enviar una pregunta: **no hay casilla de activación ni presupuesto por sesión**. Reutiliza solicitudes compatibles guardadas cuando existen y genera las nuevas automáticamente. El servidor conserva los registros de consumo. Si OpenAI comunica saldo agotado, se muestra un aviso de recarga; los fallos de conexión y los límites del proveedor se distinguen de la falta de evidencia económica.
 
-La clave se guarda en `.env`, usando [.env.example](.env.example). Nunca se introduce en el navegador. La interfaz permite abrir las evidencias, consultar valores y unidades, copiar la respuesta íntegra y descargar la conversación completa en Markdown o JSON.
+La clave se guarda en `.env`, usando [.env.example](.env.example). Nunca se introduce en el navegador. La interfaz permite abrir las evidencias, consultar valores y unidades, copiar la respuesta íntegra y descargar la conversación completa en Markdown o JSON. Los chats se pueden buscar y reabrir desde la barra lateral, incluso después de reiniciar la aplicación. Los registros originales permanecen archivados.
 
 Para instalar Python 3.12 y las dependencias en un entorno nuevo, trasladar los datos o reconstruirlos, seguir la [guía de ejecución y demostración](docs/23_guion_demo_y_ejecucion.md). **Clonar el repositorio no descarga los datos:** los originales, JSON de 5,8 GB, SQLite, índices y cachés están excluidos de Git. La instalación limpia se ha probado con la instantánea existente; no equivale a repetir toda la descarga desde cero.
 
@@ -96,4 +98,4 @@ Persisten lagunas sobre desempleo griego, exportaciones nigerianas totales, tran
 - [Unidades y OCR](docs/16_unidades_y_ocr.md), [variantes nacionales](docs/17_unidades_por_pais.md), [PIB](docs/18_pib_18_paises.md), [códigos binarios](docs/19_paridades_y_codigos_binarios.md) y [sector exterior](docs/20_sector_exterior_y_comparabilidad.md).
 - [Repositorio docente](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag) y [enunciado oficial](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag/blob/main/docs/assignment/ENUNCIADO.pdf).
 
-Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado actual está en los documentos 23 y 26. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes; no se sustituyen por estas 30 pruebas conocidas.
+Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado actual de la aplicación está en los documentos 23 y 27; la última evaluación completa de contenido está en el 26. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes; no se sustituyen por estas 30 pruebas conocidas.

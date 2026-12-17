@@ -1,6 +1,6 @@
 # Ejecución y guion de la demostración
 
-**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Cambios, evaluación y pendientes actuales](26_recarga_y_validacion_final.md).
+**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Interfaz e historial actuales](27_interfaz_con_historial_y_limites.md); [última evaluación de contenido](26_recarga_y_validacion_final.md).
 
 ## Arranque en este ordenador
 
@@ -16,7 +16,7 @@ Escribir y enviar la pregunta. La web está conectada a la API por defecto, sin 
 
 La clave debe estar en `.env`, en `OPENAI_API_KEY`; el modelo configurado debe coincidir con `gpt-6.2-sol` y los embeddings con `text-embedding-3-large`. La clave no se introduce en la página, no se copia al repositorio y no se incluye en las exportaciones. Una clave y el crédito disponible se comprueban al llamar al proveedor; tener un `.env` no garantiza que la cuenta permita solicitudes.
 
-Cada sesión conserva sus turnos mientras el servidor siga abierto. Recargar la página o pulsar **Nueva conversación** inicia otra sesión en la interfaz. Las primeras respuestas ya obtenidas permanecen archivadas localmente, pero no se restauran automáticamente en la página. Descargar la conversación antes de cerrar o reiniciar.
+La barra lateral permite reabrir y buscar los chats anteriores. Recargar la página conserva el chat activo; reiniciar el servidor recupera el historial guardado. **Nuevo chat** inicia una conversación independiente. Los originales se conservan en `data/processed/conversaciones/`; el Markdown y la copia muestran los límites al principio y el JSON conserva los registros originales. Abrir un chat no repite solicitudes al modelo.
 
 ## Entorno nuevo y datos necesarios
 
@@ -74,7 +74,7 @@ Con la instantánea completa:
 .\.venv\Scripts\python.exe scripts/auditar_preparacion_entrega.py
 ```
 
-Se esperan 266 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. El 17 de diciembre se comprobó también una pregunta nueva de deuda griega de 2011 mediante la web y API reales, con tabla, cita y exportación completa.
+Se esperan 273 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. El 17 de diciembre se comprobó también una pregunta nueva de deuda griega de 2011 mediante la web y API reales, con tabla, cita y exportación completa.
 
 Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la deuda pública de Grecia en 2010?», mostrar la tabla y desplegar **Fuente 1**. La caché debe coincidir con fecha, historial, código de preparación y prompts; no se promete coste cero otro día. Otra conversación nueva puede comprobar la abstención con «Según JST R6, ¿cuál es tloans de China en 2020?». Explicar que son pruebas conocidas, no preguntas del profesor. Si falta crédito, la interfaz muestra un aviso específico y no lo presenta como falta de evidencia económica.
 
@@ -87,7 +87,7 @@ Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la de
 | 1:30–2:20 | Embeddings: búsqueda semántica multilingüe y léxica, RRF, 600/80 tokens, metadatos y vecinos para contexto. Los vectores localizan textos y fichas; SQL recupera los números. |
 | 2:20–3:10 | Responsabilidad del único LLM: interpretar y redactar. El código valida dimensiones, ejecuta SQL, calcula con Decimal y comprueba citas y cifras. Puede haber una corrección acotada. |
 | 3:10–4:10 | Consulta conocida: enseñar país, periodo, unidad original, referencia y evidencia. Explicar por qué DM puede ser unidad de cuenta de una serie moderna sin afirmar que sea la moneda en circulación. |
-| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 266 pruebas y 30 preguntas revisadas de una evaluación independiente. Enseñar copia completa y exportación. |
+| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 273 pruebas y 30 preguntas revisadas de una evaluación independiente. Enseñar copia completa y exportación. |
 
 La fotografía de referencia orienta la presentación, pero sus modelos, cantidades de datos y tamaño de fragmento no son requisitos del enunciado. Deben explicarse las decisiones y resultados reales de este sistema.
 
@@ -110,3 +110,5 @@ La versión incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, 
 El 17 de diciembre se generaron los 298 vectores pendientes. El índice activo contiene 11.975 vectores y la evaluación final conserva 30+12 respuestas en la misma versión. La última prueba web real consultó la deuda irlandesa de 2010: 86,3 % del PIB, con cita y exportación completa. No se afirma cuánto saldo queda; si el proveedor vuelve a rechazar por crédito se mostrará el aviso específico.
 
 La pausa anterior y las fuentes entonces pendientes se conservan en el [registro histórico](25_recuperacion_por_aspectos_y_cobertura.md). La [validación final y sus limitaciones](26_recarga_y_validacion_final.md) es la referencia actual. Para repetir la evaluación tras cambiar código o datos, usar una pasada nueva y conservar sus primeras respuestas; no sustituir los resultados históricos.
+
+Para trasladar también el historial, conservar `data/processed/conversaciones/` junto con sus metadatos `chat.json`. La caché y el historial contienen conversaciones y quedan fuera de Git. La aplicación conserva los identificadores de solicitudes para impedir reenvíos al reabrir un chat.
