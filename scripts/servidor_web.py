@@ -86,7 +86,10 @@ class Aplicacion:
         resultado["version_sistema"] = {"sha256_control_indice": huella(control),
             "sha256_rag": huella(RAIZ / "scripts/rag_economico.py"),
             "sha256_prompt_interpretar": huella(RAIZ / "prompts/interpretar.txt"),
-            "sha256_prompt_responder": huella(RAIZ / "prompts/responder.txt")}
+            "sha256_prompt_responder": huella(RAIZ / "prompts/responder.txt"),
+            "sha256_prompt_seleccionar": huella(RAIZ / "prompts/seleccionar_evidencias.txt"),
+            "sha256_prompt_interpretar_premisas": huella(RAIZ / "prompts/interpretar_premisas.txt"),
+            "sha256_prompt_responder_premisas": huella(RAIZ / "prompts/responder_premisas.txt")}
         # Se conserva la primera respuesta completa, incluidas consultas y evidencias.
         carpeta = PROCESADOS / "conversaciones" / s["sesion"]
         carpeta.mkdir(parents=True, exist_ok=True)

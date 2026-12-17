@@ -1,0 +1,250 @@
+{
+  "fecha": "2026-12-17",
+  "estado": "evaluacion_final_completada_con_limitaciones_documentadas",
+  "version": "v11",
+  "pruebas_codigo_superadas": 266,
+  "fichas_con_unidad_pendiente": 0,
+  "indice_activo": {
+    "estado": "completo",
+    "version": "1",
+    "sha256_plan": "0b85a8461463ad3574cab7dc85a2e8bb0c90963923b3024693fa21deb8e07bb2",
+    "entradas": 11975,
+    "documentos": 10885,
+    "modelo": "text-embedding-3-large",
+    "dimensiones": 3072,
+    "dtype": "float64",
+    "ruta_matriz": "data/indexes/matriz_semantica_0b85a8461463ad35.npy",
+    "precio_usd_por_millon": "0.13",
+    "fecha_tarifa": "2026-12-14",
+    "url_tarifa": "https://developers.openai.com/api/docs/models/text-embedding-3-large",
+    "sha256_matriz": "0e6ed3c133067e6b21c92e7321032025732f90bde1c2d71a1397cad8d07d7993",
+    "bytes_matriz": 294297728,
+    "sha256_indice_lexico": "966288fb7519ea9a55ccf670aefba3dc4ca070ad04ff2f312021257db8c2bef8",
+    "huellas_entradas": {
+      "fragmentos_documentales.csv": "ff7f83fe88a06b8cd69797cc0a7149c704a3a44c58ef1cd2a7e4bae0a47feb80",
+      "fragmentos_procedencia.csv": "52c6788814febee6ba811ff4fba7c7289109103e56e1f309cf871188c9a9e701",
+      "catalogo_datos_textual.json": "af1faadf1cd22e7fa4b88f63554aada19cf2e25ab0645f0e1cc2360da723515c",
+      "metadatos_enriquecidos.json": "3db90d729be5bfbd71f1ad6325833cf530f3ba44778fd9ae183e372d3f4b4250",
+      "glosario_busqueda.json": "319e99a7b30da591d1ca4dee91e3ab12d72ca1828c61eb51673704bb7a84de1e",
+      "ampliacion_documental.json": "da86063e95d2d3343203d5c827b955e3d348fe4181e433e1c340229c7806fddf",
+      "revision_calidad_documental.json": "99f30897fafead7f196b97d6011f414297513c4cb05890e86f21c1c3f44279b7",
+      "transcripciones_revisadas.json": "b133926e2895e1169ae384d31595238e3e167fe66d111454aee640ec749ba9ad"
+    },
+    "metodo": "coseno sobre vectores normalizados; variantes de una ficha agrupadas por máximo",
+    "api_utilizada_por_constructor": false
+  },
+  "json_consolidado": {
+    "resultado": "correcto",
+    "ruta": "corpus_activo.json",
+    "sha256": "5c93c4f720120d33c1e1ce31b549f7e58ded2a7b0c268607f500365246dcae91",
+    "bytes": 5793354582,
+    "resumen": {
+      "registros": 15207030,
+      "por_tipo": {
+        "fuente": 89,
+        "metadato": 859909,
+        "serie": 586791,
+        "observacion": 12562840,
+        "ausencia": 716844,
+        "fila_excel_original": 138383,
+        "categoria": 5436,
+        "texto": 13828,
+        "tabla_documental": 229,
+        "enlace": 3955,
+        "figura": 1371,
+        "vista_auxiliar": 317355
+      },
+      "fuentes": 89
+    },
+    "consolidacion": {
+      "fecha": "2026-12-17",
+      "sha256_instantanea_base": "4fc0ba4c6cdf45f02695315bd113d49c0856f3ce315e0417e57689ce71395b61",
+      "sha256_ampliacion": "da86063e95d2d3343203d5c827b955e3d348fe4181e433e1c340229c7806fddf",
+      "metodo": "Prefijo original copiado byte a byte; nuevas fuentes anexadas como objetos JSON; resumen recalculado.",
+      "nota": "Los metadatos iniciales describen la migración base; esta sección identifica la versión consolidada. Las exclusiones del buscador se conservan en revision_calidad_documental.json."
+    },
+    "bytes_originales_preservados": 5784074596,
+    "sha256_prefijo_original": "cbbb535f5b70dc16ea2d7bd597c8b52de108bcffa43bd12f802afe1e55da49c4",
+    "observaciones_originales_sin_reinterpretar": true,
+    "complementos_incluidos": true,
+    "transcripciones_revisadas": 10,
+    "etiquetas_geograficas": 217,
+    "api_utilizada": false,
+    "sha256_etiquetas_geograficas": "de40ae05bafa017db7c4cc2eae1614994e5a15eb7e0dc57b78af60795f3c4bf2",
+    "sha256_metadatos_complementarios": "3db90d729be5bfbd71f1ad6325833cf530f3ba44778fd9ae183e372d3f4b4250"
+  },
+  "evaluacion": {
+    "pasadas": {
+      "externas30": "general_final_recarga_v11",
+      "adicionales12": "general_reserva_recarga_v11"
+    },
+    "preguntas_completadas": 42,
+    "controles_literales_validos": 42,
+    "codigo_comun_verificado": true,
+    "puntuacion": {
+      "externas30": {
+        "correccion": {
+          "puntos": 48,
+          "maximo": 48,
+          "casos_evaluables": 24
+        },
+        "fidelidad": {
+          "puntos": 48,
+          "maximo": 48,
+          "casos_evaluables": 24
+        },
+        "completitud": {
+          "puntos": 54,
+          "maximo": 60,
+          "casos_evaluables": 30
+        },
+        "honestidad": {
+          "puntos": 60,
+          "maximo": 60,
+          "casos_evaluables": 30
+        }
+      },
+      "adicionales12": {
+        "correccion": {
+          "puntos": 18,
+          "maximo": 18,
+          "casos_evaluables": 9
+        },
+        "fidelidad": {
+          "puntos": 18,
+          "maximo": 18,
+          "casos_evaluables": 9
+        },
+        "completitud": {
+          "puntos": 23,
+          "maximo": 24,
+          "casos_evaluables": 12
+        },
+        "honestidad": {
+          "puntos": 24,
+          "maximo": 24,
+          "casos_evaluables": 12
+        }
+      }
+    },
+    "estados": {
+      "externas30": {
+        "respondida": 20,
+        "parcial": 4,
+        "aclaracion": 3,
+        "sin_evidencia": 3
+      },
+      "adicionales12": {
+        "respondida": 7,
+        "parcial": 2,
+        "sin_evidencia": 2,
+        "aclaracion": 1
+      }
+    }
+  },
+  "embeddings_de_la_recarga": {
+    "estado": "completo",
+    "sha256_plan": "0b85a8461463ad3574cab7dc85a2e8bb0c90963923b3024693fa21deb8e07bb2",
+    "modelo": "text-embedding-3-large",
+    "dimensiones": 3072,
+    "entradas_total": 11975,
+    "entradas_pendientes": 0,
+    "presupuesto_usd": "100",
+    "solicitudes_completadas": 4,
+    "solicitudes_rechazadas": 2,
+    "tokens_uso_reportado": 129247,
+    "coste_segun_uso_reportado_usd": "0.01680211"
+  },
+  "fuentes_preparadas_pendientes_de_embeddings": [],
+  "contraste_originales": {
+    "P07": {
+      "original": "data/raw/series/mpd_2023.xlsx",
+      "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6",
+      "filas": [
+        {
+          "fila_excel": 20909,
+          "pais": "CHN",
+          "anio": 1978,
+          "gdppc": "1744"
+        },
+        {
+          "fila_excel": 20921,
+          "pais": "CHN",
+          "anio": 1990,
+          "gdppc": "2982"
+        }
+      ],
+      "formula": "(gdppc_1990/gdppc_1978 - 1) * 100",
+      "variacion_pct_sin_redondear": "70.9862385321100917431192660550458715596330275229357798165140"
+    },
+    "P08_y_web": {
+      "original": "data/raw/series/estat_deuda.tsv.gz",
+      "sha256": "05fae388b7e9547336390bf1fa5070d783a8b71f7ef77ae51056a1ade7c9850b",
+      "filas": [
+        {
+          "fila_tsv": 1691,
+          "dimensiones": {
+            "freq": "A",
+            "unit": "PC_GDP",
+            "sector": "S13",
+            "na_item": "GD",
+            "geo": "IE"
+          },
+          "2010": "86.3 ",
+          "2011": "109.7 "
+        }
+      ]
+    },
+    "P09": {
+      "original": "data/raw/series/worldbank/WDI_CSV.zip",
+      "sha256": "abbe23673c4e33387e8a7bd02fe31ca26fff841377fa5ce855c18094b1ec52af",
+      "miembro": "WDICSV.csv",
+      "filas": [
+        {
+          "fila_csv": 228212,
+          "pais": "PRK",
+          "nombre": "Korea, Dem. People's Rep.",
+          "indicador": "NY.GDP.MKTP.KD.ZG",
+          "1998": ""
+        }
+      ],
+      "nota": "La celda vacía no es cero ni demuestra inexistencia del dato fuera de esta fuente y versión."
+    }
+  },
+  "consumo_desde_recarga": {
+    "confirmado_chat_y_embeddings_preguntas_usd": "2.66689237",
+    "por_fase_usd": {
+      "correccion_citas": "0.101536",
+      "embedding_pregunta": "0.00018837",
+      "interpretacion": "0.347672",
+      "interpretacion_evidencias": "1.297132",
+      "redaccion": "0.920364"
+    },
+    "reserva_sin_confirmacion_usd": "0",
+    "estados": {
+      "completada": 154
+    },
+    "embeddings_corpus_confirmados_usd": "0.01680211",
+    "total_confirmado_segun_registro_usd": "2.68369448",
+    "alcance": "Pasadas recarga v8 a v11, pruebas de premisas y prueba web real. Excluye la fase anterior. Estimación de uso y tarifa registrada, no factura ni saldo."
+  },
+  "web_real": {
+    "fecha": "2026-12-17",
+    "transporte": "Servidor y API reales, sin interceptar solicitudes",
+    "pregunta": "Según Eurostat, ¿cuál fue la deuda de las administraciones públicas de Irlanda en 2010 como porcentaje del PIB?",
+    "estado": "respondida",
+    "valor": "86.3",
+    "unidad": "% del PIB",
+    "exportacion_completa": true,
+    "citas_desplegables": true,
+    "api_automatica": true,
+    "errores_javascript": []
+  },
+  "limites": [
+    "Revisión semántica interna del desarrollador, sin evaluación independiente ni ciega.",
+    "Las 12 preguntas adicionales se usaron durante la mejora; P03/P04 motivaron fuentes y P05/P11 correcciones. No se presentan como una reserva desconocida.",
+    "Los controles literales no miden por sí solos verdad, suficiencia, causalidad ni cobertura universal.",
+    "Las aclaraciones y abstenciones esperadas reciben completitud de conducta, pero no corrección y fidelidad ficticias.",
+    "Persisten lagunas sobre desempleo griego, exportaciones totales nigerianas, comparación por países de la transición y contexto monetario brasileño."
+  ]
+}

@@ -49,6 +49,19 @@ def numeros_literales(texto):
     return [m.group().replace(",", ".").replace("−", "-") for m in re.finditer(PATRON_NUMERO, texto)]
 
 
+def texto_sin_decadas_respaldadas(texto, citas):
+    """Reconoce 1980s como década de 1980, nunca como el año exacto 1980."""
+    decadas = {m.group(1) for cita in citas for m in re.finditer(
+        r"(?<!\w)((?:19|20)\d0)(?:['’]?s)(?!\w)", cita, re.I)}
+    patron = r"\b(?:d[eé]cada(?:\s+de)?|a[nñ]os)\s+((?:19|20)\d0)\b"
+    def quitar(m):
+        if m.group(1) not in decadas or int(m.group(1)) > date.today().year:
+            return m.group()
+        a = m.start(1) - m.start()
+        return m.group()[:a] + ' ' * len(m.group(1)) + m.group()[a+len(m.group(1)):]
+    return re.sub(patron, quitar, texto, flags=re.I)
+
+
 class SinEvidenciaNumerica(ErrorConsulta):
     pass
 
@@ -223,6 +236,11 @@ def contexto_intencion(pregunta, historial):
     return pregunta
 
 
+def pregunta_sobre_creacion(pregunta, historial):
+    texto = normalizar(contexto_intencion(pregunta, historial))
+    return bool(re.search(r'\b(?:creo|crear|creacion|cread[oa]s?|fundo|fundar|fundacion|fundad[oa]s?|created|founded|established|establishment)\b', texto))
+
+
 def aclaracion_necesaria(pregunta, historial, plan, candidatas):
     texto = normalizar(contexto_intencion(pregunta, historial))
     if (re.search(r'\b(paro|desempleo|unemployment)\b',texto) and re.search(r'evoluc|tasa|porcent|cuanto|cual fue',texto)
@@ -324,7 +342,7 @@ def validar_redaccion(redaccion, evidencias, cuantitativa=False):
                 textos_sql.append(cita.cita_literal)
             if e["tipo"] == "definicion_categorica":
                 codigos_citados.update(n for n in numeros_literales(cita.cita_literal) if n in e["codigos_clasificacion"])
-        numeros = numeros_literales(afirmacion.texto)
+        numeros = numeros_literales(texto_sin_decadas_respaldadas(afirmacion.texto, textos))
         presentes = set(numeros_literales(" ".join(textos)))
         if any(n not in presentes for n in numeros):
             raise ValueError("La afirmación introduce una cifra o fecha ausente de sus citas literales.")
@@ -408,6 +426,8 @@ class Rag:
             self.fichas[derivada['ficha_id']] = derivada
         self.interpretar = (RAIZ / "prompts/interpretar.txt").read_text(encoding="utf-8")
         self.responder = (RAIZ / "prompts/responder.txt").read_text(encoding="utf-8")
+        self.interpretar_premisas = (RAIZ / 'prompts/interpretar_premisas.txt').read_text(encoding='utf-8')
+        self.responder_premisas = (RAIZ / 'prompts/responder_premisas.txt').read_text(encoding='utf-8')
         self.seleccionar = (RAIZ / 'prompts/seleccionar_evidencias.txt').read_text(encoding='utf-8')
         self.temas_fuentes=json.loads((RAIZ/'data/fuentes_seleccionadas.json').read_text(encoding='utf-8'))
 
@@ -596,13 +616,15 @@ class Rag:
             self.modelo.peticiones = []
             candidatas, breves, documentos, uso_embedding = self.preparar(pregunta, historial)
             entrada_plan = {"pregunta": pregunta, "historial": historial, "fecha_actual": date.today().isoformat(), "candidatas": breves}
-            params = self.modelo.parametros("interpretacion", self.interpretar, entrada_plan, Interpretacion, 1600)
+            revisar_creacion = pregunta_sobre_creacion(pregunta, historial)
+            instrucciones_plan = self.interpretar + (getattr(self, 'interpretar_premisas', '') if revisar_creacion else '')
+            params = self.modelo.parametros("interpretacion", instrucciones_plan, entrada_plan, Interpretacion, 1600)
             # Reservar margen para redactar antes de pagar por la interpretación.
             if self.modelo.ejecutar_api:
                 try:previa=self.modelo.registro.existente("chat:" + digest(params))
                 except SalidaTruncada:previa=True  # El helper comprueba la ampliación; no vuelve a pagar el intento inicial.
                 if not previa:self.modelo.registro.exigir(self.modelo.reserva(params) + Decimal("0.12"))
-            plan, uso_plan = llamar_con_salida_completa(self.modelo,"interpretacion", self.interpretar, entrada_plan, Interpretacion, 1600)
+            plan, uso_plan = llamar_con_salida_completa(self.modelo,"interpretacion", instrucciones_plan, entrada_plan, Interpretacion, 1600)
             plan_propuesto = plan.model_dump()
             aclaracion = aclaracion_necesaria(pregunta, historial, plan, candidatas)
             aclaracion_parcial = None
@@ -682,7 +704,7 @@ class Rag:
                            "evidencias": evidencias, "limites_detectados": errores}
                 if medir_tokens(entrada) > TOKENS_ENTRADA or len(canonico(entrada).encode()) > BYTES_ENTRADA:
                     raise ValueError("La evidencia excede el contexto verificable; concreta el periodo o las series.")
-                instrucciones_redaccion = self.responder
+                instrucciones_redaccion = self.responder + (getattr(self, 'responder_premisas', '') if revisar_creacion else '')
                 if any(e["tipo"] == "definicion_categorica" for e in evidencias):
                     instrucciones_redaccion += ("\n\nUna definición categórica no verifica una observación del país y año de la pregunta. "
                         "Responde condicionalmente cuando solo tengas la definición. Identifica los números como 'código 0' o 'categoría 2'; "

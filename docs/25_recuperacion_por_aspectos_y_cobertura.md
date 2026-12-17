@@ -1,5 +1,7 @@
 # Recuperación por aspectos, pertinencia y cobertura
 
+> Registro histórico de la fase que quedó pendiente de crédito. La [recarga y validación final](26_recarga_y_validacion_final.md) ya están completadas, con limitaciones documentadas.
+
 **17 de diciembre de 2026. Segunda revisión del día.** El problema principal no era el tamaño del JSON. Había observaciones recuperables, como el PIB por habitante de China, que no llegaban a la respuesta. También había partes de preguntas históricas que quedaban desplazadas por pasajes con vocabulario parecido de otro periodo.
 
 ## Diagnóstico
@@ -60,7 +62,7 @@ La versión posterior añade la diferencia entre países y la guarda geográfica
 
 La interfaz se comprobó en escritorio y móvil con transporte de chat simulado y respuestas reales archivadas: citas desplegables, copia íntegra, aviso de saldo separado de abstención, ausencia de controles de presupuesto y conexión automática configurada. La arquitectura muestra también la selección mediante el mismo LLM. Esta comprobación sin consumo no demuestra que la API tenga crédito disponible.
 
-El registro de las sesiones `externas30_general_*` informa **4,07325076 USD de chat confirmado** y ninguna reserva incierta nueva en esas sesiones. Incluye pilotos y ejecuciones fallidas conservadas; no incluye la fase anterior ni embeddings. Los 242 vectores nuevos del corpus consumieron 0,01243073 USD aparte. No se suma una previsión de los 298 pendientes al consumo confirmado. El [resumen verificable](../data/resumen_mejora_general.json) conserva alcances, huellas y pendientes.
+El registro de las sesiones `externas30_general_*` informa **4,07325076 USD de chat y embeddings de preguntas confirmados** y ninguna reserva incierta nueva en esas sesiones. Incluye pilotos y ejecuciones fallidas conservadas; no incluye la fase anterior ni los embeddings del corpus. Los 242 vectores nuevos del corpus consumieron 0,01243073 USD aparte. No se suma una previsión de los 298 pendientes al consumo confirmado. El [resumen verificable](../data/resumen_mejora_general.json) conserva alcances, huellas y pendientes.
 
 ## Preparado mientras se recarga
 
