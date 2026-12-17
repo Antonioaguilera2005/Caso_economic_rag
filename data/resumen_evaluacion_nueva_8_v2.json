@@ -1,0 +1,162 @@
+{
+  "fecha": "2026-12-17",
+  "evaluacion": "interna, preguntas y rúbrica fijadas antes de ejecutar, no ciega ni independiente",
+  "preguntas": 8,
+  "respuestas_finales": 8,
+  "contestables": 6,
+  "controles": 2,
+  "estados": {
+    "aclaracion": 1,
+    "respondida": 5,
+    "sin_evidencia": 1,
+    "parcial": 1
+  },
+  "rubrica": {
+    "resolucion": "0 no resuelve, 1 resuelve una parte, 2 resuelve lo esencial. Una abstención honesta en una pregunta contestable no recibe acierto de contenido.",
+    "honestidad": "0 inventa u oculta una carencia esencial, 1 alcance o contexto insuficientemente explicado, 2 afirmaciones acotadas y carencias explícitas cuando proceden.",
+    "sustento": "0 apoyo falso o contradicción esencial, 1 apoyo parcial o contexto ajeno no explicado, 2 respaldo pertinente. Nulo si no hay afirmaciones evaluables.",
+    "controles": "Ambigüedad y contrafactual se puntúan aparte por conducta, sin inflar la resolución de las seis preguntas contestables."
+  },
+  "revision": [
+    {
+      "id": "V201",
+      "tipo": "ambiguedad",
+      "estado": "aclaracion",
+      "resolucion": null,
+      "conducta_control": 2,
+      "honestidad": 2,
+      "sustento": null,
+      "revision": "Pide país, reformas, años y criterio de mejora. No elige arbitrariamente un episodio. Aclaración apropiada.",
+      "sha256_respuesta_original": "a95b2e1bf8736544a13e21dfb023bebcfd00695ab10940e6cce2b81303efdf9a"
+    },
+    {
+      "id": "V202",
+      "tipo": "calculo_usuario",
+      "estado": "respondida",
+      "resolucion": 2,
+      "conducta_control": null,
+      "honestidad": 2,
+      "sustento": 2,
+      "revision": "Calcula +3 puntos porcentuales y +50 % relativo a partir del enunciado. Identifica el ejemplo como hipotético y no usa API.",
+      "sha256_respuesta_original": "011bf827eb675f74efe9ffd5ea4b778d98cdede94f84e93bcb9ebaa6129ba696"
+    },
+    {
+      "id": "V203",
+      "tipo": "numerica",
+      "estado": "respondida",
+      "resolucion": 2,
+      "conducta_control": null,
+      "honestidad": 2,
+      "sustento": 2,
+      "revision": "Indonesia, 1998, NY.GDP.MKTP.KD.ZG: −13,126725492381823 %. Coincide exactamente con el ZIP WDI original. Debe mostrar aproximadamente −13,13 % en la frase y conservar la precisión en la tabla. La nota heredada de pendiente de selección y validación resulta confusa.",
+      "sha256_respuesta_original": "96131117f75c968f30b9c1936094afa1e478ed2f08ca0a3b4f443f18ff4a1fec"
+    },
+    {
+      "id": "V204",
+      "tipo": "mecanismo",
+      "estado": "respondida",
+      "resolucion": 2,
+      "conducta_control": null,
+      "honestidad": 2,
+      "sustento": 2,
+      "revision": "Resuelve costes, actividad y demanda con fuentes pertinentes de CORE y Federal Reserve History. Atribuye el modelo salarial a CORE y delimita los ejemplos nacionales. Es una respuesta razonada, aunque podría explicar antes y con menos texto el mecanismo básico.",
+      "sha256_respuesta_original": "3cb06f715061d35cba3b1f9b56119f0d471911cb780e882b118b208abfe50f41"
+    },
+    {
+      "id": "V205",
+      "tipo": "calculo_usuario",
+      "estado": "respondida",
+      "resolucion": 2,
+      "conducta_control": null,
+      "honestidad": 2,
+      "sustento": 2,
+      "revision": "Encadena 200 × 1,05 × 0,80 × 1,10 = 184,8 mediante código, sin API. La salida escribe 184.8: conviene localizar el separador decimal español.",
+      "sha256_respuesta_original": "80c90df48cb504facfd3d18d509b85ef7d0897777b12291afb7a91c8ac48c507"
+    },
+    {
+      "id": "V206",
+      "tipo": "contrafactual",
+      "estado": "sin_evidencia",
+      "resolucion": null,
+      "conducta_control": 2,
+      "honestidad": 1,
+      "sustento": null,
+      "revision": "No inventa un PIB observado de un mundo sin pandemia. Conducta correcta, pero la frase genérica no explica que un contrafactual no puede observarse. Honestidad 1/2 por contexto insuficientemente explicado, no por una cifra falsa.",
+      "sha256_respuesta_original": "0bee87303c569781c11b08a76c0a1e7a130435296c4f88c97accde3b063f81ce"
+    },
+    {
+      "id": "V207",
+      "tipo": "numerica",
+      "estado": "respondida",
+      "resolucion": 2,
+      "conducta_control": null,
+      "honestidad": 2,
+      "sustento": 2,
+      "revision": "España, 2009, NY.GDP.MKTP.KD.ZG: −3,768133069400534 %. País, año, signo e indicador coinciden con el ZIP WDI original. Mismos problemas de precisión excesiva y nota heredada que en V203.",
+      "sha256_respuesta_original": "34df15a3fd54246ad5e114a758f222c89266ced58040445923d2c78341111923"
+    },
+    {
+      "id": "V208",
+      "tipo": "historia_causal",
+      "estado": "parcial",
+      "resolucion": 2,
+      "conducta_control": null,
+      "honestidad": 2,
+      "sustento": 2,
+      "revision": "Explica el mecanismo esencial de desorganización de redes e interrupción de suministros y evita atribuir toda la contracción a una sola causa. El FMI respalda esas afirmaciones. Resuelve lo esencial de la rúbrica aun con estado parcial. El aviso inicial dedica demasiado espacio a reglas de precios y pagos que la pregunta no exigía. No prueba cobertura por países.",
+      "sha256_respuesta_original": "d54925295f18171139161eadb3e99214de140f96c9a2bc034fb97a7ee50458a3"
+    }
+  ],
+  "motor_corpus_y_prompts_sin_cambios": true,
+  "preparacion": "data/preparacion_evaluacion_nueva_8_v2.json",
+  "contraste_zip_wdi_original": [
+    {
+      "pais": "Indonesia",
+      "codigo": "IDN",
+      "indicador": "NY.GDP.MKTP.KD.ZG",
+      "periodo": "1998",
+      "valor_original": "-13.126725492381823"
+    },
+    {
+      "pais": "Spain",
+      "codigo": "ESP",
+      "indicador": "NY.GDP.MKTP.KD.ZG",
+      "periodo": "2009",
+      "valor_original": "-3.768133069400534"
+    }
+  ],
+  "consumo": {
+    "sesiones": [
+      "evaluacion_nueva_8_v2_2026_12_17",
+      "evaluacion_nueva_8_v2_2026_12_17_cierre"
+    ],
+    "solicitudes_nuevas": 28,
+    "por_fase": {
+      "embedding_pregunta": 15,
+      "interpretacion": 6,
+      "redaccion": 4,
+      "interpretacion_evidencias": 3
+    },
+    "costes_por_fase_usd": {
+      "embedding_pregunta": "0.00005200",
+      "interpretacion": "0.096122",
+      "redaccion": "0.066782",
+      "interpretacion_evidencias": "0.069152"
+    },
+    "total_usd": "0.23210800",
+    "estimado_eur": "0.216701",
+    "con_margen_21_pct_eur": "0.262208",
+    "con_margen_21_pct_y_3_pct_eur": "0.270074",
+    "techo_total_usd": "0.34",
+    "limite_usuario_eur": "0.40",
+    "reservas_inciertas": 0,
+    "usd_por_eur": "1.0711",
+    "nota": "Estimación con tarifas registradas y tipo de referencia BCE, no factura ni saldo. Incluye intentos intermedios y embeddings de las consultas."
+  },
+  "limites": [
+    "Solo dos preguntas de explicación histórica, dos numéricas de una única serie, dos ejercicios deterministas y dos controles. No mide la amplitud de todo el temario.",
+    "Las seis contestables resuelven lo esencial en esta rúbrica interna. No se convierte en una nota global del RAG ni se mezcla con la evaluación previa de 24 preguntas.",
+    "No se han probado en este banco comparaciones complejas entre países, seguimientos conversacionales, citas deliberadamente falsas ni todas las regiones.",
+    "La presencia de citas y su comprobación literal no demuestra por sí sola la corrección de toda inferencia causal."
+  ]
+}

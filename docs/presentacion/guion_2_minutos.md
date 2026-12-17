@@ -1,17 +1,17 @@
 # Guion de arquitectura, unos dos minutos
 
-Usar una sola diapositiva: [PowerPoint editable](arquitectura_rag.pptx) o [vista previa](arquitectura_rag.png). Las notas del presentador incluyen también las explicaciones y sus referencias. El tiempo es orientativo: conviene ensayarlo en voz alta. El enunciado reserva cinco minutos para la introducción; esta explicación cubre aproximadamente dos y deja margen para enseñar una pregunta y su fuente.
+Usar la [presentación final](presentacion_final_rag.pptx), también guardada como [arquitectura del RAG](arquitectura_rag.pptx), o su [vista previa](arquitectura_rag.png). Es una sola diapositiva. Los tiempos son orientativos: conviene ensayarla en voz alta. Las notas del presentador incluyen también las referencias.
 
-**0:00–0:20.** «Mi proyecto es un asistente de historia económica. Utiliza RAG: primero busca evidencias entre los materiales incorporados y después redacta una respuesta apoyada en ellas. La parte superior del diagrama muestra la preparación y la inferior, lo que ocurre al preguntar».
+**0:00–0:20.** «Mi proyecto es un asistente de historia económica. Parte de un JSON maestro de 5,8 GB que conserva el contenido y la procedencia de 103 fuentes. Las bases de datos aportan unos 12,6 millones de observaciones, que consulto mediante SQLite».
 
-**0:20–0:40.** «Los documentos y bases de datos se consolidan en un JSON que conserva el origen, las unidades y el contenido. De ahí salen dos vías: un índice para localizar textos y una base SQLite para consultar cifras».
+**0:20–0:40.** «El bloque superior representa la preparación de los textos. Se hace al incorporar o actualizar las fuentes. Los fragmentos tienen como máximo 600 tokens y hasta 80 de solape, respetando párrafos o frases. El naranja representa el texto que reaparece para conservar contexto».
 
-**0:40–1:00.** «Los textos se dividen en fragmentos de hasta 600 tokens, con 80 de solapamiento. Los embeddings tienen 3.072 dimensiones. Combino similitud semántica con BM25, que busca palabras: así puedo recuperar significado y también nombres o términos concretos».
+**0:40–1:05.** «Los fragmentos y las fichas se representan mediante 12.116 vectores de 3.072 dimensiones. Uso text-embedding-3-large tanto para los textos como para la pregunta. Así puedo comparar su significado, también cuando la consulta está en español y la fuente en inglés».
 
-**1:00–1:25.** «Al recibir la pregunta, un único modelo de lenguaje interpreta la intención. El código recupera pasajes y consulta las series necesarias. Las cifras y sus cálculos se obtienen mediante código, conservando país, periodo y unidad. El mismo modelo redacta después usando ese paquete de evidencias».
+**1:05–1:30.** «La pregunta alimenta dos búsquedas. El coseno encuentra significado parecido. BM25 busca palabras y nombres, con un glosario bilingüe. RRF combina las posiciones de ambas listas, sumando uno dividido entre 60 más cada puesto. Después selecciono un paquete limitado de pasajes pertinentes».
 
-**1:25–1:50.** «Antes de mostrar la respuesta, el código comprueba citas y cifras. Puede responder, explicar qué parte falta, pedir una aclaración o abstenerse. Si la evidencia es parcial, el aviso aparece al principio».
+**1:30–1:50.** «Para cifras, SQLite y Decimal conservan país, periodo y unidad y permiten cálculos reproducibles. El mismo modelo gpt-6.2-sol interpreta la petición, selecciona pasajes y redacta con las evidencias. No recibe el JSON completo. El código comprueba después las citas y las cifras».
 
-**1:50–2:00.** «Comprobar una cita no garantiza que toda interpretación sea correcta. Por eso también evalúo respuestas nuevas y reviso sus fuentes. La prioridad es que el usuario pueda comprobar lo que el sistema afirma».
+**1:50–2:00.** «Si falta respaldo, el sistema explica el límite o pide aclaración. Las comprobaciones automáticas ayudan, pero no garantizan toda explicación causal. Por eso también reviso las respuestas y sus fuentes».
 
-El diagrama simplifica la secuencia: el código realiza una primera recuperación antes de la interpretación y puede ampliar la búsqueda documental una vez. El LLM también selecciona pasajes pertinentes. No hay un modelo de lenguaje distinto para cada bloque ni navegación web durante las respuestas. El modelo de embeddings cumple una función diferente de la redacción.
+El dibujo agrupa funciones: hay una recuperación inicial antes de interpretar y una ampliación acotada posterior. No representa todos los usos del LLM como una única llamada al final. Para hasta tres objetivos admite 12 pasajes y 5.000 tokens; en consultas amplias, 16 pasajes y 9.000 tokens. RRF considera hasta 100 candidatos por vía. No existe un umbral de coseno universal tomado de la fotografía. El troceado no implica cortar siempre cada 520 tokens ni reprocesar todos los documentos en cada pregunta. No hay navegación web durante las respuestas.

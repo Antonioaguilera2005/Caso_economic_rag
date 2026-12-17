@@ -2,9 +2,13 @@
 
 Asistente RAG para la historia de la economía de los siglos XX y XXI. Proyecto del caso 03 de Machine Learning, UAX, curso 2026–2027. Responde en español a partir de fuentes incorporadas, con citas, tablas reproducibles y abstención cuando falta respaldo.
 
-**Estado a 17 de diciembre de 2026:** 14 fuentes generales e históricas nuevas, cálculos de ejemplos sin API, control del ámbito de las citas y menos avisos repetidos. **284 pruebas de código superadas**. La web conserva barra lateral, búsqueda e historial persistente. [Ampliación, comprobaciones y coste de esta fase](docs/28_mejoras_generales_y_avisos.md).
+**Estado a 17 de diciembre de 2026:** nuevo banco de ocho preguntas con ocho respuestas finales conservadas, revisión crítica y **0,232108 USD de consumo total**, dentro del máximo autorizado de 0,40 EUR. La presentación utiliza un diseño propio con dibujos editables, el JSON de 5,8 GB y las rutas documental y numérica. [Evaluación y presentación](docs/29_evaluacion_nueva_y_presentacion.md).
 
-La evaluación anterior fijó **24 preguntas nuevas antes de ejecutarlas** y obtuvo **15 respuestas completas**: resolución interna **13/26** en las 13 contestables. Es la referencia que motivó estas mejoras y se conserva con sus fallos. La nueva comprobación es acotada: dos ejercicios corregidos sin API, cinco fuentes presentes en recuperación y dos respuestas por API en fases documentadas; no se ha repetido toda la batería ni se atribuye una nota global nueva. [Preguntas y resultados anteriores](docs/evaluaciones/revision_nueva_24.md).
+La fase previa añadió 14 fuentes generales e históricas, cálculos de ejemplos sin API, control del ámbito de las citas y menos avisos repetidos. Sus **284 pruebas de código superadas** se mantienen como registro de esa fase. En esta se han superado seis comprobaciones del registro de API y del presupuesto, tres de ellas nuevas. [Ampliación y comprobaciones previas](docs/28_mejoras_generales_y_avisos.md).
+
+La [nueva batería de ocho preguntas](docs/evaluaciones/revision_nueva_8_v2.md) conserva cinco salidas `respondida`, una `parcial`, una aclaración y una abstención. Las seis tareas contestables resuelven lo esencial en su rúbrica interna, pero incluyen dos ejercicios deterministas y dos consultas de una única serie: no prueban una cobertura general del temario. Persisten avisos poco precisos y cifras presentadas con demasiados decimales.
+
+La evaluación anterior fijó **24 preguntas nuevas antes de ejecutarlas** y obtuvo **15 respuestas completas**: resolución interna **13/26** en las 13 contestables. Se conserva con sus fallos y no se reemplaza por una mezcla de resultados de distintas versiones. [Preguntas y resultados anteriores](docs/evaluaciones/revision_nueva_24.md).
 
 Las evaluaciones anteriores conservan 42 respuestas, con completitud interna de **54/60** en las 30 conocidas y **23/24** en las adicionales. Se usaron durante la mejora y sus notas no representan el rendimiento ante cualquier pregunta. La nueva prueba muestra una cobertura más desigual. Ninguna de estas revisiones es independiente ni ciega. [Registro anterior](docs/26_recarga_y_validacion_final.md).
 
@@ -32,7 +36,7 @@ También se puede usar la terminal:
 
 ## Arquitectura
 
-Para exponerla: [una diapositiva editable](docs/presentacion/arquitectura_rag.pptx), [vista previa](docs/presentacion/arquitectura_rag.png) y [guion de unos dos minutos](docs/presentacion/guion_2_minutos.md). El diagrama resume el flujo; las notas aclaran la recuperación inicial y la ampliación acotada.
+Para exponerla: [una diapositiva editable con diseño propio](docs/presentacion/arquitectura_rag.pptx), [vista previa](docs/presentacion/arquitectura_rag.png) y [guion de unos dos minutos](docs/presentacion/guion_2_minutos.md). Muestra el corpus, los fragmentos de 600 tokens con hasta 80 de solape, cuándo se preparan, el embedding compartido entre textos y pregunta, BM25, RRF y la consulta de cifras. El diagrama agrupa funciones; las notas aclaran la recuperación inicial y la ampliación acotada.
 
 ```mermaid
 flowchart TD
@@ -103,4 +107,4 @@ Persisten lagunas sobre desempleo griego, exportaciones nigerianas totales, tran
 - [Unidades y OCR](docs/16_unidades_y_ocr.md), [variantes nacionales](docs/17_unidades_por_pais.md), [PIB](docs/18_pib_18_paises.md), [códigos binarios](docs/19_paridades_y_codigos_binarios.md) y [sector exterior](docs/20_sector_exterior_y_comparabilidad.md).
 - [Repositorio docente](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag) y [enunciado oficial](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag/blob/main/docs/assignment/ENUNCIADO.pdf).
 
-Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado actual y sus comprobaciones están en el [documento 28](docs/28_mejoras_generales_y_avisos.md). La [evaluación con preguntas nuevas](docs/evaluaciones/revision_nueva_24.md) conserva los fallos previos; no se ha sustituido por una mezcla de resultados de distintas versiones. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes.
+Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. La ampliación está en el [documento 28](docs/28_mejoras_generales_y_avisos.md) y la nueva evaluación y presentación en el [documento 29](docs/29_evaluacion_nueva_y_presentacion.md). Las dos baterías nuevas se conservan por separado. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes.
