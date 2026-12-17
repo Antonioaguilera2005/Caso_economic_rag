@@ -9,10 +9,12 @@ try:
     from .base_series import DIMENSIONES
     from .texto_series import renderizar_resultado, referencias_complemento, notas_del_periodo, firma_comparabilidad
     from .metadatos_enriquecidos import cargar as cargar_metadatos, enriquecer
+    from .etiquetas_inflacion import normalizar_serie
 except ImportError:
     from base_series import DIMENSIONES
     from texto_series import renderizar_resultado, referencias_complemento, notas_del_periodo, firma_comparabilidad
     from metadatos_enriquecidos import cargar as cargar_metadatos, enriquecer
+    from etiquetas_inflacion import normalizar_serie
 
 
 class ErrorConsulta(ValueError):
@@ -97,8 +99,9 @@ def resolver_serie(conexion, fuente_id, indicador_codigo, territorio_codigo=None
             candidato["metadatos_complementarios"] = complemento
             for campo, externo in (("indicador_nombre", "nombre_original"), ("unidad", "unidad"), ("anio_base", "anio_base")):
                 candidato[campo] = candidato[campo] or complemento.get(externo, "")
-        if all(candidato[k] == v for k, v in filtros.items()):
-            resueltos.append(candidato)
+        normalizado = normalizar_serie(candidato,origen[0] if origen else '')
+        if all(candidato[k] == v or normalizado[k] == v for k, v in filtros.items()):
+            resueltos.append(normalizado)
     if not resueltos:
         raise ErrorConsulta("No dispongo de evidencia suficiente para responder: no existe esa definición en el corpus.")
     if len(resueltos) > 1:
@@ -136,10 +139,15 @@ def consultar_serie(conexion, fuente_id, indicador_codigo, desde, hasta,
     parametros = {**params, "desde": a if frecuencia == "A" else desde, "hasta": b if frecuencia == "A" else hasta}
     sql = f"SELECT o.* FROM observaciones o WHERE {where} AND {expresion} BETWEEN :desde AND :hasta ORDER BY {expresion}"
     observaciones = {}
+    # Una etiqueta documentada puede sustituir un tipo de indicador ("Inflation")
+    # por su unidad (%). Validamos contra la dimensión física cuando existe;
+    # las dimensiones originalmente vacías siguen contrastándose con los metadatos.
+    seleccion = serie.get("seleccion_original", serie)
     for row in conexion.execute(sql, parametros):
         r = dict(row)
         for campo in DIMENSIONES:
-            if r[campo] and serie[campo] and r[campo] != serie[campo]:
+            esperado = seleccion.get(campo) or serie[campo]
+            if r[campo] and esperado and r[campo] != esperado:
                 raise ErrorConsulta(f"La observación contradice la definición de su serie: {campo}; requiere revisión.")
         p = periodo_desde_ordinal(ordinal(r["periodo"], frecuencia), frecuencia)
         if p in observaciones:

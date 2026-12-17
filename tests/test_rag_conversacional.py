@@ -10,6 +10,8 @@ from types import SimpleNamespace
 from unittest.mock import patch, Mock
 
 from pydantic import ValidationError
+import httpx2
+from openai import APIConnectionError
 
 from scripts.comprobar_openai import Configuracion
 from scripts.contratos_rag import Redaccion, Interpretacion, Seleccion
@@ -99,6 +101,21 @@ class EvidenciaTests(unittest.TestCase):
         self.assertEqual(cambio["sentido_cambio"],"descenso")
         self.assertEqual(cambio["diferencia"],"-"+x)
 
+    def test_aclaracion_del_modelo_conserva_aviso_territorial_aleman(self):
+        for ruta in ('numerica','aclaracion'):
+            plan=Interpretacion(ruta=ruta,consultas=[],aclaracion='¿PIB nominal o real?',motivo='')
+            aviso=aclaracion_necesaria('¿Cuánto aumentó el PIB de Alemania entre 1985 y 1995?',[],plan,{})
+            self.assertIn('reunificación',aviso)
+            self.assertIn('nominal',aviso)
+        plan=plan.model_copy(update={'ruta':'documental'})
+        self.assertIsNone(aclaracion_necesaria('Historia del PIB de Alemania entre 1985 y 1995',[],plan,{}))
+
+    def test_abstencion_muestra_ausencia_documental_y_aclaracion_numerica(self):
+        r=Redaccion(estado='sin_evidencia',afirmaciones=[],faltante='Falta documentación del país.',pregunta_aclaracion='')
+        texto=renderizar(r,[],[],['Concreta la unidad.'])
+        self.assertIn('Falta documentación del país.',texto)
+        self.assertIn('Concreta la unidad.',texto)
+
     def probar_correccion(self, segunda_correcta):
         rag = Rag.__new__(Rag)
         rag.interpretar, rag.responder = "interpretar", "redactar"
@@ -112,6 +129,31 @@ class EvidenciaTests(unittest.TestCase):
         with patch("scripts.rag_economico.bloquear", side_effect=lambda _: nullcontext()):
             resultado = rag.preguntar("¿Qué dice el documento?")
         return rag, resultado
+
+    def test_pregunta_mixta_con_serie_ambigua_conserva_la_parte_historica(self):
+        rag=Rag.__new__(Rag);rag.interpretar,rag.responder='interpretar','redactar';rag.modelo=Mock()
+        rag.modelo.ejecutar_api=False;rag.modelo.registro.resumen.return_value={}
+        plan=Interpretacion(ruta='mixta',consultas=[],aclaracion='',motivo='')
+        rag.modelo.llamar.side_effect=[(plan,{}),(respuesta(),{})]
+        rag.preparar=Mock(return_value=({},[],self.e,{}))
+        rag.ejecutar_consulta=Mock()
+        with patch('scripts.rag_economico.bloquear',side_effect=lambda _:nullcontext()):
+            r=rag.preguntar('Explica las reformas y la evolución del PIB por habitante de China.')
+        self.assertEqual(r['estado'],'parcial')
+        self.assertTrue(r['redaccion']['afirmaciones'])
+        self.assertIn('Has pedido PIB por habitante',r['redaccion']['faltante'])
+        rag.ejecutar_consulta.assert_not_called()
+
+    def test_limitacion_declarada_no_se_oculta_bajo_estado_respondida(self):
+        rag=Rag.__new__(Rag);rag.interpretar,rag.responder='interpretar','redactar';rag.modelo=Mock()
+        rag.modelo.ejecutar_api=False;rag.modelo.registro.resumen.return_value={}
+        plan=Interpretacion(ruta='documental',consultas=[],aclaracion='',motivo='')
+        borrador=respuesta().model_copy(update={'faltante':'Falta la parte cuantitativa solicitada.'})
+        rag.modelo.llamar.side_effect=[(plan,{}),(borrador,{})]
+        rag.preparar=Mock(return_value=({},[],self.e,{}))
+        with patch('scripts.rag_economico.bloquear',side_effect=lambda _:nullcontext()):r=rag.preguntar('¿Qué pasó?')
+        self.assertEqual(r['estado'],'parcial')
+        self.assertIn('Falta la parte cuantitativa solicitada.',r['respuesta'])
 
     def test_corrige_una_cita_invalida_con_el_mismo_modelo_y_la_revalida(self):
         rag, resultado = self.probar_correccion(True)
@@ -170,6 +212,33 @@ class ModeloTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "presupuesto"):
             self.llamar()
         self.cliente.assert_not_called()
+
+    def error_conexion(self,causa):
+        error=APIConnectionError(request=httpx2.Request('POST','https://api.openai.com/v1/responses'))
+        error.__cause__=causa
+        return error
+
+    def test_solo_repite_una_preconexion_fallida_y_cuenta_un_consumo(self):
+        buena=self.api.return_value
+        self.api.side_effect=[self.error_conexion(httpx2.ConnectError('No se estableció conexión')),buena]
+        _,uso=self.llamar()
+        self.assertEqual(self.api.call_count,2)
+        self.assertEqual(uso['reintentos_preconexion'],1)
+        self.assertEqual(self.registro.gasto(),Decimal('0.001000'))
+
+    def test_un_timeout_de_lectura_no_se_repite_y_conserva_su_reserva(self):
+        self.api.side_effect=self.error_conexion(httpx2.ReadTimeout('Sin confirmación'))
+        with self.assertRaises(APIConnectionError):self.llamar()
+        self.assertEqual(self.api.call_count,1)
+        self.assertEqual(self.registro.cx.execute('SELECT estado FROM solicitudes').fetchone()[0],'ambigua')
+        self.assertGreater(self.registro.gasto(),0)
+
+    def test_dos_fallos_de_preconexion_no_generan_un_bucle_ni_cargo_confirmado(self):
+        self.api.side_effect=self.error_conexion(httpx2.ConnectTimeout('No se estableció conexión'))
+        with self.assertRaises(APIConnectionError):self.llamar()
+        self.assertEqual(self.api.call_count,2)
+        self.assertEqual(self.registro.cx.execute('SELECT estado FROM solicitudes').fetchone()[0],'sin_envio')
+        self.assertEqual(self.registro.gasto(),0)
 
     def test_error_ambiguo_no_se_repite(self):
         self.api.side_effect = RuntimeError("fallo simulado")

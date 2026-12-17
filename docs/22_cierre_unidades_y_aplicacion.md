@@ -1,5 +1,7 @@
 # Cierre de unidades y aplicación
 
+> Instantánea histórica del 16 de diciembre. La web con API directa y la revisión de 30 preguntas del 17 de diciembre se documentan en [la fase siguiente](24_evaluacion_externa_y_web_directa.md); sus instrucciones sustituyen la antigua activación y presupuesto de la interfaz.
+
 **16 de diciembre de 2026.** Las 18 fichas que quedaban pendientes tienen ahora una unidad o escala justificada. La aplicación dispone de interfaz de navegador, conserva las respuestas completas y permite consultar sus evidencias. La [guía de ejecución y demostración](23_guion_demo_y_ejecucion.md) recoge los pasos para usarla.
 
 ## Qué se ha cerrado

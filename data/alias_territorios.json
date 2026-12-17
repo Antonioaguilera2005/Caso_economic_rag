@@ -1,0 +1,18 @@
+{
+  "uso": "Alias de la aplicación para resolver nombres; no son evidencia económica ni equivalencias de ámbitos históricos.",
+  "alias": {
+    "KOR": ["Corea del Sur", "República de Corea", "South Korea", "Republic of Korea", "Korea, Rep."],
+    "PRK": ["Corea del Norte", "North Korea", "Korea, Dem. People's Rep."],
+    "COD": ["República Democrática del Congo", "Congo, República Democrática del", "Democratic Republic of the Congo", "Congo, Dem. Rep.", "RDC"],
+    "COG": ["República del Congo", "Republic of the Congo", "Congo, Rep."],
+    "GRC": ["Grecia", "Greece", "EL", "GR"],
+    "GBR": ["Reino Unido", "United Kingdom", "UK", "GB"],
+    "USA": ["Estados Unidos", "Estados Unidos de América", "United States", "United States of America", "EE. UU.", "EEUU"],
+    "CZE": ["Chequia", "República Checa", "Czechia", "Czech Republic"],
+    "RUS": ["Rusia", "Federación de Rusia", "Russian Federation"],
+    "TUR": ["Turquía", "Türkiye", "Turkey"],
+    "IRN": ["Irán", "Iran", "Iran, Islamic Rep."],
+    "EGY": ["Egipto", "Egypt", "Egypt, Arab Rep."],
+    "VEN": ["Venezuela", "Venezuela, RB"]
+  }
+}

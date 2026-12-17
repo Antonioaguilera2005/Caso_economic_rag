@@ -9,17 +9,19 @@ from http.server import HTTPServer
 from unittest.mock import patch
 
 from scripts.servidor_web import Aplicacion, controlador
+from scripts.comprobar_openai import Configuracion
 
 
 class WebTests(unittest.TestCase):
-    def test_consumo_requiere_habilitacion_y_presupuesto_finito(self):
+    def test_api_directa_sin_casilla_ni_presupuesto_de_usuario(self):
         app = Aplicacion()
-        with self.assertRaises(ValueError):
-            app.crear({"autorizar_api": True})
-        for limite in ("NaN", "Infinity", "-1", "0", "1.01"):
-            with self.subTest(limite=limite), self.assertRaises(ValueError):
-                app.crear({"presupuesto_usd": limite})
-        self.assertFalse(app.crear({"presupuesto_usd": ".5"})["autorizar_api"])
+        sid=app.crear({})["id"]
+        self.assertTrue(app.obtener(sid)["autorizar_api"])
+        self.assertNotIn("presupuesto_usd",app.obtener(sid))
+        self.assertEqual(app.configuracion()["conexion"],"api_directa")
+        self.assertNotIn("presupuesto",json.dumps(app.configuracion()))
+        pruebas=Aplicacion(solo_cache=True)
+        self.assertFalse(pruebas.obtener(pruebas.crear({})["id"])["autorizar_api"])
 
     def test_request_id_no_repite_una_respuesta_ni_reutiliza_otra_pregunta(self):
         app = Aplicacion()
@@ -46,7 +48,7 @@ class WebTests(unittest.TestCase):
     def test_errores_de_proveedor_no_se_presentan_como_abstencion(self):
         app = Aplicacion()
         sid = app.crear({})["id"]
-        with patch("scripts.servidor_web.Registro") as registro, patch("scripts.servidor_web.Rag") as rag:
+        with patch("scripts.servidor_web.Registro") as registro, patch("scripts.servidor_web.Rag") as rag, patch("scripts.servidor_web.cargar_configuracion",return_value=Configuracion("clave-ficticia")):
             registro.return_value.modelo = "gpt-6.2-sol"
             registro.return_value.resumen.return_value = {"coste_o_reserva_usd": "0.01"}
             rag.return_value.preguntar.side_effect = ValueError("Presupuesto agotado")
@@ -64,7 +66,7 @@ class WebTests(unittest.TestCase):
             c.request("POST", "/api/sesion", json.dumps({}), {"Origin": "https://otro.example", "Content-Type": "application/json"})
             r = c.getresponse(); self.assertEqual(r.status, 403);r.read()
             c.request("GET", "/.env");r=c.getresponse();self.assertEqual(r.status, 404);r.read()
-            c.request("GET", "/api/config");r=c.getresponse();self.assertEqual(r.status, 200);self.assertFalse(json.loads(r.read())["permite_api"])
+            c.request("GET", "/api/config");r=c.getresponse();self.assertEqual(r.status, 200);self.assertEqual(json.loads(r.read())["conexion"],"api_directa")
             c.close()
         finally:
             servidor.shutdown();servidor.server_close();hilo.join(timeout=5)

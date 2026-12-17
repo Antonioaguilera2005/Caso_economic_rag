@@ -11,8 +11,10 @@ from openai import OpenAI, APIStatusError
 
 try:
     from .construir_csv_maestro import RAIZ
+    from .errores_api import fallo_antes_de_enviar
 except ImportError:
     from construir_csv_maestro import RAIZ
+    from errores_api import fallo_antes_de_enviar
 
 RUTA = RAIZ / "data/indexes/chat_rag.sqlite"
 
@@ -27,7 +29,7 @@ def digest(objeto):
 
 class Registro:
     def __init__(self, sesion, modelo, limite, ruta=RUTA):
-        if not limite.is_finite() or limite <= 0:
+        if limite is not None and (not limite.is_finite() or limite <= 0):
             raise ValueError("El presupuesto de sesión debe ser positivo y finito.")
         ruta.parent.mkdir(parents=True, exist_ok=True)
         self.cx = sqlite3.connect(ruta)
@@ -37,10 +39,10 @@ class Registro:
             estado TEXT,reserva TEXT,coste TEXT,respuesta TEXT,uso TEXT,request_id TEXT);
         """)
         fila = self.cx.execute("SELECT modelo,limite FROM sesiones WHERE id=?", (sesion,)).fetchone()
-        if fila and (fila[0] != modelo or Decimal(fila[1]) != limite):
+        if fila and (fila[0] != modelo or (Decimal(fila[1]) if fila[1] is not None else None) != limite):
             self.cx.close()
             raise ValueError("Esta sesión ya tiene otro modelo o presupuesto; no se reiniciará su gasto.")
-        self.cx.execute("INSERT OR IGNORE INTO sesiones VALUES(?,?,?)", (sesion, modelo, str(limite)))
+        self.cx.execute("INSERT OR IGNORE INTO sesiones VALUES(?,?,?)", (sesion, modelo, str(limite) if limite is not None else None))
         self.cx.commit()
         self.sesion, self.modelo, self.limite = sesion, modelo, limite
 
@@ -52,19 +54,24 @@ class Registro:
         return sum((Decimal(c if c is not None else r) for c, r in filas), Decimal(0))
 
     def exigir(self, coste):
-        if not coste.is_finite() or coste < 0 or self.gasto() + coste > self.limite:
+        if not coste.is_finite() or coste < 0 or (self.limite is not None and self.gasto() + coste > self.limite):
             raise ValueError("La reserva supera el presupuesto disponible de esta sesión; no se llama a la API.")
 
     def existente(self, clave):
-        fila = self.cx.execute("SELECT estado,respuesta,uso FROM solicitudes WHERE clave=?", (clave,)).fetchone()
+        fila = self.cx.execute("SELECT estado,respuesta,uso,coste FROM solicitudes WHERE clave=?", (clave,)).fetchone()
         if not fila:
             return None
         if fila[0] == "completada":
             return json.loads(fila[1]), json.loads(fila[2])
+        if fila[0] in {"rechazada","sin_envio"} and fila[3] is not None and Decimal(fila[3]) == 0:
+            return None  # Un rechazo confirmado sin consumo permite un nuevo envío explícito.
         raise RuntimeError("Existe una solicitud anterior no reutilizable. Revisar su estado y consumo antes de repetirla.")
 
     def reservar(self, clave, fase, coste):
         self.exigir(coste)
+        anterior = self.cx.execute("SELECT estado,coste FROM solicitudes WHERE clave=?", (clave,)).fetchone()
+        if anterior and anterior[0] in {"rechazada","sin_envio"} and anterior[1] is not None and Decimal(anterior[1]) == 0:
+            self.cx.execute("UPDATE solicitudes SET clave=? WHERE clave=?", (clave+":rechazo_anterior:"+uuid.uuid4().hex, clave))
         self.cx.execute("INSERT INTO solicitudes VALUES(?,?,?,?,?,?,NULL,NULL,NULL,NULL)",
             (clave, self.sesion, datetime.now(timezone.utc).isoformat(), fase, "iniciada", str(coste)))
         self.cx.commit()
@@ -77,7 +84,7 @@ class Registro:
 
     def resumen(self):
         estados = dict(self.cx.execute("SELECT estado,COUNT(*) FROM solicitudes WHERE sesion=? GROUP BY estado", (self.sesion,)))
-        return {"sesion": self.sesion, "modelo": self.modelo, "presupuesto_usd": str(self.limite),
+        return {"sesion": self.sesion, "modelo": self.modelo, "presupuesto_usd": str(self.limite) if self.limite is not None else None,
                 "coste_o_reserva_usd": str(self.gasto()), "solicitudes_por_estado": estados}
 
 
@@ -116,12 +123,22 @@ class Modelo:
         if not self.ejecutar_api:
             raise ValueError("Esta solicitud no está en caché. Usa --ejecutar-api para autorizar el consumo previsto.")
         self.registro.reservar(clave, fase, self.reserva(parametros))
+        reintentos_preconexion = 0
         try:
-            with OpenAI(api_key=self.config.clave, base_url="https://api.openai.com/v1", max_retries=0, timeout=90) as cliente:
-                r = cliente.responses.create(**parametros)
+            with OpenAI(api_key=self.config.clave, base_url="https://api.openai.com/v1", max_retries=0, timeout=180) as cliente:
+                try:
+                    r = cliente.responses.create(**parametros)
+                except Exception as error:
+                    if not fallo_antes_de_enviar(error):
+                        raise
+                    # Solo fallos al establecer la conexión: no se ha enviado el
+                    # cuerpo HTTP. Nunca repetir aquí un timeout de lectura.
+                    reintentos_preconexion = 1
+                    r = cliente.responses.create(**parametros)
         except Exception as error:
             rechazada = isinstance(error, APIStatusError) and 400 <= error.status_code < 500 and error.status_code != 408
-            self.registro.finalizar(clave, "rechazada" if rechazada else "ambigua", Decimal(0) if rechazada else None)
+            sin_envio = fallo_antes_de_enviar(error)
+            self.registro.finalizar(clave, "rechazada" if rechazada else "sin_envio" if sin_envio else "ambigua", Decimal(0) if rechazada or sin_envio else None)
             raise
         if not r.usage:
             self.registro.finalizar(clave, "uso_sin_confirmar")
@@ -133,7 +150,7 @@ class Modelo:
         coste = (Decimal(entrada_tokens) * Decimal(self.tarifa["entrada_usd_millon"])
                  + Decimal(salida_tokens) * Decimal(self.tarifa["salida_usd_millon"])) / 1000000
         uso = {"input_tokens": entrada_tokens, "output_tokens": salida_tokens, "coste_calculado_usd": str(coste),
-               "modelo_resuelto": r.model, "fase": fase}
+               "modelo_resuelto": r.model, "fase": fase, "reintentos_preconexion": reintentos_preconexion}
         if r.status != "completed" or not r.output_text:
             self.registro.finalizar(clave, "incompleta_o_rechazo", coste, uso=uso, request_id=r.id)
             raise RuntimeError("El modelo no completó la salida estructurada; se ha registrado su consumo.")

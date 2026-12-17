@@ -90,11 +90,12 @@ def renderizar_resultado(resultado):
     """Describe solo lo recuperado por código; nunca estima ni completa cifras ausentes."""
     serie, fuente = resultado["serie"], resultado["fuente"]
     unidad = serie.get("unidad") or "no asociada; requiere revisión antes de interpretar el número"
+    etiqueta_unidad = 'Unidad documentada' if serie.get('metadatos_complementarios',{}).get('etiqueta_original') else 'Unidad publicada'
     lineas = ["EVIDENCIA DE UNA CONSULTA CUANTITATIVA", "",
               f"Indicador: {_nombre(serie.get('indicador_nombre'), serie.get('indicador_codigo'))}.",
               f"Territorio: {_nombre(serie.get('territorio_nombre'), serie.get('territorio_codigo'))}.",
               f"Fuente: {fuente.get('titulo') or fuente.get('fuente_id')}; institución: {fuente.get('institucion') or 'no indicada'}.",
-              f"Frecuencia: {frecuencia_texto(serie.get('frecuencia'))}.", f"Unidad publicada: {unidad}.",
+              f"Frecuencia: {frecuencia_texto(serie.get('frecuencia'))}.", f"{etiqueta_unidad}: {unidad}.",
               f"Año base explícito: {serie.get('anio_base') or 'no indicado en el campo de base; consultar definición y notas'}.",
               f"Rango solicitado: {resultado['desde']} a {resultado['hasta']}."]
     for campo, etiqueta in (("sexo", "Sexo"), ("edad", "Edad"), ("fuente_estadistica", "Fuente estadística interna")):

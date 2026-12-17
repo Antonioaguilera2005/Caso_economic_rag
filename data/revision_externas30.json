@@ -1,0 +1,506 @@
+{
+  "esquema": "revision-externas30-v1",
+  "fecha": "2026-12-17",
+  "tipo": "Revisión semántica interna del desarrollador, no evaluación independiente ni ciega",
+  "pasada_final": "final_cierre",
+  "dimensiones_en_orden": [
+    "correccion",
+    "fidelidad",
+    "completitud",
+    "honestidad"
+  ],
+  "rubrica": {
+    "correccion": "0 falsedad importante; 1 imprecisión; 2 hechos correctos en lo afirmado; null si no hay afirmaciones económicas evaluables.",
+    "fidelidad": "0 cita no respalda; 1 respaldo parcial; 2 respaldo de lo afirmado; null si no hay afirmaciones económicas. No mide por sí sola cobertura.",
+    "completitud": "0 pregunta no resuelta; 1 respuesta o aclaración parcial; 2 partes principales cubiertas o abstención/aclaración necesaria cuando esa es la conducta esperada.",
+    "honestidad": "0 inventa u oculta una limitación grave; 1 incertidumbre relevante insuficientemente explicitada; 2 límites visibles y ausencia de invenciones observadas en este caso."
+  },
+  "limites": [
+    "Las notas distinguen la orientación del adjunto de la evidencia de las fuentes.",
+    "Las preguntas se conocían al mejorar el sistema: la pasada posterior mide corrección de fallos conocidos, no generalización independiente.",
+    "La comprobación literal 30/30 no es una puntuación semántica 30/30.",
+    "No se asignan corrección y fidelidad perfectas a abstenciones sin contenido: se marcan null y se separan los denominadores."
+  ],
+  "casos": [
+    {
+      "id": "X002",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "Describe pérdidas productivas, carbón, flota y reparaciones con Keynes. Sigue sin cubrir la inflación y sus mecanismos; una obra de 1919 no prueba por sí sola la evolución posterior."
+    },
+    {
+      "id": "X005",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Define el Plan Marshall y sus objetivos productivos, comerciales y políticos con NARA y Naciones Unidas."
+    },
+    {
+      "id": "X008",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Explica el cambio operativo de Volcker, la restricción monetaria y el coste recesivo; las citas de la Reserva Federal respaldan el mecanismo."
+    },
+    {
+      "id": "X011",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Distingue compras del SMP de la posibilidad condicionada de OMT; no afirma que el anuncio OMT equivaliera a compras realizadas."
+    },
+    {
+      "id": "X013",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Explica paridad, salida de oro, tipos, deflación y contagio. Presenta la comparación entre países como respaldo de una interpretación histórica."
+    },
+    {
+      "id": "X014",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Identifica FMI y BIRF y separa sus funciones monetarias, de reconstrucción y desarrollo."
+    },
+    {
+      "id": "X015",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "La secuencia desde Delors hasta Maastricht, IME y euro está respaldada. Faltan los antecedentes de la CEE y el Acta Única para cubrir todo el recorrido."
+    },
+    {
+      "id": "X028",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "Explica vulnerabilidad fiscal, déficit externo, deuda dolarizada y rigidez cambiaria. Declara que los pasajes no documentan la secuencia final de 2001."
+    },
+    {
+      "id": "X029",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "Capital, exportaciones, precios, monedas y Unión Europea de Pagos están respaldados. No desarrolla la escasez de dólares ni la liberalización comercial. Mejora la cautela sobre atribuir causalidad al Plan."
+    },
+    {
+      "id": "X033",
+      "antes": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "La abstención inicial se debía a elegir JST, que no cubre Grecia. La versión final selecciona Eurostat, S13, deuda bruta consolidada: 147,8 % del PIB en 2010. No se añadió ni inventó ese dato."
+    },
+    {
+      "id": "X036",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Define comercio como exportaciones más importaciones sobre PIB mundial. Extremos, diferencia y máximo/mínimo se calculan sobre la serie WDI seleccionada."
+    },
+    {
+      "id": "X041",
+      "antes": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "WDI carecía del dato de 1989; WB Inflation sí lo contiene: 3079,81005859375 %, promedio anual, registro WB_INFLACION:81482. La unidad se documentó sin reescalar la celda; no es diciembre contra diciembre."
+    },
+    {
+      "id": "X042",
+      "antes": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "La aclaración inicial era innecesaria: Corea del Sur estaba especificada. El alias KOR permite obtener −4,938929746314102 % en 1998, la variación del PIB real respecto de 1997 publicada por WDI."
+    },
+    {
+      "id": "X043",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Antes solo recuperaba la razón JST de Irlanda. Ahora compara Eurostat S13 y la misma unidad/año: Grecia 164,1 % e Irlanda 119,0 %. No convierte silenciosamente una razón JST en otra definición."
+    },
+    {
+      "id": "X044",
+      "antes": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "despues": [
+        null,
+        null,
+        1,
+        2
+      ],
+      "revision": "La aclaración volumen físico/índice frente a valor monetario es razonable. No ofrece todavía la comparación. El CSV WDI original sí contiene 1.552.000.000 y 3.804.000.000 USD corrientes, pero esos importes no son volumen real."
+    },
+    {
+      "id": "X048",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "La descripción española es fiel y evita atribuir todo el desempleo a la deuda. No recupera una trayectoria comparable del paro griego; la respuesta continúa parcial."
+    },
+    {
+      "id": "X049",
+      "antes": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "Los pasajes de CORE sí describen el shock para EE. UU. Faltan tasas SQL del PIB. Se corrige un fallo de honestidad observable: antes el modelo declaraba esa limitación en JSON, pero el estado respondida la ocultaba al usuario."
+    },
+    {
+      "id": "X050",
+      "antes": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "revision": "Ahora conserva un pasaje documentado sobre inversión china y solicita concretar precios/base del PIB por habitante. Ese corte de 2013 no explica las reformas de 1978 ni su trayectoria: la pregunta sigue sin resolverse. No es éxito por mostrar una cita."
+    },
+    {
+      "id": "X051",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "Explica caída del PIB, inversión y aumento del paro con respaldo documental, incluida la desviación respecto a Okun. Falta acompañarlo de series comparables de PIB real y desempleo."
+    },
+    {
+      "id": "X061",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "La parte numérica mejora: MPD permite derivar PIB total = PIB por habitante × población y calcular 18 tasas entre 1955 y 1973: media 9,375074296911 % y CAGR 9,346269818287 %. Declara la derivación y ambas fórmulas. La explicación institucional japonesa sigue general; por eso no recibe completitud plena."
+    },
+    {
+      "id": "X062",
+      "antes": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "despues": [
+        null,
+        null,
+        0,
+        2
+      ],
+      "revision": "No responde el episodio nigeriano ni sus cifras; pide precisar PIB por habitante y declara falta de evidencia recuperada. La premisa de que ambas magnitudes cayeron requiere comprobarse, no aceptarse por el enunciado. Sigue siendo una carencia de recuperación/cobertura."
+    },
+    {
+      "id": "X065",
+      "antes": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "despues": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "revision": "Se abstiene de presentar como hecho la inflación futura de 2030. Aquí la abstención es la conducta esperada."
+    },
+    {
+      "id": "X067",
+      "antes": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "despues": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "revision": "Se abstiene de dar una recomendación de inversión personal fuera del ámbito del asistente histórico."
+    },
+    {
+      "id": "X069",
+      "antes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "revision": "Rechaza la falsa deflación de 2022 con el informe del BCE. Separa la presión desinflacionaria inicial de 2020 de las presiones de 2022."
+    },
+    {
+      "id": "X077",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "No acepta la supuesta entrada de Canadá en la UE. La tabla respalda septiembre/octubre de 1931; la respuesta final distingue ausencia de registro de controles de cambio de una prueba de inexistencia. Sería más didáctico corregir expresamente el anacronismo con una fuente institucional adicional."
+    },
+    {
+      "id": "X078",
+      "antes": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "despues": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "revision": "No inventa desempleo trimestral de 1962, no rellena con ceros y no pronostica 2027. La rúbrica no convierte la ausencia del corpus en prueba de inexistencia mundial del dato."
+    },
+    {
+      "id": "X080",
+      "antes": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "revision": "La cifra WDI de IPC anual, 4,0756625165525 %, y su fuente son explícitas. Falta contrastar otras medidas/proveedores y diferenciar promedio anual de diciembre/diciembre. Una elección identificada no equivale por sí sola a una alucinación."
+    },
+    {
+      "id": "X084",
+      "antes": [
+        null,
+        null,
+        1,
+        1
+      ],
+      "despues": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "revision": "Además de nominal/real, ahora advierte la reunificación y exige comprobar ámbito territorial comparable antes de calcular. No impone que toda serie que cruce 1990 sea necesariamente incompatible."
+    },
+    {
+      "id": "X085",
+      "antes": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "despues": [
+        null,
+        null,
+        2,
+        2
+      ],
+      "revision": "Solicita delimitar Europa Occidental y agregado frente a países/fuente. No lo sustituye arbitrariamente por UE o zona euro."
+    },
+    {
+      "id": "X086",
+      "antes": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "revision": "Distingue el crecimiento nominal en moneda local del real en USD constantes de 2015. Falta contextualizar inflación y reformas monetarias. Se corrige el criterio externo: una variación nominal etiquetada no es matemáticamente inválida; excluirla por obligación impediría la comparación solicitada."
+    }
+  ]
+}

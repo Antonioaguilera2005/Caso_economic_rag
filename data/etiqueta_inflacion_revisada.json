@@ -1,0 +1,66 @@
+{
+  "esquema": "etiqueta-inflacion-v1",
+  "fecha_revision": "2026-12-17",
+  "fuente_id": "WB_INFLACION",
+  "sha256_datos": "03627f4c9063c79f252bad3ae3d6b851627977be690e9db0c220b08b2e139260",
+  "variable": "hcpi_a",
+  "frecuencia": "A",
+  "etiqueta_original": "Inflation",
+  "campo_original": "Indicator Type",
+  "reglas": {
+    "hcpi_a": {
+      "etiqueta_original": "Inflation",
+      "concepto": "Inflación general del IPC",
+      "celda_unidad_agregado": "Aggregate!A3"
+    },
+    "ccpi_a": {
+      "etiqueta_original": "Inflation",
+      "concepto": "Inflación subyacente del IPC",
+      "celda_unidad_agregado": "Aggregate!A30"
+    },
+    "fcpi_a": {
+      "etiqueta_original": "Inflation",
+      "concepto": "Inflación de alimentos",
+      "celda_unidad_agregado": "Aggregate!A42"
+    },
+    "ecpi_a": {
+      "etiqueta_original": "Inflation",
+      "concepto": "Inflación de energía",
+      "celda_unidad_agregado": "Aggregate!A54"
+    },
+    "ppi_a": {
+      "etiqueta_original": "Inflation",
+      "concepto": "Inflación de precios de producción",
+      "celda_unidad_agregado": "Aggregate!A66"
+    },
+    "def_a": {
+      "etiqueta_original": "Rate",
+      "concepto": "Variación del deflactor del PIB",
+      "celda_unidad_agregado": "Aggregate!A78"
+    }
+  },
+  "nombre_original": "Headline Consumer Price Inflation",
+  "nota_original": "Annual average inflation",
+  "unidad_interpretada": "%",
+  "metodo": "Inflation y Rate clasifican el indicador; no son unidades físicas. Se documenta la lectura porcentual de las seis tasas anuales mediante las definiciones y gráficos metodológicos de la misma medida y las celdas (percent) de sus agregados en el Excel actual. Es una interpretación dimensional documentada, no una transcripción de una unidad del encabezado nacional. Se conserva el dato sin convertirlo.",
+  "limite": "El documento metodológico es de 2021; el Excel corresponde a la descarga de 2026. El artículo documenta las medidas de inflación y su escala. La clasificación de cada hoja procede del Excel actual; no se trasladan sus cifras, cobertura ni todos los tipos de variables de la versión de 2021 (por ejemplo, la tabla antigua describe PPI_A como índice).",
+  "documento": {
+    "url": "https://documents1.worldbank.org/curated/en/287091627411399489/pdf/One-Stop-Source-A-Global-Database-of-Inflation.pdf",
+    "sha256": "e0d033dd2243fb12e9c1c97f045dea4fd7ee31bf4b4e7ccf907a497f68bd0ab1",
+    "ruta": "data/raw/metadatos/inflacion/WP9737.pdf"
+  },
+  "procedencia": [
+    {
+      "registro_id": "WB_INFLACION_METODO:25",
+      "pagina": 25,
+      "cita_literal": "Headline consumer price inflation, annual",
+      "titulo": "One-Stop Source: A Global Database of Inflation, Table 3"
+    },
+    {
+      "registro_id": "WB_INFLACION_METODO:31",
+      "pagina": 31,
+      "cita_literal": "Percent",
+      "titulo": "One-Stop Source: A Global Database of Inflation, Figure 1: global annual headline CPI inflation"
+    }
+  ]
+}

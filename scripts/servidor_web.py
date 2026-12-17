@@ -1,4 +1,4 @@
-"""Interfaz local del RAG; la clave permanece en el servidor y cada sesión tiene límite."""
+"""Interfaz del RAG conectada directamente a la API; sin presupuesto de usuario."""
 
 import argparse
 import json
@@ -6,7 +6,6 @@ import time
 import uuid
 from contextlib import closing
 from datetime import datetime, timezone
-from decimal import Decimal, InvalidOperation
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
@@ -20,6 +19,7 @@ try:
     from .descargar_fuentes import huella
     from .llm_rag import Modelo, Registro
     from .rag_economico import Rag
+    from .errores_api import diagnosticar
 except ImportError:
     from comprobar_openai import Configuracion, cargar_configuracion
     from construir_csv_maestro import RAIZ, PROCESADOS
@@ -27,6 +27,7 @@ except ImportError:
     from descargar_fuentes import huella
     from llm_rag import Modelo, Registro
     from rag_economico import Rag
+    from errores_api import diagnosticar
 
 WEB = RAIZ / "web"
 ARCHIVOS = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"), "/style.css": ("style.css", "text/css"),
@@ -34,32 +35,21 @@ ARCHIVOS = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javasc
 
 
 class Aplicacion:
-    def __init__(self, permitir_api=False, presupuesto_maximo=Decimal("1.00")):
-        if not presupuesto_maximo.is_finite() or not 0 < presupuesto_maximo <= 10:
-            raise ValueError("El presupuesto máximo debe estar entre cero y diez USD.")
-        self.permitir_api, self.presupuesto_maximo = permitir_api, presupuesto_maximo
+    def __init__(self, solo_cache=False):
+        self.solo_cache = solo_cache  # Modalidad de pruebas por CLI; no es una opción de la página.
         self.sesiones = {}
 
     def configuracion(self):
-        return {"aplicacion": "memoria-economica", "permite_api": self.permitir_api,
-                "presupuesto_maximo_usd": str(self.presupuesto_maximo), "alcance": "Historia económica desde 1900; cobertura según fuente"}
+        return {"aplicacion": "memoria-economica", "conexion": "api_directa" if not self.solo_cache else "cache_de_pruebas",
+                "alcance": "Historia económica desde 1900; cobertura según fuente"}
 
     def crear(self, datos):
-        api = datos.get("autorizar_api", False)
-        if type(api) is not bool or (api and not self.permitir_api):
-            raise ValueError("El servidor no permite consumo de API en esta sesión.")
-        try:
-            limite = Decimal(str(datos.get("presupuesto_usd", "0.50")))
-        except InvalidOperation:
-            raise ValueError("Presupuesto inválido.") from None
-        if not limite.is_finite() or not 0 < limite <= self.presupuesto_maximo:
-            raise ValueError("El presupuesto supera el máximo permitido o no es positivo.")
         if len(self.sesiones) >= 50:
             raise ValueError("Se ha alcanzado el límite de sesiones del servidor; exporta tu conversación antes de reiniciarlo.")
         sid = uuid.uuid4().hex
-        self.sesiones[sid] = {"sesion": "web_"+sid, "autorizar_api": api, "presupuesto_usd": str(limite),
+        self.sesiones[sid] = {"sesion": "web_"+sid, "autorizar_api": not self.solo_cache,
                               "coste_o_reserva_usd": "0", "turnos": [], "solicitudes": {}}
-        return {"id": sid, "autorizar_api": api, "presupuesto_usd": str(limite), "coste_o_reserva_usd": "0"}
+        return {"id": sid}
 
     def obtener(self, sid):
         if not isinstance(sid, str) or sid not in self.sesiones:
@@ -84,7 +74,7 @@ class Aplicacion:
         config = cargar_configuracion() if s["autorizar_api"] else Configuracion(clave="")
         historial = [{"pregunta": t["pregunta"], "respuesta": t["respuesta"][:1800]} for t in s["turnos"][-4:]]
         inicio = time.perf_counter()
-        with closing(Registro(s["sesion"], config.modelo_chat, Decimal(s["presupuesto_usd"]))) as registro:
+        with closing(Registro(s["sesion"], config.modelo_chat, None)) as registro:
             try:
                 with closing(Rag(Modelo(config, registro, s["autorizar_api"]))) as rag:
                     resultado = rag.preguntar(pregunta, historial)
@@ -103,14 +93,13 @@ class Aplicacion:
         guardar_json(carpeta / f"{len(s['turnos'])+1:03d}.json", resultado)
         s["turnos"].append(resultado)
         publica = {k: resultado[k] for k in ("pregunta", "estado", "respuesta", "redaccion", "evidencias", "consultas", "limites", "segundos")}
-        publica["presupuesto"] = {"presupuesto_usd": s["presupuesto_usd"], "coste_o_reserva_usd": s["coste_o_reserva_usd"]}
         s["solicitudes"][identificador].update(estado="completada", resultado=publica)
         return publica
 
     def exportar(self, sid, formato):
         s = self.obtener(sid)
         if formato == "json":
-            return json.dumps({k: s[k] for k in ("sesion", "autorizar_api", "presupuesto_usd", "coste_o_reserva_usd", "turnos")}, ensure_ascii=False, indent=2).encode(), "application/json"
+            return json.dumps({k: s[k] for k in ("sesion", "coste_o_reserva_usd", "turnos")}, ensure_ascii=False, indent=2).encode(), "application/json"
         bloques = ["# La memoria económica", "Conversación completa con evidencias; las respuestas se conservan tal como se generaron."]
         for n, turno in enumerate(s["turnos"], 1):
             bloques.extend([f"## Pregunta {n}", turno["pregunta"], f"Estado: {turno['estado']}", turno["respuesta"]])
@@ -167,12 +156,8 @@ def controlador(aplicacion):
             if not self.origen_valido():
                 return self.responder(403, {"error": "Origen no permitido."})
             datos = {}
-            def fallo(mensaje, estado=400):
-                carga = {"error": mensaje, "tipo": "error_ejecucion"}
-                if isinstance(datos, dict) and isinstance(datos.get("sesion"), str) and datos["sesion"] in aplicacion.sesiones:
-                    s = aplicacion.sesiones[datos["sesion"]]
-                    carga["presupuesto"] = {"presupuesto_usd": s["presupuesto_usd"], "coste_o_reserva_usd": s["coste_o_reserva_usd"]}
-                self.responder(estado, carga)
+            def fallo(mensaje, estado=400, tipo="error_ejecucion"):
+                self.responder(estado, {"error": mensaje, "tipo": tipo})
             try:
                 longitud = int(self.headers.get("Content-Length", "0"))
                 if not 0 < longitud <= 16384:
@@ -187,7 +172,11 @@ def controlador(aplicacion):
             except (ValueError, RuntimeError) as error:
                 fallo(str(error))
             except APIStatusError as error:
-                fallo(f"El proveedor devolvió HTTP {error.status_code}. No se reintenta automáticamente; revisa el consumo antes de repetir.", 502)
+                info = diagnosticar(error)
+                carpeta = PROCESADOS / "alertas_api"
+                carpeta.mkdir(parents=True, exist_ok=True)
+                guardar_json(carpeta / (uuid.uuid4().hex+".json"), {"fecha_utc": datetime.now(timezone.utc).isoformat(), **info})
+                fallo(info["error"], info["http"], info["tipo"])
             except APIConnectionError:
                 fallo("No se pudo confirmar la solicitud al proveedor. No se repite automáticamente; revisa el consumo antes de continuar.", 502)
             except Exception as error:
@@ -204,12 +193,12 @@ def controlador(aplicacion):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--puerto", type=int, default=8080)
-    p.add_argument("--permitir-api", action="store_true", help="Permite al usuario activar nuevas solicitudes con presupuesto desde la interfaz.")
-    p.add_argument("--presupuesto-maximo-usd", type=Decimal, default=Decimal("1.00"))
+    p.add_argument("--permitir-api", action="store_true", help=argparse.SUPPRESS)  # Compatible con el comando anterior.
+    p.add_argument("--solo-cache", action="store_true", help="Modalidad de pruebas sin llamadas nuevas; por defecto se utiliza la API directamente.")
     args = p.parse_args(argv)
     if not 1024 <= args.puerto <= 65535:
         p.error("El puerto debe estar entre 1024 y 65535.")
-    app = Aplicacion(args.permitir_api, args.presupuesto_maximo_usd)
+    app = Aplicacion(solo_cache=args.solo_cache)
     with HTTPServer(("127.0.0.1", args.puerto), controlador(app)) as servidor:
         print(f"La memoria económica: http://127.0.0.1:{args.puerto} — Ctrl+C para terminar.", flush=True)
         try:

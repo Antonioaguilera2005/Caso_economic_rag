@@ -1,18 +1,18 @@
 # Ejecución y guion de la demostración
 
-**Versión comprobada: 16 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente.
+**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Cambios y evaluación actual](24_evaluacion_externa_y_web_directa.md).
 
 ## Arranque en este ordenador
 
 Desde la carpeta del proyecto:
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/servidor_web.py --puerto 8080 --permitir-api
+.\.venv\Scripts\python.exe scripts/servidor_web.py --puerto 8080
 ```
 
 Abrir `http://127.0.0.1:8080`. La página `http://127.0.0.1:8080/arquitectura` sirve para explicar el diseño. Si el puerto ya está ocupado por esta aplicación, utilizar la instancia abierta o detenerla con Ctrl+C en su terminal antes de arrancar otra.
 
-La casilla **Permitir nuevas respuestas con API** aparece desmarcada. Así solo se reutilizan solicitudes compatibles guardadas. Si falta un vector o una respuesta compatible, se muestra un error de ejecución; eso no significa que el corpus carezca de la información. Para preguntas nuevas, marcar la casilla antes de la primera pregunta y fijar el presupuesto, por ejemplo 0,50 USD. El límite es por sesión, no para el conjunto de todas las conversaciones que se creen. El servidor permite por defecto un máximo de 1 USD por sesión.
+Escribir y enviar la pregunta. La web está conectada a la API por defecto, sin casillas ni presupuesto por sesión. La caché evita repetir llamadas compatibles; las preguntas nuevas consumen la API automáticamente. El registro interno conserva costes, reservas y estado de cada solicitud. El modo `--solo-cache` es una opción técnica de pruebas del servidor, no un paso para utilizar la web normal.
 
 La clave debe estar en `.env`, en `OPENAI_API_KEY`; el modelo configurado debe coincidir con `gpt-6.2-sol` y los embeddings con `text-embedding-3-large`. La clave no se introduce en la página, no se copia al repositorio y no se incluye en las exportaciones. Una clave y el crédito disponible se comprueban al llamar al proveedor; tener un `.env` no garantiza que la cuenta permita solicitudes.
 
@@ -74,9 +74,9 @@ Con la instantánea completa:
 .\.venv\Scripts\python.exe scripts/auditar_preparacion_entrega.py
 ```
 
-Se esperan 223 pruebas y ninguna ficha pendiente de unidad en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz, comprobar la conexión y una pregunta conocida; una respuesta desde caché no verifica la disponibilidad actual de la API. Reservar crédito para las preguntas desconocidas.
+Se esperan 243 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. El 17 de diciembre se comprobó también una pregunta nueva de deuda griega de 2011 mediante la web y API reales, con tabla, cita y exportación completa.
 
-Para una comprobación gratuita el mismo día y con la caché de esta versión: abrir **Préstamos en Alemania** en una conversación nueva, mostrar la tabla y desplegar **Fuente E01**. Otra conversación nueva puede comprobar la abstención con «Según JST R6, ¿cuál es tloans de China en 2020?». Explicar que son pruebas conocidas, no preguntas del profesor.
+Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la deuda pública de Grecia en 2010?», mostrar la tabla y desplegar **Fuente 1**. La caché debe coincidir con fecha, historial, código de preparación y prompts; no se promete coste cero otro día. Otra conversación nueva puede comprobar la abstención con «Según JST R6, ¿cuál es tloans de China en 2020?». Explicar que son pruebas conocidas, no preguntas del profesor. Si falta crédito, la interfaz muestra un aviso específico y no lo presenta como falta de evidencia económica.
 
 ## Explicación inicial de cinco minutos
 
@@ -87,7 +87,7 @@ Para una comprobación gratuita el mismo día y con la caché de esta versión: 
 | 1:30–2:20 | Embeddings: búsqueda semántica multilingüe y léxica, RRF, 600/80 tokens, metadatos y vecinos para contexto. Los vectores localizan textos y fichas; SQL recupera los números. |
 | 2:20–3:10 | Responsabilidad del único LLM: interpretar y redactar. El código valida dimensiones, ejecuta SQL, calcula con Decimal y comprueba citas y cifras. Puede haber una corrección acotada. |
 | 3:10–4:10 | Consulta conocida: enseñar país, periodo, unidad original, referencia y evidencia. Explicar por qué DM puede ser unidad de cuenta de una serie moderna sin afirmar que sea la moneda en circulación. |
-| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 223 pruebas y 22 casos internos de una evaluación independiente. Enseñar copia completa y exportación. |
+| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 243 pruebas y 30 preguntas revisadas de una evaluación independiente. Enseñar copia completa y exportación. |
 
 La fotografía de referencia orienta la presentación, pero sus modelos, cantidades de datos y tamaño de fragmento no son requisitos del enunciado. Deben explicarse las decisiones y resultados reales de este sistema.
 
@@ -103,4 +103,4 @@ La plantilla y las cinco preguntas todavía no se han aportado a esta fase. No s
 
 ## Cierre de la entrega
 
-La versión publicada incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, documentación de decisiones, arquitectura y esta guía. Queda facilitar los datos fuera de Git si se necesita otro equipo y completar el registro oficial de las preguntas reales. Los resultados pequeños de la revisión están en [resumen_entrega.json](../data/resumen_entrega.json); los GB de datos y las credenciales se gestionan por separado.
+La versión incluye aplicación, CLI, prompts, inventario, curaciones, pruebas, documentación de decisiones, arquitectura y esta guía. Queda facilitar los datos fuera de Git si se necesita otro equipo y completar el registro oficial de las preguntas reales. La [evaluación actual](../data/resumen_externas30.json) y la [revisión íntegra de las 30 preguntas](evaluaciones/revision_externas30.md) distinguen resultados completos, carencias y honestidad. Los GB de datos y las credenciales se gestionan por separado.

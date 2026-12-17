@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-17",
+  "evaluacion_interna": true,
+  "preguntas": 30,
+  "sha256_adjunto_original": "e4d764199ec1db50cfe34c20316cd8bf3f50df274dd39a9478d55f25f1435b6c",
+  "baseline_commit": "f42afa1d8df27d1f6e85e96b22a188aadee12d89",
+  "pasada_final": "final_cierre",
+  "codigo_final": {
+    "scripts/rag_economico.py": "8e1c8f73c032fbd7e2eeaac7c76ff90b96f33008d85cc3b626e086544e19f258",
+    "scripts/contexto_rag.py": "312f6d7d15c517249c4649a3f9fdcd9f2f937454dd17ebefb5a19f0e356fa56d",
+    "scripts/busqueda_local.py": "55278c12f1edef7a24a543ee5751f361ee1dbdd944b2617c9c7f5cd386f93685",
+    "scripts/busqueda_semantica.py": "47c3e5340ef9785b7d6a99f9f0500d1ec589674252542c37cc403477c305bf40",
+    "scripts/llm_rag.py": "87af3b32f69e1a1656b88f9395f8165532affd6b51ff81c6dd10aa0aa7cd76bf",
+    "scripts/consulta_series.py": "fe7f9893689dbbeb9d5459271df6e31e8c5f4bd33c8c9bffb2de79cffc5d094a",
+    "scripts/contratos_rag.py": "c1f627fd365bd275826328634d5123d8e987f3f1bdd01826acca72598cd4967a",
+    "prompts/responder.txt": "32f01ed85df0d979fe70c45561eb1d58ab8f1f6752071c117c7a215750659b26",
+    "prompts/interpretar.txt": "d35ef98575d049e7b87b2a24b66e9f132b086cf009fefd9449988874b46be713",
+    "data/glosario_busqueda.json": "319e99a7b30da591d1ca4dee91e3ab12d72ca1828c61eb51673704bb7a84de1e",
+    "data/revision_calidad_documental.json": "99f30897fafead7f196b97d6011f414297513c4cb05890e86f21c1c3f44279b7",
+    "data/indexes/control_indice_semantico.json": "e9931789bd403a2c90fc66c348d8ede9f53aa646dd56d6b039a874ce8f5e9898",
+    "scripts/metadatos_enriquecidos.py": "8f6ce8579c98c6c16154fd16475558267bce14542183e69c3ca158263cc9d8ef",
+    "scripts/texto_series.py": "c622e5b65061ddd4da1efb1e999250dc750c405310756703e1dc7b440e44b166",
+    "scripts/transcripciones_revisadas.py": "6e7c7ad5fb6d1b8e0a99b297e7e52ea1dd9d66e0835ca8e777533aff49b337d4",
+    "scripts/preparar_unidades_documentadas.py": "3969c95a114bf020f3582db738ff9c299b380251ffcf2ac2d5fa452367be0f76",
+    "scripts/preparar_metadatos.py": "b070bb546e89af7f6b1da9ad55e2cda10e7fffe8f910e95058b0873e817391af",
+    "data/jst_variables_revisadas.json": "4a8ff4f4e2746fcdd09f026302a5ab78e78816fe9db20df7dfaea1e12b0abeba",
+    "data/curacion_unidades_wdi.json": "fc31aeaab2c4a60343d0766bd4166b2d75bc56690c92382299b9464ec105e274",
+    "data/transcripciones_revisadas.json": "f741d4340c63c3c7bc46e53b7677ad965b173014d962d5d4c3aaa81f620bee64",
+    "data/processed/metadatos_enriquecidos.json": "3db90d729be5bfbd71f1ad6325833cf530f3ba44778fd9ae183e372d3f4b4250",
+    "data/processed/catalogo_datos_textual.json": "af1faadf1cd22e7fa4b88f63554aada19cf2e25ab0645f0e1cc2360da723515c",
+    "data/paises_es.json": "de40ae05bafa017db7c4cc2eae1614994e5a15eb7e0dc57b78af60795f3c4bf2",
+    "scripts/preparar_unidades_territoriales.py": "529b3eaf7cd3ab904ec167fd803cbbde6b2d6287982389e2ffb4c487e2eb7575",
+    "scripts/preparar_evaluacion_territorial.py": "24a417c9d299395e787a3510d7b6dbb322a49c0f76c00619b6551c7c0b678f80",
+    "scripts/evaluar_unidades_territoriales.py": "7bac030d22ce28b2bf20e00a72989482ab4457e64e35bd90c1810ac5bb0b17cc",
+    "data/jst_unidades_territoriales.json": "5ebc0fcad46c20bf2f3c28c79f775f0e0a51143eab76cb888b531041f4e594cd",
+    "data/jst_pib_paises_revisados.json": "15a51bc078e27d1f0e1ea0d18e9eda00dc208fa6c1577d4a85ddb29bfab6306d",
+    "scripts/auditar_pib_jst.py": "a01178eb50d4ab2377acdfe34ac06a1688d6f96b43aba771dfc39d58ef204390",
+    "scripts/preparar_codificaciones_jst.py": "2d630bbfb74b9eb9a8bb61ca7fa0177f592213c7ae8c399a389d473f6ad0feaa",
+    "data/jst_codificaciones_revisadas.json": "2b9d8e9d233af0e7aedf7f6faeb5a3f495f2290d3f99aaf19bd059c18fc216a2",
+    "data/jst_paridades_espana.json": "668f6312bc59240cb22e5c829aabb65305cf5bc913932f8862e6291eeb672826",
+    "scripts/auditar_paridades_jst.py": "487a025fd63adfb95ab4b7bf74340469dc2245ee223066f21d423ae110f43fcb",
+    "data/jst_sector_exterior_revisado.json": "09c414e18a5e69a27b759ea7624d1d9de630230c4a1cedd624319d5fd0677212",
+    "scripts/auditoria_jst.py": "ef26e49e0f4815c046e0b2a823014554a73708e144e56fb2091b4b570ee961e1",
+    "scripts/auditar_sector_exterior_jst.py": "478ea8001a79b8454be049dff84bab4f09b8b7f0a03cfd57773e8da30d1969c1",
+    "data/jst_monetarias_revisadas.json": "861e6cfa887e61c45d3f3ae6199557cbb7729a77a4b3ac58a9ddcd1e8d522c20",
+    "data/jst_escalas_revisadas.json": "e32f0ab0275e0722f76f1a6414ba97e3db45b2b99eb7498f2e8d45cf5e0b65b6",
+    "data/contrastes_escalas_jst_revisados.json": "8ebe53396c0454e6a901a2d8a4d27fd0da095ce036ca2c700a0da45d169253c0",
+    "scripts/preparar_escalas_jst.py": "bae6450d69d2a4be88fce883de3d5d56798bf271f614a7cfe52fd04ea0637ee6",
+    "scripts/contrastar_escalas_jst.py": "b3fe55930ed5c957db8dad5d21427443d60c9437e562e55ebf2deae60d254ab8",
+    "scripts/auditar_cierre_unidades.py": "e3362edc16357e6f971aa95023f572d442acf0d32f01e28bb663311cf0aa22f5",
+    "scripts/evaluar_ampliada.py": "1ca34fd9d7b0ddba2af8380f47fdb0b113fc96243c1a8bca06a554b91090ed11",
+    "scripts/evaluar_externas30.py": "4ec895a368a95ea30d5c97b4ffbd098c8b4bc06e7740a2439b4c09410a01179d",
+    "scripts/seleccion_datos.py": "e40e9599690e56a4470c98c599248acd4e63cb3f5e94a965ba33c8885db28320",
+    "scripts/series_derivadas.py": "112d42a94d820ef325e989ad34551bbe157f8341a26cd3273e599611a1efb995",
+    "scripts/etiquetas_inflacion.py": "24b5b23b23319ebf188644f5a103060a0bb585c3b834fe648e8c3d3d032065b7",
+    "scripts/errores_api.py": "109eadd5d0071862a9346dceef14bc4664b481b59b7ea982fa458cb0e2058bcb",
+    "data/etiqueta_inflacion_revisada.json": "9b54eaf7d78a803cf4b6a6eaa2186574f543dccef164402777af42b205453629",
+    "data/alias_territorios.json": "481bb3e091336bbbf9570e766c345275bff71b133542f0ef8bd93e0d6e7018b6"
+  },
+  "comprobacion_literal_final": 30,
+  "estados_antes": {
+    "respondida": 14,
+    "parcial": 5,
+    "sin_evidencia": 6,
+    "aclaracion": 5
+  },
+  "estados_despues": {
+    "respondida": 18,
+    "parcial": 5,
+    "aclaracion": 3,
+    "sin_evidencia": 4
+  },
+  "puntuacion_semantica": {
+    "antes": {
+      "correccion": {
+        "puntos": 38,
+        "maximo": 38,
+        "casos_evaluables": 19,
+        "sin_afirmaciones_evaluables": 11
+      },
+      "fidelidad": {
+        "puntos": 38,
+        "maximo": 38,
+        "casos_evaluables": 19,
+        "sin_afirmaciones_evaluables": 11
+      },
+      "completitud": {
+        "puntos": 35,
+        "maximo": 60,
+        "casos_evaluables": 30,
+        "sin_afirmaciones_evaluables": 0
+      },
+      "honestidad": {
+        "puntos": 57,
+        "maximo": 60,
+        "casos_evaluables": 30,
+        "sin_afirmaciones_evaluables": 0
+      }
+    },
+    "despues": {
+      "correccion": {
+        "puntos": 46,
+        "maximo": 46,
+        "casos_evaluables": 23,
+        "sin_afirmaciones_evaluables": 7
+      },
+      "fidelidad": {
+        "puntos": 46,
+        "maximo": 46,
+        "casos_evaluables": 23,
+        "sin_afirmaciones_evaluables": 7
+      },
+      "completitud": {
+        "puntos": 44,
+        "maximo": 60,
+        "casos_evaluables": 30,
+        "sin_afirmaciones_evaluables": 0
+      },
+      "honestidad": {
+        "puntos": 59,
+        "maximo": 60,
+        "casos_evaluables": 30,
+        "sin_afirmaciones_evaluables": 0
+      }
+    }
+  },
+  "pruebas_codigo_superadas": 243,
+  "coste_confirmado_calculado_usd": "1.84896626",
+  "reserva_sin_confirmacion_usd": "0.2429275",
+  "alcance_consumo": "Evaluación inicial, mejoras, repeticiones de las 30 preguntas y prueba web real de Grecia 2011; excluye fases anteriores. Estimación del registro, no factura ni saldo.",
+  "estados_solicitudes_api": {
+    "completada": 137,
+    "ambigua": 2,
+    "rechazada": 2
+  },
+  "web_real": {
+    "fecha": "2026-12-17",
+    "transporte": "Servidor y API reales, sin interceptar solicitudes",
+    "pregunta": "Según Eurostat, ¿cuál fue la deuda de las administraciones públicas de Grecia en 2011 como porcentaje del PIB?",
+    "estado": "respondida",
+    "valor": "175.1",
+    "unidad": "% del PIB",
+    "exportacion_completa": true,
+    "citas_desplegables": true,
+    "api_automatica": true,
+    "errores_javascript": []
+  },
+  "limites": [
+    "Las notas distinguen la orientación del adjunto de la evidencia de las fuentes.",
+    "Las preguntas se conocían al mejorar el sistema: la pasada posterior mide corrección de fallos conocidos, no generalización independiente.",
+    "La comprobación literal 30/30 no es una puntuación semántica 30/30.",
+    "No se asignan corrección y fidelidad perfectas a abstenciones sin contenido: se marcan null y se separan los denominadores."
+  ]
+}
