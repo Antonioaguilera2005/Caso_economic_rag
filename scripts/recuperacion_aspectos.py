@@ -22,12 +22,14 @@ def fuentes_por_tema(pregunta,fuentes):
 def paquete_seleccion(candidatos,documentos,max_tokens=18000):
     try:from .contexto_rag import medir_tokens
     except ImportError:from contexto_rag import medir_tokens
+    try:from .geografia_pasajes import mencionados
+    except ImportError:from geografia_pasajes import mencionados
     paquete=[];mapa={}
     for r in candidatos:
         d=documentos[r['documento_id']]
         if d['tipo']!='documental':continue
         alias=f'D{len(paquete)+1:03d}'
-        dato={'documento_id':alias,'titulo':d['titulo'],'texto':d['texto'],
+        dato={'documento_id':alias,'titulo':d['titulo'],'texto':d['texto'],'paises_mencionados':sorted(mencionados(d['texto'])),
               'fuentes':[{'fuente_id':v['fuente_id'],'ubicacion':v.get('ubicacion_inicial',v.get('ubicacion',''))} for v in d['referencias']]}
         propuesto=[*paquete,dato]
         if medir_tokens(propuesto)<=max_tokens and len(json.dumps(propuesto,ensure_ascii=False).encode())<=160000:

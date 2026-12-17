@@ -24,6 +24,8 @@ try:
     from .recuperacion_aspectos import consultas_validas,intercalar_aspectos,fuentes_por_tema,paquete_seleccion,validar_seleccion
     from .catalogo_conceptos import candidatas_conceptuales,evolucion_por_habitante
     from .comparar_consultas import comparar as comparar_territorios
+    from .calculos_usuario import resolver as calcular_enunciado
+    from .geografia_pasajes import validar_ambito
 except ImportError:
     from base_series import conectar_lectura
     from busqueda_semantica import Buscador, entrada_pregunta, vector_pregunta
@@ -40,6 +42,8 @@ except ImportError:
     from recuperacion_aspectos import consultas_validas,intercalar_aspectos,fuentes_por_tema,paquete_seleccion,validar_seleccion
     from catalogo_conceptos import candidatas_conceptuales,evolucion_por_habitante
     from comparar_consultas import comparar as comparar_territorios
+    from calculos_usuario import resolver as calcular_enunciado
+    from geografia_pasajes import validar_ambito
 
 ABSTENCION = "No dispongo de evidencia suficiente para responder"
 PATRON_NUMERO = r"(?<!\w)[+\-−]?\d+(?:[.,]\d+)*(?:[eE][+\-]?\d+)?(?!\w)"
@@ -318,7 +322,7 @@ def candidatos_diversos(rankings, documentos, tipo, maximo):
     return elegidos
 
 
-def validar_redaccion(redaccion, evidencias, cuantitativa=False):
+def validar_redaccion(redaccion, evidencias, cuantitativa=False, pregunta=''):
     indice = {e["evidencia_id"]: e for e in evidencias}
     if redaccion.estado in {"sin_evidencia", "aclaracion"}:
         if redaccion.afirmaciones:
@@ -336,9 +340,10 @@ def validar_redaccion(redaccion, evidencias, cuantitativa=False):
             e = indice.get(cita.evidencia_id)
             if e is None or texto_citable(cita.cita_literal) not in texto_citable(e["texto"]):
                 raise ValueError("Cita desconocida o fragmento literal no presente en su evidencia.")
+            if pregunta:validar_ambito(pregunta,afirmacion.texto,e)
             textos.append(cita.cita_literal)
             tipos.add(e["tipo"])
-            if e["tipo"] in {"dato_sql", "calculo_sql"}:
+            if e["tipo"] in {"dato_sql", "calculo_sql"} or (e['tipo']=='calculo_usuario' and e.get('origen')=='datos_aportados_por_usuario'):
                 textos_sql.append(cita.cita_literal)
             if e["tipo"] == "definicion_categorica":
                 codigos_citados.update(n for n in numeros_literales(cita.cita_literal) if n in e["codigos_clasificacion"])
@@ -368,8 +373,7 @@ def renderizar(redaccion, evidencias, consultas, limites=None):
         lineas.append(redaccion.pregunta_aclaracion)
     else:
         if redaccion.estado == "parcial":
-            lineas.append("La respuesta es parcial. " + redaccion.faltante.strip())
-            lineas.append("Con ese límite, las fuentes respaldan lo siguiente:")
+            lineas.append(redaccion.faltante.strip())
         for a in redaccion.afirmaciones:
             ids = list(dict.fromkeys(c.evidencia_id for c in a.citas))
             usados.extend(ids)
@@ -537,8 +541,13 @@ class Rag:
                 'advertencia':'La consulta interpreta la intención; no acredita hechos ni se incluye como evidencia.'})
         for consulta in consultas:recuperar_aspecto(consulta)
         selecciones=[];candidatos=intercalar_aspectos(originales,grupos)
+        # Ajustar el contexto a la amplitud de la pregunta evita pagar por un
+        # paquete máximo en una consulta puntual. La recuperación inicial y las
+        # búsquedas por aspecto se conservan; no se recortan pasajes por dentro.
+        sencilla = len(plan.objetivos_respuesta) <= 3
+        limite_seleccion = 11000 if sencilla else 18000
         for ronda in range(2):
-            paquete,mapa=paquete_seleccion(candidatos,self.motor.documentos)
+            paquete,mapa=paquete_seleccion(candidatos,self.motor.documentos,max_tokens=limite_seleccion)
             entrada={'pregunta':pregunta,'objetivos_respuesta':plan.objetivos_respuesta,'aspectos_interpretados':plan.busquedas_documentales,'ultima_seleccion':ronda==1,'pasajes':paquete}
             seleccion,consumo=llamar_con_salida_completa(self.modelo,'interpretacion_evidencias',self.seleccionar,entrada,SeleccionEvidencias,1600)
             ids=seleccion.documento_ids
@@ -562,7 +571,10 @@ class Rag:
             for consulta in nuevas:recuperar_aspecto(consulta)
             consultas.extend(nuevas)
             candidatos=intercalar_aspectos(elegidos,grupos)
-        evidencias,contexto=empaquetar(candidatos,self.motor.documentos,self.vecinos_documentales)
+        evidencias,contexto=empaquetar(candidatos,self.motor.documentos,self.vecinos_documentales,
+            max_tokens=5000 if sencilla else 9000,max_pasajes=12 if sencilla else 16)
+        uso['limites_contexto_aplicados']={'tokens_seleccion':limite_seleccion,'tokens_evidencia':5000 if sencilla else 9000,
+            'criterio':'Hasta tres objetivos principales; los pasajes se conservan enteros y con procedencia.'}
         uso['recuperacion_por_aspectos']=auditoria;uso['seleccion_pertinencia']=selecciones
         uso['contexto_inicial']=uso.get('contexto',{});uso['contexto']=contexto
         return evidencias
@@ -613,6 +625,22 @@ class Rag:
         if not pregunta.strip() or len(pregunta) > 4000:
             raise ValueError("La pregunta debe tener entre 1 y 4.000 caracteres.")
         historial = (historial or [])[-4:]
+        ejercicio = calcular_enunciado(pregunta)
+        if ejercicio:
+            evidencia = {'evidencia_id':'E01','tipo':'calculo_usuario','origen':ejercicio['origen'],
+                'texto':ejercicio['texto_evidencia'], 'calculo':ejercicio['calculo'],
+                'referencias':[{'fuente_id':'USUARIO','titulo':'Datos del enunciado y cálculo de la aplicación',
+                    'ubicacion':'pregunta actual; no es una estadística verificada','url_origen':'','pregunta_original':pregunta}]}
+            redaccion = Redaccion(estado='respondida',afirmaciones=[Afirmacion(texto=ejercicio['afirmacion'],
+                citas=[Cita(evidencia_id='E01',cita_literal=ejercicio['texto_evidencia'])])],faltante='',pregunta_aclaracion='')
+            validar_redaccion(redaccion,[evidencia],True)
+            plan = Interpretacion(ruta='numerica',consultas=[],aclaracion='',motivo='Ejercicio con datos del enunciado calculado mediante Decimal; no consulta series históricas.')
+            return {'pregunta':pregunta,'estado':redaccion.estado,'respuesta':renderizar(redaccion,[evidencia],[]),
+                'interpretacion':plan.model_dump(),'interpretacion_propuesta':plan.model_dump(),'redaccion':redaccion.model_dump(),
+                'evidencias':[evidencia],'consultas':[],'limites':[],'historial':historial,'calculos_usuario':[ejercicio['calculo']],
+                'uso_embedding':{'api_utilizada_para_consulta':False},'peticiones_llm':[],
+                'uso_interpretacion':None,'uso_redaccion':None,'uso_correccion':None,'incidencias_resueltas':[],
+                'presupuesto':self.modelo.registro.resumen()}
         with bloquear(RAIZ / "data/indexes/chat_rag.lock"):
             self.modelo.peticiones = []
             candidatas, breves, documentos, uso_embedding = self.preparar(pregunta, historial)
@@ -713,7 +741,7 @@ class Rag:
                         "ni repitas un año de la pregunta como hecho documentado si no está respaldado por la cita. Cantidades y porcentajes siguen requiriendo SQL.")
                 redaccion, uso_respuesta = llamar_con_salida_completa(self.modelo,"redaccion", instrucciones_redaccion, entrada, Redaccion, 4800)
                 try:
-                    validar_redaccion(redaccion, evidencias, plan.ruta in {"numerica", "mixta"})
+                    validar_redaccion(redaccion, evidencias, plan.ruta in {"numerica", "mixta"},contexto_intencion(pregunta,historial))
                 except ValueError as error:
                     error_inicial = str(error)
                     correccion = {**entrada, "borrador_no_validado": redaccion.model_dump(), "error_validacion": error_inicial}
@@ -725,7 +753,7 @@ class Rag:
                         "No redondees ni inventes una magnitud. Añade citas existentes o elimina el detalle no respaldado.")
                     try:
                         corregida, uso_correccion = llamar_con_salida_completa(self.modelo,"correccion_citas", instruccion, correccion, Redaccion, 4800)
-                        validar_redaccion(corregida, evidencias, plan.ruta in {"numerica", "mixta"})
+                        validar_redaccion(corregida, evidencias, plan.ruta in {"numerica", "mixta"},contexto_intencion(pregunta,historial))
                         redaccion = corregida
                         incidencias_resueltas.append({"tipo": "redaccion", "error_detectado": error_inicial, "correccion_validada": True})
                     except ValueError as error_final:

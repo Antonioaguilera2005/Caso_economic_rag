@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "motivo": "Fuentes originales para ampliar cobertura documental; no contienen series estadísticas seleccionadas.",
+  "motivo": "Ampliación de mecanismos macroeconómicos generales y episodios históricos; no contiene respuestas preparadas ni sustituye series estadísticas.",
   "fuentes": [
     {
       "fuente_id": "KEYNES_PAZ_1919_TXT",
@@ -316,6 +316,268 @@
         "2014"
       ],
       "nota_fuente": "Discurso y análisis institucional de 2014; distinguir mecanismos propuestos, datos descriptivos y efectos causales identificados."
+    },
+    {
+      "fuente_id": "SENADO_SMOOTh_1930",
+      "titulo": "The Senate Passes the Smoot-Hawley Tariff",
+      "institucion": "U.S. Senate",
+      "idioma": "en",
+      "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_Smoot_Hawley_Tariff.htm",
+      "temas": [
+        "Smoot-Hawley",
+        "aranceles",
+        "Gran Depresión",
+        "comercio"
+      ]
+    },
+    {
+      "fuente_id": "OCDE_OECE_HISTORIA",
+      "titulo": "The Organisation for European Economic Co-operation (OEEC)",
+      "institucion": "OCDE",
+      "idioma": "en",
+      "url": "https://www.oecd.org/en/about/history/the-organisation-for-european-economic-co-operation-oeec.html",
+      "temas": [
+        "OECE",
+        "OEEC",
+        "Plan Marshall",
+        "reconstrucción europea"
+      ]
+    },
+    {
+      "fuente_id": "RBI_REFORMAS_1991",
+      "titulo": "Assessment of Reforms: India, 1991–2003",
+      "institucion": "Reserve Bank of India",
+      "idioma": "en",
+      "url": "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=333",
+      "temas": [
+        "India",
+        "1991",
+        "balanza de pagos",
+        "reformas"
+      ],
+      "selector_html": {
+        "clase": "tablebg"
+      },
+      "tablas_de_maquetacion": true
+    },
+    {
+      "fuente_id": "BDE_ECONOMIA_1959",
+      "titulo": "El Banco de España en la economía: estabilización y apertura",
+      "institucion": "Banco de España",
+      "idioma": "es",
+      "url": "https://coleccion.bde.es/s/vap_arc/el-banco-de-espana-en-la-economia/",
+      "temas": [
+        "España",
+        "1959",
+        "Plan de Estabilización",
+        "balanza de pagos"
+      ],
+      "selector_html": {
+        "id": "maintext"
+      }
+    },
+    {
+      "fuente_id": "IMF_TRANSICION_2000",
+      "titulo": "Transition Economies: An IMF Perspective on Progress and Prospects",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/external/np/exr/ib/2000/110300.htm",
+      "temas": [
+        "transición",
+        "Unión Soviética",
+        "Rusia",
+        "Europa Oriental",
+        "planificación"
+      ],
+      "tablas_de_maquetacion": true
+    },
+    {
+      "fuente_id": "IMF_ZIMBABWE_2009",
+      "titulo": "IMF Executive Board Concludes 2009 Article IV Consultation with Zimbabwe",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.elibrary.imf.org/view/journals/002/2009/139/article-A003-en.xml",
+      "temas": [
+        "Zimbabue",
+        "hiperinflación",
+        "2008",
+        "producción",
+        "financiación monetaria"
+      ]
+    },
+    {
+      "fuente_id": "IMF_BASICS_PIB",
+      "titulo": "Gross Domestic Product: An Economy’s All",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+      "temas": [
+        "PIB",
+        "nominal",
+        "real",
+        "PPA",
+        "nivel de vida"
+      ],
+      "contenido_desde_primer_h3": true,
+      "contenido_hasta_encabezados": [
+        "Content in this bundle",
+        "References"
+      ]
+    },
+    {
+      "fuente_id": "IMF_BASICS_INFLACION",
+      "titulo": "Inflation: Prices on the Rise",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+      "temas": [
+        "inflación",
+        "IPC",
+        "deflactor",
+        "oferta",
+        "demanda"
+      ],
+      "contenido_desde_primer_h3": true,
+      "contenido_hasta_encabezados": [
+        "Content in this bundle",
+        "References"
+      ]
+    },
+    {
+      "fuente_id": "IMF_BASICS_MONETARIA",
+      "titulo": "Monetary Policy: Stabilizing Prices and Output",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Monetary-Policy",
+      "temas": [
+        "política monetaria",
+        "tipos de interés",
+        "inflación",
+        "tipo de cambio"
+      ],
+      "contenido_desde_primer_h3": true,
+      "contenido_hasta_encabezados": [
+        "Content in this bundle",
+        "References"
+      ]
+    },
+    {
+      "fuente_id": "IMF_BASICS_FISCAL",
+      "titulo": "Fiscal Policy: Taking and Giving Away",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/36-fiscal-policy.htm",
+      "temas": [
+        "política fiscal",
+        "gasto",
+        "impuestos",
+        "estabilizadores automáticos"
+      ],
+      "tablas_de_maquetacion": true
+    },
+    {
+      "fuente_id": "IMF_BASICS_DESEMPLEO",
+      "titulo": "Unemployment: The Curse of Joblessness",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/32-unemployment.htm",
+      "temas": [
+        "desempleo",
+        "paro",
+        "población activa",
+        "ciclo económico"
+      ],
+      "tablas_de_maquetacion": true
+    },
+    {
+      "fuente_id": "IMF_BASICS_ESTRUCTURAL",
+      "titulo": "Structural Policies: Fixing the Fabric of the Economy",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/24_strucutral-policies.htm",
+      "temas": [
+        "reformas estructurales",
+        "productividad",
+        "crecimiento",
+        "instituciones"
+      ],
+      "tablas_de_maquetacion": true
+    },
+    {
+      "fuente_id": "IMF_BASICS_BRECHA",
+      "titulo": "What Is the Output Gap?",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/2013/09/basics.htm",
+      "temas": [
+        "brecha de producción",
+        "PIB potencial",
+        "ciclo económico"
+      ],
+      "tablas_de_maquetacion": true
+    },
+    {
+      "fuente_id": "BOE_ORO_1925",
+      "titulo": "Revisiting the Norman Conquest of $4.86: Britain’s return to gold in 1925",
+      "institucion": "Bank of England",
+      "idioma": "en",
+      "url": "https://www.bankofengland.co.uk/speech/2025/june/andrew-bailey-opening-remarks-at-britains-return-to-the-gold-standard-in-1925-conference",
+      "temas": [
+        "Reino Unido",
+        "patrón oro",
+        "1925",
+        "deflación",
+        "competitividad"
+      ]
+    },
+    {
+      "fuente_id": "STATE_PROTECCION_1930",
+      "titulo": "Protectionism in the Interwar Period",
+      "institucion": "U.S. Department of State, Office of the Historian",
+      "idioma": "en",
+      "url": "https://history.state.gov/milestones/1921-1936/protectionism",
+      "temas": [
+        "Smoot-Hawley",
+        "aranceles",
+        "Gran Depresión",
+        "comercio"
+      ]
+    },
+    {
+      "fuente_id": "IMF_ZIMBABWE_PIN_2009",
+      "titulo": "Public Information Notice: IMF Executive Board Concludes 2009 Article IV Consultation with Zimbabwe",
+      "institucion": "Fondo Monetario Internacional",
+      "idioma": "en",
+      "url": "https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0953",
+      "temas": [
+        "Zimbabue",
+        "hiperinflación",
+        "producción",
+        "2008",
+        "financiación monetaria"
+      ],
+      "contenido_desde_primer_h3": true,
+      "contenido_hasta_encabezados": [
+        "Content in this bundle",
+        "References"
+      ]
+    },
+    {
+      "fuente_id": "OCDE_MARSHALL_1967_PDF",
+      "titulo": "OECD Observer: Marshall Plan, 20th Anniversary (1967)",
+      "institucion": "OCDE",
+      "idioma": "en",
+      "formato": "PDF",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1967/06/oecd-observer-marshall-plan-20th-anniversary_7d2cd1e1/56b87749-en.pdf",
+      "temas": [
+        "OECE",
+        "OEEC",
+        "Plan Marshall",
+        "reconstrucción europea",
+        "comercio",
+        "pagos internacionales"
+      ],
+      "solo_transcripciones_revisadas": true
     }
   ]
 }

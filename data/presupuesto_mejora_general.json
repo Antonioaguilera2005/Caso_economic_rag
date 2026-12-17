@@ -1,0 +1,12 @@
+{
+  "fecha":"2026-12-17",
+  "limite_usuario_eur":"0.40",
+  "techo_total_usd":"0.30",
+  "techo_embeddings_corpus_usd":"0.025",
+  "techo_chat_y_embeddings_preguntas_usd":"0.275",
+  "reparto_final_embeddings":{"fase_inicial_confirmada_usd":"0.00664963","techo_restante_revision_extractos_usd":"0.01835037","nota":"La suma mantiene el máximo conjunto de 0,025 USD; la revisión no reinicia el gasto de la fase inicial."},
+  "usd_por_eur":"1.0711",
+  "fuente_cambio":"https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.es.html",
+  "margen":"0,30 USD equivalen aproximadamente a 0,28 EUR antes de impuestos; con margen fiscal del 21 % y 3 % adicional, aproximadamente 0,35 EUR. No es factura ni saldo.",
+  "reglas":"Embeddings y pruebas tienen techos persistentes separados cuya suma no supera 0,30 USD. No se envían solicitudes que excedan su reserva. Se conservan consumos confirmados e inciertos; no hay reenvíos automáticos de solicitudes ambiguas. Descarga, JSON y pruebas locales sin API no consumen crédito."
+}

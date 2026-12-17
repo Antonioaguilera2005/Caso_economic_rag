@@ -118,6 +118,30 @@
       "nota_transcripcion": "Se normalizan saltos, guiones de final de línea y viñetas. No se incluyen las llamadas a notas al pie.",
       "sha256_pdf_revisado": "f7e8313601244e985c2df8e42b6ec160b2125a4d0ef6527d824c259b4dad0a96",
       "sha256_transcripcion_revisada": "a1b133c1b462434b466a44389582f57127a360ebc84fe59d47d0a3b33dd17517"
+    },
+    {
+      "id": "OCDE1967_p6_cooperacion",
+      "fuente_id": "OCDE_MARSHALL_1967_PDF",
+      "pagina_pdf": 6,
+      "pagina_impresa": "6",
+      "seccion": "European economic co-operation and payments",
+      "limites": "Solo este extracto continuo breve, cotejado visualmente; no se aprueba el resto del OCR ni las tablas.",
+      "texto": "discussing their economic policies at the meetings in OEEC",
+      "nota_transcripcion": "Extracto breve literal del pasaje revisado; se normalizan únicamente guiones y saltos tipográficos de fin de línea.",
+      "sha256_pdf_revisado": "55cc5b8fd819d9d858c33518792788a2edbee5780c5af44b53251f55f40caa48",
+      "sha256_transcripcion_revisada": "c17bb271a52977be10fd92161d8e1faa4675751ed487627c7dbdea0e1cb6159d"
+    },
+    {
+      "id": "OCDE1967_p5_oece",
+      "fuente_id": "OCDE_MARSHALL_1967_PDF",
+      "pagina_pdf": 5,
+      "pagina_impresa": "5",
+      "seccion": "The Marshall Plan and European economic co-operation",
+      "limites": "Solo este extracto continuo breve, cotejado visualmente; no se aprueba el resto del OCR ni las tablas.",
+      "texto": "the OEEC, whose establishment was one of the most important results of the Marshall Plan.",
+      "nota_transcripcion": "Extracto breve literal del pasaje revisado; se normalizan únicamente guiones y saltos tipográficos de fin de línea.",
+      "sha256_pdf_revisado": "55cc5b8fd819d9d858c33518792788a2edbee5780c5af44b53251f55f40caa48",
+      "sha256_transcripcion_revisada": "039b22c031ae9c1b9b2d29950b02873978c497694da92721b0e8c31ba5bc3e75"
     }
   ]
 }

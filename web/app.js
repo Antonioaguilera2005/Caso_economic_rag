@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 let session=null,busy=false,loading=false,chats=[],navigation=0;
 const drafts=new Map(),mobile=window.matchMedia('(max-width:760px)');
-const states={respondida:"Con evidencias",parcial:"Respuesta parcial",sin_evidencia:"Evidencia insuficiente",aclaracion:"Necesito concretar"};
+const states={respondida:"Con fuentes",parcial:"Respuesta parcial",sin_evidencia:"Sin respuesta",aclaracion:"Por concretar"};
 const labels={disponible:"Disponible",dato_ausente:"Dato ausente",pendiente_revision:"Pendiente de revisión",sin_registro_en_corpus:"Sin registro"};
 function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined&&text!==null)n.textContent=text;if(cls)n.className=cls;return n;}
 function showError(message){$("error").textContent=message;$("error").classList.remove("hidden");}
@@ -28,7 +28,7 @@ function renderAnswer(r){
   function openEvidence(id){const detail=evidenceDetails.get(id);if(detail){evidenceBox.open=true;detail.open=true;detail.scrollIntoView({behavior:"smooth",block:"nearest"});}}
   if(["sin_evidencia","aclaracion"].includes(r.estado))article.append(node("div",r.respuesta,"notice"));
   else{
-    if(r.estado==='parcial'){const intro=node('section',undefined,'partial-intro');intro.append(node('span','Alcance de esta respuesta','scope-label'),node('p',r.redaccion.faltante));article.append(intro,node('p','Con ese límite, las fuentes respaldan lo siguiente:','scope-bridge'));}
+    if(r.estado==='parcial'){const intro=node('section',undefined,'partial-intro');intro.append(node('p',r.redaccion.faltante));article.append(intro);}
     for(const a of r.redaccion.afirmaciones){const claim=node("div",undefined,"claim");claim.append(node("p",a.texto));for(const id of new Set(a.citas.map(c=>c.evidencia_id))){used.add(id);const b=node("button","Fuente "+id.replace(/^E0*/,""),"cite");b.type="button";b.addEventListener("click",()=>openEvidence(id));claim.append(b);}article.append(claim);}
   }
   for(const q of r.consultas){const result=q.resultado,s=result.serie,d=node("section",undefined,"dataset"),comp=s.metadatos_complementarios||{};

@@ -75,10 +75,11 @@ def hay_bloques(nodo):
     return not oculto(nodo) and (nodo.tag in BLOQUES or any(hay_bloques(h) for h in nodo.hijos if isinstance(h, Nodo)))
 
 
-def bloques(nodo):
+def bloques(nodo, tablas_maquetacion=False):
     if oculto(nodo):
         return
-    if nodo.tag == "tr":
+    tabla_narrativa = tablas_maquetacion and any(n.tag in {'p','h1','h2','h3','h4','h5','h6'} for n in nodos(nodo))
+    if nodo.tag == "tr" and not tabla_narrativa:
         celdas = [limpiar_texto(visible(h)) for h in nodo.hijos if isinstance(h, Nodo) and h.tag in {"td", "th"}]
         if any(celdas):
             yield "tabla", " | ".join(celdas), nodo.attrs.get("id", "")
@@ -98,7 +99,7 @@ def bloques(nodo):
             if texto:
                 yield "texto", texto, nodo.attrs.get("id", "")
             pendientes = []
-            yield from bloques(hijo)
+            yield from bloques(hijo, tablas_maquetacion)
         else:
             pendientes.append(visible(hijo))
     texto = limpiar_texto(" ".join(pendientes))
@@ -127,13 +128,20 @@ def exportar_html(ruta, fuente, salida):
             raise ValueError("El selector documental no identifica un único bloque; revisar el original.")
         cuerpo = seleccionados[0]
     encabezado = ""
-    for i, (tag, texto, ancla) in enumerate(bloques(cuerpo), 1):
+    iniciado = not fuente.get('contenido_desde_primer_h3', False)
+    fin_encabezados = set(fuente.get('contenido_hasta_encabezados', []))
+    for i, (tag, texto, ancla) in enumerate(bloques(cuerpo, fuente.get('tablas_de_maquetacion',False)), 1):
+        if not iniciado:
+            if tag != 'h3':continue
+            iniciado = True
+        if tag in {'h2','h3'} and texto in fin_encabezados:break
         if tag.startswith("h") and len(tag) == 2 and tag[1].isdigit():
             encabezado = texto
         salida.escribir("tabla_documental" if tag == "tabla" else "texto", ubicacion=f"bloque {i}" + (f"; #{ancla}" if ancla else ""),
                         atributo=tag, texto=texto, referencia=encabezado,
                         estado_calidad="revisar_tabla" if tag == "tabla" else "texto_extraido",
                         notas="Texto principal; no es una interpretación ni una traducción.")
+    if not iniciado:raise ValueError('No se encontró el inicio editorial configurado; revisar el HTML.')
     vistos = set()
     for n in nodos(cuerpo):
         if n.tag == "a" and n.attrs.get("href"):

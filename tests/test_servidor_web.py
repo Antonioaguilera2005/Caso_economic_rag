@@ -114,7 +114,7 @@ class WebTests(unittest.TestCase):
             rag.assert_not_called()
         _,llamada=self.responder_sin_api(nueva,sid,'b','¿Y después?')
         self.assertIn('Falta evidencia específica',llamada.args[1][0]['respuesta'])
-        self.assertTrue(llamada.args[1][0]['respuesta'].startswith('La respuesta es parcial.'))
+        self.assertTrue(llamada.args[1][0]['respuesta'].startswith('Falta evidencia específica'))
 
     def test_pendiente_sobrevive_reinicio_y_no_se_reenvia(self):
         app=Aplicacion();sid=app.crear({})['id']

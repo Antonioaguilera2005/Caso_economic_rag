@@ -1,5 +1,7 @@
 # JSON maestro único del corpus
 
+**Estado posterior, 17 de diciembre:** el consolidado activo es `corpus_activo.json`, con 103 fuentes y las observaciones originales conservadas. [Ampliación e índice actuales](28_mejoras_generales_y_avisos.md). Las cantidades siguientes documentan la migración inicial del día 14.
+
 El **14 de diciembre de 2026** el usuario corrigió su elección del día anterior: la consolidación principal debe ser un JSON grande. Se migra el corpus completo a `data/processed/corpus_maestro.json`, conservando los identificadores, las cifras, los textos, los estados de calidad y sus referencias. La conversión no utiliza una API.
 
 ## Contenido

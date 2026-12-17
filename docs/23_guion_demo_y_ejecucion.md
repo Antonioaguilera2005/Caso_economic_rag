@@ -1,6 +1,6 @@
 # Ejecución y guion de la demostración
 
-**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Interfaz e historial actuales](27_interfaz_con_historial_y_limites.md); [última evaluación de contenido](26_recarga_y_validacion_final.md).
+**Versión comprobada: 17 de diciembre de 2026, Windows y Python 3.12.** El sistema utiliza OpenAI por API para generación y embeddings. No necesita GPU. La aplicación web y los datos se ejecutan localmente. [Ampliación y comprobaciones actuales](28_mejoras_generales_y_avisos.md); [historial e interfaz](27_interfaz_con_historial_y_limites.md); [evaluación anterior de preguntas nuevas](evaluaciones/revision_nueva_24.md).
 
 ## Arranque en este ordenador
 
@@ -74,7 +74,7 @@ Con la instantánea completa:
 .\.venv\Scripts\python.exe scripts/auditar_preparacion_entrega.py
 ```
 
-Se esperan 273 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. El 17 de diciembre se comprobó también una pregunta nueva de deuda griega de 2011 mediante la web y API reales, con tabla, cita y exportación completa.
+Se esperan 284 pruebas y ninguna ficha con unidad vacía pendiente en esta versión. La auditoría comprueba integridad y límites de tokens; no evalúa por sí sola el significado de las respuestas. Abrir la interfaz y comprobar una pregunta conocida. Una respuesta desde caché no verifica la disponibilidad actual de la API. Los ejercicios explícitos con dos valores o tasas encadenadas pueden resolverse mediante código sin llamar al modelo. Las comprobaciones por API y sus fases están en el documento 28.
 
 Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la deuda pública de Grecia en 2010?», mostrar la tabla y desplegar **Fuente 1**. La caché debe coincidir con fecha, historial, código de preparación y prompts; no se promete coste cero otro día. Otra conversación nueva puede comprobar la abstención con «Según JST R6, ¿cuál es tloans de China en 2020?». Explicar que son pruebas conocidas, no preguntas del profesor. Si falta crédito, la interfaz muestra un aviso específico y no lo presenta como falta de evidencia económica.
 
@@ -89,7 +89,7 @@ Para la explicación visual solicitada se ha preparado **una sola diapositiva**:
 | 1:30–2:20 | Embeddings: búsqueda semántica multilingüe y léxica, RRF, 600/80 tokens, metadatos y vecinos para contexto. Los vectores localizan textos y fichas; SQL recupera los números. |
 | 2:20–3:10 | Responsabilidad del único LLM: interpretar y redactar. El código valida dimensiones, ejecuta SQL, calcula con Decimal y comprueba citas y cifras. Puede haber una corrección acotada. |
 | 3:10–4:10 | Consulta conocida: enseñar país, periodo, unidad original, referencia y evidencia. Explicar por qué DM puede ser unidad de cuenta de una serie moderna sin afirmar que sea la moneda en circulación. |
-| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir 273 pruebas y 30 preguntas revisadas de una evaluación independiente. Enseñar copia completa y exportación. |
+| 4:10–5:00 | Abstención y límites: un país fuera de cobertura o un dato ausente no se rellena. Distinguir las pruebas de código y las revisiones internas de una evaluación independiente. Enseñar copia completa y exportación. |
 
 La fotografía de referencia orienta la presentación, pero sus modelos, cantidades de datos y tamaño de fragmento no son requisitos del enunciado. Deben explicarse las decisiones y resultados reales de este sistema.
 

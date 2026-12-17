@@ -1,5 +1,7 @@
 # Piloto de recuperación y momento de activar la API
 
+**Referencia histórica del piloto.** El estado actual, los nuevos vectores y el consumo de la última ampliación están en [la fase 28](28_mejoras_generales_y_avisos.md).
+
 La fase posterior ya ha [completado el índice semántico y su evaluación](12_indice_semantico_completo.md). Las cantidades de vectores y consumo de este documento corresponden al piloto inicial.
 
 Preparación del **13 de diciembre de 2026**, inicialmente sin ejecutar la API por indicación del usuario. **Actualización del 14 de diciembre:** el usuario configuró la clave y se completó el piloto real. Hubo un primer intento rechazado por autenticación y una solicitud completada tras actualizar `.env`. Hay **84 vectores en caché**. OpenAI informó de **30.548 tokens**, con coste calculado de **0,00397124 USD** según la tarifa consultada. [Resultados y representación textual de los datos](10_datos_en_texto_y_resultado_piloto.md).

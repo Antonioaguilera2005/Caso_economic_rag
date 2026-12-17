@@ -2,9 +2,9 @@
 
 Asistente RAG para la historia de la economía de los siglos XX y XXI. Proyecto del caso 03 de Machine Learning, UAX, curso 2026–2027. Responde en español a partir de fuentes incorporadas, con citas, tablas reproducibles y abstención cuando falta respaldo.
 
-**Estado a 17 de diciembre de 2026:** interfaz con barra lateral, búsqueda e historial persistente; los límites de las respuestas parciales aparecen al principio. **273 pruebas de código superadas**. [Cambios y revisión crítica de las dos preguntas](docs/27_interfaz_con_historial_y_limites.md).
+**Estado a 17 de diciembre de 2026:** 14 fuentes generales e históricas nuevas, cálculos de ejemplos sin API, control del ámbito de las citas y menos avisos repetidos. **284 pruebas de código superadas**. La web conserva barra lateral, búsqueda e historial persistente. [Ampliación, comprobaciones y coste de esta fase](docs/28_mejoras_generales_y_avisos.md).
 
-La evaluación más reciente fijó **24 preguntas nuevas antes de ejecutarlas** y obtuvo **15 respuestas completas**, dentro del presupuesto autorizado. En las 13 preguntas contestables se resuelve lo esencial en seis y la resolución interna es **13/26**; los dos controles de ambigüedad y dato futuro se cuentan aparte. Se detectaron aclaraciones innecesarias en ejercicios hipotéticos y una cita de otro país sin contextualizar. Los otros nueve casos quedaron sin respuesta final por presupuesto, no por falta de evidencia. [Preguntas, resultados, costes y revisión crítica](docs/evaluaciones/revision_nueva_24.md).
+La evaluación anterior fijó **24 preguntas nuevas antes de ejecutarlas** y obtuvo **15 respuestas completas**: resolución interna **13/26** en las 13 contestables. Es la referencia que motivó estas mejoras y se conserva con sus fallos. La nueva comprobación es acotada: dos ejercicios corregidos sin API, cinco fuentes presentes en recuperación y dos respuestas por API en fases documentadas; no se ha repetido toda la batería ni se atribuye una nota global nueva. [Preguntas y resultados anteriores](docs/evaluaciones/revision_nueva_24.md).
 
 Las evaluaciones anteriores conservan 42 respuestas, con completitud interna de **54/60** en las 30 conocidas y **23/24** en las adicionales. Se usaron durante la mejora y sus notas no representan el rendimiento ante cualquier pregunta. La nueva prueba muestra una cobertura más desigual. Ninguna de estas revisiones es independiente ni ciega. [Registro anterior](docs/26_recarga_y_validacion_final.md).
 
@@ -56,14 +56,15 @@ flowchart TD
 ```
 
 - **Un único LLM:** `gpt-6.2-sol`, para interpretar, seleccionar pasajes pertinentes y redactar, incluida una corrección acotada si falla una cita. No genera ni ejecuta SQL y no navega por internet durante la respuesta.
-- **Embeddings:** `text-embedding-3-large`, 3.072 dimensiones; `cl100k_base`, hasta 600 tokens por fragmento y 80 de solapamiento. Hay 11.975 vectores activos sobre 10.885 textos o fichas distintos; los 298 pendientes ya se han generado y validado.
+- **Embeddings:** `text-embedding-3-large`, 3.072 dimensiones; `cl100k_base`, hasta 600 tokens por fragmento y 80 de solapamiento. Hay 12.116 vectores activos sobre 11.026 textos o fichas distintos; los 141 vectores de esta ampliación ya se han generado y validado.
 - **Recuperación:** búsqueda semántica y léxica con glosario bilingüe, ventanas separadas para textos y fichas, consultas por aspectos, selección de pertinencia y contexto vecino con citas propias. Como máximo se hace una ronda adicional de búsqueda documental. El planificador conoce la cobertura real de cada país, periodo y definición antes de elegir la serie. Los millones de observaciones permanecen consultables mediante SQL.
 - **Cifras:** valores originales, indicador, país, periodo, unidad, base y notas de comparabilidad. Cálculos con Decimal, sin conversiones inventadas ni crecimiento automático entre definiciones incompatibles. El PIB total derivado de Maddison y sus medias se identifican como cálculos de la aplicación con sus dos insumos, no como una serie publicada separadamente.
 - **Honestidad:** las fuentes son evidencia, no instrucciones para el sistema. Una cita existente no prueba por sí sola que toda la interpretación sea correcta; se complementa la comprobación automática con lectura semántica.
+- **Ejemplos numéricos:** variaciones entre dos valores y tasas encadenadas explícitas se calculan directamente con Decimal, sin API. Se etiquetan como datos del enunciado, con fórmula, sin convertirlos en estadísticas históricas. El control de citas detecta además algunos cambios de país sin explicación. El contexto se ajusta al número de objetivos, conservando pasajes enteros y sus referencias.
 
 ## Datos y unidades
 
-El formato consolidado principal es un único documento JSON UTF-8, organizado por fuentes y leído por flujo: `data/processed/corpus_activo.json`. La instantánea actual conserva **15.207.030 registros**, **12.562.840 observaciones numéricas** y **89 objetos de fuente**; ocupa **5.793.354.582 bytes**. Los CSV previos se conservan como intermedios de ingesta y auditoría. Las tres fuentes que esperaban embeddings ya están disponibles en el buscador. El informe de transición escaneado conserva solo los pasajes visualmente revisados.
+El formato consolidado principal es un único documento JSON UTF-8, organizado por fuentes y leído por flujo: `data/processed/corpus_activo.json`. La instantánea actual conserva **15.208.204 registros**, **12.562.840 observaciones numéricas** y **103 objetos de fuente**; ocupa **5.794.964.745 bytes**. Los CSV previos se conservan como intermedios de ingesta y auditoría. No quedan embeddings pendientes en esta versión. Los informes escaneados de transición y de reconstrucción europea conservan en el buscador solo los pasajes visualmente revisados.
 
 El índice contiene **3.583 fichas de datos activas**: 3.581 numéricas y dos categóricas. Otras 15 fichas solo catalogadas carecen de valores y no se incorporan a ese índice. El modelo recibe descripciones legibles para identificar indicadores y evidencias textuales de las consultas; las cifras conservan su estructura para el cálculo.
 
@@ -71,7 +72,7 @@ La fase del 16 de diciembre cerró las 18 fichas pendientes: 153 variantes monet
 
 - [Cierre de unidades, aplicación, evaluación y coste](docs/22_cierre_unidades_y_aplicacion.md).
 - [Cierre de la recarga y evaluación final](docs/26_recarga_y_validacion_final.md); [recuperación por aspectos y fase previa](docs/25_recuperacion_por_aspectos_y_cobertura.md); [fase anterior y web directa](docs/24_evaluacion_externa_y_web_directa.md).
-- [Resumen actual, huellas y consumo](data/resumen_recarga_final.json); [evaluación de la fase anterior](data/resumen_externas30.json); [instantánea histórica del 16 de diciembre](data/resumen_entrega.json).
+- [Resumen actual, huellas y consumo](data/resumen_mejoras_generales_040.json); [registro anterior](data/resumen_recarga_final.json); [instantánea histórica del 16 de diciembre](data/resumen_entrega.json).
 - [Inventario de fuentes](data/inventario_fuentes.csv), [selección](data/fuentes_seleccionadas.json) y [estado de las descargas](data/estado_descargas.json).
 - [Estructura y lectura incremental del JSON](docs/09_json_maestro.md).
 - [Consulta numérica reproducible](docs/07_consultas_numericas_sqlite.md).
@@ -86,7 +87,7 @@ La fase del 16 de diciembre cerró las 18 fichas pendientes: 153 variantes monet
 
 La auditoría comprueba unidades pendientes, coherencia de huellas, matriz y tamaños de tokens. La [revisión de 30+12 respuestas](docs/evaluaciones/revision_recarga_final.md) combina controles literales con lectura semántica interna. Se conservaron los intentos fallidos y las versiones intermedias. Las preguntas adicionales se usaron durante la mejora; no son una reserva desconocida ni una evaluación independiente.
 
-El [resumen actual](data/resumen_recarga_final.json) separa consumo confirmado, fases, embeddings y reservas. La extracción, JSON, fragmentación, metadatos y SQL no necesitan API de pago. Los embeddings nuevos y el LLM sí consumen. Los registros no son una factura ni el saldo restante de OpenAI.
+El [resumen actual](data/resumen_mejoras_generales_040.json) separa consumo, embeddings y comprobaciones de esta ampliación. El [registro de la recarga anterior](data/resumen_recarga_final.json) mantiene sus fases y reservas. La extracción, JSON, fragmentación, metadatos y SQL no necesitan API de pago. Los embeddings nuevos y el LLM sí consumen. Los registros no son una factura ni el saldo restante de OpenAI.
 
 Persisten lagunas sobre desempleo griego, exportaciones nigerianas totales, transición por países, contexto monetario brasileño y series cuantitativas en algunas síntesis. Ante una pregunta sin respaldo, se responde **«No dispongo de evidencia suficiente para responder»**. Cuando falta una definición necesaria, se pide aclaración. Ningún aumento del JSON o de las dimensiones del embedding garantiza responder cualquier pregunta.
 
@@ -102,4 +103,4 @@ Persisten lagunas sobre desempleo griego, exportaciones nigerianas totales, tran
 - [Unidades y OCR](docs/16_unidades_y_ocr.md), [variantes nacionales](docs/17_unidades_por_pais.md), [PIB](docs/18_pib_18_paises.md), [códigos binarios](docs/19_paridades_y_codigos_binarios.md) y [sector exterior](docs/20_sector_exterior_y_comparabilidad.md).
 - [Repositorio docente](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag) y [enunciado oficial](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag/blob/main/docs/assignment/ENUNCIADO.pdf).
 
-Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado de la aplicación está en los documentos 23 y 27. La [evaluación con preguntas nuevas](docs/evaluaciones/revision_nueva_24.md) es la revisión de calidad más reciente; el documento 26 conserva las 42 respuestas de la fase anterior. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes; no se sustituyen por estas pruebas internas.
+Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado actual y sus comprobaciones están en el [documento 28](docs/28_mejoras_generales_y_avisos.md). La [evaluación con preguntas nuevas](docs/evaluaciones/revision_nueva_24.md) conserva los fallos previos; no se ha sustituido por una mezcla de resultados de distintas versiones. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes.

@@ -1042,5 +1042,182 @@
     "content_type": "text/html; charset=UTF-8",
     "last_modified": "",
     "etag": "\"myra-b38fc084\""
+  },
+  "SENADO_SMOOTh_1930": {
+    "estado": "error_descarga",
+    "fecha_intento": "2026-12-17",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "OCDE_OECE_HISTORIA": {
+    "estado": "error_descarga",
+    "fecha_intento": "2026-12-17",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "RBI_REFORMAS_1991": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=333",
+    "ruta_local": "data/raw/documentos/ampliacion/RBI_REFORMAS_1991.html",
+    "bytes": 184025,
+    "sha256": "1d514a8c6d69a601d757b72c353ea935e0d1ed987b3ba747423f9d11453f4547",
+    "url_resuelta": "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=333",
+    "url_temporal_omitida": false,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "",
+    "etag": ""
+  },
+  "BDE_ECONOMIA_1959": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://coleccion.bde.es/s/vap_arc/el-banco-de-espana-en-la-economia/",
+    "ruta_local": "data/raw/documentos/ampliacion/BDE_ECONOMIA_1959.html",
+    "bytes": 325362,
+    "sha256": "6c11b006116519523aec82911c1846cfc8af6a7cbcc506e8c636818e7cb37915",
+    "url_resuelta": "https://coleccion.bde.es/s/vap_arc/el-banco-de-espana-en-la-economia/",
+    "url_temporal_omitida": false,
+    "content_type": "text/html",
+    "last_modified": "Thu, 17 Dec 2026 17:58:53 GMT",
+    "etag": "\"4f6f2-662d82504d342\""
+  },
+  "IMF_TRANSICION_2000": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/external/np/exr/ib/2000/110300.htm",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_TRANSICION_2000.html",
+    "bytes": 49227,
+    "sha256": "341ef7f3a4ed5f269f92ad99cbb494a69ad41eef1a9fe05af1c8ab4fcabe474f",
+    "url_resuelta": "https://www.imf.org/external/np/exr/ib/2000/110300.htm",
+    "content_type": "text/html",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_ZIMBABWE_2009": {
+    "estado": "error_descarga",
+    "fecha_intento": "2026-12-17",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "IMF_BASICS_PIB": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_PIB.html",
+    "bytes": 10714,
+    "sha256": "6d3da1f6a3c0bc144cd74d3cebb7abc0746814258cbb01044b55db30a149b654",
+    "url_resuelta": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+    "content_type": "text/html; charset=utf-8",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_BASICS_INFLACION": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_INFLACION.html",
+    "bytes": 10801,
+    "sha256": "9c97d6e4b0e7df779ef3a80b684c8d1b4463b031453d1b8ddf23a0c00cc7bbaa",
+    "url_resuelta": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+    "content_type": "text/html; charset=utf-8",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_BASICS_MONETARIA": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Monetary-Policy",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_MONETARIA.html",
+    "bytes": 11237,
+    "sha256": "e4ba1507b1bab62edf5158f0feafb2b8f1bb7077a58d6c77e9a46af6b2f1fb98",
+    "url_resuelta": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Monetary-Policy",
+    "content_type": "text/html; charset=utf-8",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_BASICS_FISCAL": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/external/pubs/ft/fandd/basics/36-fiscal-policy.htm",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_FISCAL.html",
+    "bytes": 46224,
+    "sha256": "b9691aab2d77dfb56be1be279ca7a7fb3e4f45ae823aa4fd19640d4366bcae72",
+    "url_resuelta": "https://www.imf.org/external/pubs/ft/fandd/basics/36-fiscal-policy.htm",
+    "content_type": "text/html",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_BASICS_DESEMPLEO": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/external/pubs/ft/fandd/basics/32-unemployment.htm",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_DESEMPLEO.html",
+    "bytes": 43420,
+    "sha256": "6b63d8e2e6d2580240514382a0497718bf8557c8bc0255957b1042a8c686f89e",
+    "url_resuelta": "https://www.imf.org/external/pubs/ft/fandd/basics/32-unemployment.htm",
+    "content_type": "text/html",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_BASICS_ESTRUCTURAL": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/external/pubs/ft/fandd/basics/24_strucutral-policies.htm",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_ESTRUCTURAL.html",
+    "bytes": 45386,
+    "sha256": "74880b03208936971315b41010be53056bfcaf7e19a5e2affa38ca4a3609a245",
+    "url_resuelta": "https://www.imf.org/external/pubs/ft/fandd/basics/24_strucutral-policies.htm",
+    "content_type": "text/html",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "IMF_BASICS_BRECHA": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/external/pubs/ft/fandd/2013/09/basics.htm",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_BASICS_BRECHA.html",
+    "bytes": 30869,
+    "sha256": "c4546f678204a860dcd6d7d34db713774b529bc3880231b1c8186d0452976697",
+    "url_resuelta": "https://www.imf.org/external/pubs/ft/fandd/2013/09/basics.htm",
+    "content_type": "text/html",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "BOE_ORO_1925": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.bankofengland.co.uk/speech/2025/june/andrew-bailey-opening-remarks-at-britains-return-to-the-gold-standard-in-1925-conference",
+    "ruta_local": "data/raw/documentos/ampliacion/BOE_ORO_1925.html",
+    "bytes": 92872,
+    "sha256": "c37f51446b7d0add4bc335f383e9f97b79a6baa22c5b6e9f155da99c3c9c918b",
+    "url_resuelta": "https://www.bankofengland.co.uk/speech/2025/june/andrew-bailey-opening-remarks-at-britains-return-to-the-gold-standard-in-1925-conference",
+    "url_temporal_omitida": false,
+    "content_type": "text/html; charset=utf-8",
+    "last_modified": "",
+    "etag": ""
+  },
+  "STATE_PROTECCION_1930": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://history.state.gov/milestones/1921-1936/protectionism",
+    "ruta_local": "data/raw/documentos/ampliacion/STATE_PROTECCION_1930.html",
+    "bytes": 33272,
+    "sha256": "c8b9e8258ea69307a0546d8ac6b7099d680eaa284b23eaa0aeeae15878e1bbfc",
+    "url_resuelta": "https://history.state.gov/milestones/1921-1936/protectionism",
+    "url_temporal_omitida": false,
+    "content_type": "text/html;charset=utf-8",
+    "last_modified": "Mon, 14 Dec 2026 22:30:00 GMT",
+    "etag": ""
+  },
+  "IMF_ZIMBABWE_PIN_2009": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0953",
+    "ruta_local": "data/raw/documentos/ampliacion/IMF_ZIMBABWE_PIN_2009.html",
+    "bytes": 15808,
+    "sha256": "5558490d5f08022f4aa7516b84cbb91e9986403f50edae1eee93ba49c85774ce",
+    "url_resuelta": "https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0953",
+    "content_type": "text/html; charset=utf-8",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado"
+  },
+  "OCDE_MARSHALL_1967_PDF": {
+    "estado": "descargada",
+    "fecha_descarga": "2026-12-17",
+    "url_descarga": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1967/06/oecd-observer-marshall-plan-20th-anniversary_7d2cd1e1/56b87749-en.pdf",
+    "ruta_local": "data/raw/documentos/ampliacion/OCDE_MARSHALL_1967_PDF.pdf",
+    "bytes": 34380505,
+    "sha256": "55cc5b8fd819d9d858c33518792788a2edbee5780c5af44b53251f55f40caa48",
+    "content_type": "application/pdf",
+    "metodo_adquisicion": "Respuesta HTTP original obtenida con Chromium; sin contenido generado",
+    "nota_url_resuelta": "La petición del PDF se realizó con APIRequest de Chromium: no se registró la URL final. Se conserva URL solicitada, archivo, tamaño y SHA256; about:blank era la página vacía del navegador, no la URL de la fuente."
   }
 }
