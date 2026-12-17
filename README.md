@@ -4,7 +4,9 @@ Asistente RAG para la historia de la economía de los siglos XX y XXI. Proyecto 
 
 **Estado a 17 de diciembre de 2026:** interfaz con barra lateral, búsqueda e historial persistente; los límites de las respuestas parciales aparecen al principio. **273 pruebas de código superadas**. [Cambios y revisión crítica de las dos preguntas](docs/27_interfaz_con_historial_y_limites.md).
 
-La evaluación de contenido más reciente conserva 42 respuestas: completitud interna de **54/60** en las 30 conocidas y **23/24** en las adicionales. No es una evaluación independiente ni una garantía universal. Esta actualización verifica de nuevo su presentación sin modificar sus afirmaciones o citas. [Resultados y limitaciones de contenido](docs/26_recarga_y_validacion_final.md).
+La evaluación más reciente fijó **24 preguntas nuevas antes de ejecutarlas** y obtuvo **15 respuestas completas**, dentro del presupuesto autorizado. En las 13 preguntas contestables se resuelve lo esencial en seis y la resolución interna es **13/26**; los dos controles de ambigüedad y dato futuro se cuentan aparte. Se detectaron aclaraciones innecesarias en ejercicios hipotéticos y una cita de otro país sin contextualizar. Los otros nueve casos quedaron sin respuesta final por presupuesto, no por falta de evidencia. [Preguntas, resultados, costes y revisión crítica](docs/evaluaciones/revision_nueva_24.md).
+
+Las evaluaciones anteriores conservan 42 respuestas, con completitud interna de **54/60** en las 30 conocidas y **23/24** en las adicionales. Se usaron durante la mejora y sus notas no representan el rendimiento ante cualquier pregunta. La nueva prueba muestra una cobertura más desigual. Ninguna de estas revisiones es independiente ni ciega. [Registro anterior](docs/26_recarga_y_validacion_final.md).
 
 ## Ejecutar
 
@@ -29,6 +31,8 @@ También se puede usar la terminal:
 ```
 
 ## Arquitectura
+
+Para exponerla: [una diapositiva editable](docs/presentacion/arquitectura_rag.pptx), [vista previa](docs/presentacion/arquitectura_rag.png) y [guion de unos dos minutos](docs/presentacion/guion_2_minutos.md). El diagrama resume el flujo; las notas aclaran la recuperación inicial y la ampliación acotada.
 
 ```mermaid
 flowchart TD
@@ -98,4 +102,4 @@ Persisten lagunas sobre desempleo griego, exportaciones nigerianas totales, tran
 - [Unidades y OCR](docs/16_unidades_y_ocr.md), [variantes nacionales](docs/17_unidades_por_pais.md), [PIB](docs/18_pib_18_paises.md), [códigos binarios](docs/19_paridades_y_codigos_binarios.md) y [sector exterior](docs/20_sector_exterior_y_comparabilidad.md).
 - [Repositorio docente](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag) y [enunciado oficial](https://github.com/UAX-VCMT-26-27/aa-case-03-economic-rag/blob/main/docs/assignment/ENUNCIADO.pdf).
 
-Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado actual de la aplicación está en los documentos 23 y 27; la última evaluación completa de contenido está en el 26. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes; no se sustituyen por estas 30 pruebas conocidas.
+Los documentos de fases anteriores conservan sus cantidades, costes y limitaciones en la fecha de cada revisión. El estado de la aplicación está en los documentos 23 y 27. La [evaluación con preguntas nuevas](docs/evaluaciones/revision_nueva_24.md) es la revisión de calidad más reciente; el documento 26 conserva las 42 respuestas de la fase anterior. Las cinco preguntas desconocidas de la demostración y su plantilla oficial siguen pendientes; no se sustituyen por estas pruebas internas.

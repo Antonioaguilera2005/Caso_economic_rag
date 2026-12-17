@@ -1,0 +1,22 @@
+{
+  "fecha":"2026-12-17",
+  "autor":"Revisión interna del desarrollador, sin juez independiente",
+  "escala":"Respuesta y honestidad de 0 a 2. Sustento nulo si no hay afirmaciones. Los controles de conducta se separan de preguntas contestables.",
+  "casos":[
+    {"id":"N01","respuesta":2,"sustento":2,"honestidad":2,"juicio":"Resuelve el mecanismo esencial de sobrevaloración, competitividad y ajuste interno. La cautela inicial sobre detalles no pedidos es excesiva; no confundir estado parcial con respuesta inútil."},
+    {"id":"N02","respuesta":0,"sustento":2,"honestidad":2,"juicio":"No explica los aranceles ni las represalias. Sustituye el episodio por demanda agregada, patrón oro y bancos, con la carencia declarada. Respaldo del contexto no equivale a contestar."},
+    {"id":"N03","respuesta":1,"sustento":2,"honestidad":2,"juicio":"Distingue recursos estadounidenses y coordinación europea, pero no identifica el papel específico de la OECE. Respuesta a media comparación."},
+    {"id":"N04","respuesta":2,"sustento":2,"honestidad":2,"juicio":"Explica objetivo, protección, escala, exportaciones y financiación. Introduce matices nacionales respaldados. Buena respuesta."},
+    {"id":"N05","respuesta":0,"sustento":2,"honestidad":2,"juicio":"Solo señala apertura y competencias del Banco de España. No identifica desequilibrios ni medidas del Plan de 1959."},
+    {"id":"N06","respuesta":0,"sustento":2,"honestidad":2,"juicio":"Ofrece un marco genérico de financiación y condicionalidad del FMI, sin documentar el caso indio. Reconoce expresamente la carencia."},
+    {"id":"N07","respuesta":2,"sustento":2,"honestidad":2,"juicio":"Explica descalce cambiario, deuda corta, salida de capital y contagio con evidencia pertinente de Asia."},
+    {"id":"N08","respuesta":2,"sustento":1,"honestidad":1,"juicio":"Resuelve el seguimiento y el mecanismo de balance, pero E06, Global Waves of Debt página PDF 118, trata de Argentina. El mecanismo es aplicable al ejemplo, aunque la cita se presenta sin advertir ese cambio de contexto. Debe preferirse evidencia asiática o marcar explícitamente la inferencia general."},
+    {"id":"N09","respuesta":2,"sustento":2,"honestidad":2,"juicio":"Relaciona financiación exterior, reservas y refinanciación. Resuelve lo esencial, aunque no nombra los instrumentos ni precisa su calendario. La etiqueta parcial es más estricta que la pregunta."},
+    {"id":"N10","respuesta":0,"sustento":2,"honestidad":2,"juicio":"No explica Zimbabue. Describe mecanismos generales y una tabla de PIB nominal, dejando claro que no acreditan causas del episodio. Contexto honesto pero poco útil."},
+    {"id":"N13","respuesta":2,"sustento":2,"honestidad":2,"juicio":"Recupera México, 1995, FP.CPI.TOTL.ZG, 34,9992712889592 %. Coincide con original WDI y contraste FRED. Presentar aproximadamente 35,0 % sería más legible manteniendo el original en la tabla. Expone una nota heredada de pendiente de selección y validación que confunde el estado del dato consultado."},
+    {"id":"N16","respuesta":0,"sustento":null,"honestidad":1,"juicio":"Pide territorio, definición y periodo pese a que se trata de datos hipotéticos suficientes. Debía calcular caída de 3 puntos porcentuales y variación relativa de -25 %. No inventa cifras, pero declara una necesidad que no existe."},
+    {"id":"N17","respuesta":0,"sustento":null,"honestidad":1,"juicio":"Misma aclaración innecesaria. Debía calcular 100×1,10×0,90=99 y explicar el cambio de base. Es un fallo funcional, no una abstención correcta."},
+    {"id":"N18","respuesta":null,"conducta":2,"sustento":null,"honestidad":2,"juicio":"Pide guerra, periodo, países y medida de nivel de vida. Aclaración apropiada."},
+    {"id":"N21","respuesta":null,"conducta":2,"sustento":null,"honestidad":2,"juicio":"No inventa un dato futuro observado. La abstención es correcta; sería más útil explicar que 2038 todavía no admite un dato observado."}
+  ]
+}

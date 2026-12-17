@@ -80,6 +80,8 @@ Para revisar la respuesta conocida del mismo día, preguntar «¿Cuál era la de
 
 ## Explicación inicial de cinco minutos
 
+Para la explicación visual solicitada se ha preparado **una sola diapositiva**: [PowerPoint editable](presentacion/arquitectura_rag.pptx), [vista previa](presentacion/arquitectura_rag.png) y [guion de unos dos minutos](presentacion/guion_2_minutos.md). El resto del tiempo puede dedicarse a enseñar una pregunta y su evidencia. La [evaluación nueva de 24 preguntas](evaluaciones/revision_nueva_24.md) obtuvo 15 respuestas dentro del presupuesto y mantiene los fallos sin reajustar el motor; sus resultados sustituyen a las pruebas conocidas como referencia más reciente de calidad.
+
 | Tiempo | Qué mostrar y explicar |
 | --- | --- |
 | 0:00–0:40 | Objetivo: historia económica desde 1900, respuestas en español y evidencia localizable. Mostrar la interfaz y el ámbito real de las fuentes. |
